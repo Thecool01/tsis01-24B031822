@@ -24,3 +24,6 @@ Thumbs.db
 ~$*.docx
 
 /prompts.md
+
+# Local raw AI conversation transcripts
+/ai-transcripts/
