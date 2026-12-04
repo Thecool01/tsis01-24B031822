@@ -1,0 +1,48 @@
+@startuml website-components
+!pragma layout smetana
+skinparam monochrome true
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam componentStyle rectangle
+top to bottom direction
+skinparam defaultFontSize 18
+title Proposed static website components - no backend or authentication
+cloud "InfinityFree\nHTTPS static hosting environment" as Hosting {
+  artifact "htdocs/ release contents\nindex.html\nassets/styles.css\nassets/main.js\nassets/navigation.js\nassets/localization.js\ncontent/translations.js" as Release
+}
+node "Visitor device" as Device {
+  package "Web browser runtime" as Browser {
+    component "Bootstrap\nmain.js" as Main
+    component "HTML page structure\n8 marked sections + metadata" as HTML
+    component "CSS presentation\nresponsive layout + focus" as CSS
+    component "Navigation controller\nanchors + mobile disclosure\ncurrent section / offset" as Navigation
+    component "Localization controller\nvalidation + safe updates\ncoherent fallback" as Localization
+    component "Translation / content data\nkk / ru / en with matching keys\napproved public text only" as Data
+  }
+}
+rectangle "External HTTPS destinations\nlinks only; not embedded components" as External {
+  component "GitHub professional profile" as GitHub
+  component "LinkedIn professional profile" as LinkedIn
+}
+Browser --> Release : HTTPS GET\nstatic files; no API
+Main --> Navigation : init navigation
+Main --> Localization : init locales
+CSS --> HTML : style
+Navigation --> HTML : anchor / menu
+Localization --> Data : read locale
+Localization --> Navigation : retain section
+Localization --> HTML : safe text / lang / metadata
+HTML --> External : HTTPS profile links
+GitHub -[hidden]right-> LinkedIn
+note bottom of HTML
+Default HTML fallback.
+No external photo/font/icon assets selected.
+Future assets require rights review.
+end note
+note bottom of Data
+Public locale data; memory state only.
+No cookies/localStorage/backend/tracking.
+Proposed; not implemented.
+end note
+@enduml

@@ -1,0 +1,54 @@
+@startuml language-switching-sequence
+skinparam monochrome true
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam maxMessageSize 260
+title Proposed language switch - design only, not implemented
+actor Visitor
+boundary "Language controls\nKK / RU / EN" as Controls
+control "Localization controller" as Localization
+entity "Translation / content data\nkk, ru, en" as Data
+control "Navigation controller" as Navigation
+boundary "Website DOM\ncontent + metadata" as DOM
+Visitor -> Controls : Select locale kk, ru or en
+Controls -> Localization : requestLocale(locale)
+Localization -> Navigation : capture current section ID and viewport offset
+Navigation --> Localization : section state
+Localization -> DOM : capture active control and previous coherent view
+DOM --> Localization : focus + rollback snapshot
+Localization -> Data : get locale from preloaded static module
+Data --> Localization : locale bundle or unavailable
+Localization -> Localization : Validate supported locale and complete matching keys
+alt Complete valid locale bundle
+  Localization -> Localization : Prepare safe text / attribute updates before mutation
+  Localization -> DOM : Apply textContent and approved text attributes\nUpdate navigation, labels and image alt if applicable
+  Localization -> DOM : Set document.documentElement.lang\nSet document.title and meta description\nUpdate selected language / aria-pressed
+  alt DOM update succeeds
+    Localization -> Navigation : restore same section and bounded viewport offset
+    Navigation -> DOM : preserve stable IDs; restore without animation
+    Localization -> DOM : retain active language-control focus\nannounce success in selected locale
+    DOM --> Visitor : Complete chosen locale; same section
+  else Unexpected DOM update failure
+    Localization -> DOM : restore previous coherent snapshot and metadata
+    Localization -> Navigation : restore section state
+    Localization -> Controls : retain previous selected language
+    DOM --> Visitor : non-blocking failure status in retained language
+  end
+else Missing, invalid or incomplete locale data
+  Localization -> DOM : keep current complete locale, HTML lang and metadata\nannounce unavailable locale using retained-language status
+  Localization -> Controls : retain previous selected language
+  DOM --> Visitor : Current content and anchor navigation remain usable
+end
+note over Localization, Data
+All translations are proposed local static data, not an API.
+No cookies, localStorage, database or backend.
+Missing locale data is a release-blocking defect, not a passed switch.
+end note
+note over Controls, DOM
+Initial-load fallback: keep the reviewed default-English HTML snapshot
+if scripts/data fail. Plain anchor navigation and profile links remain.
+Default locale is proposed and requires student approval.
+No translation / security behavior has been implemented or tested yet.
+end note
+@enduml

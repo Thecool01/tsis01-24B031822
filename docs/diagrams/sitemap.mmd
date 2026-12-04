@@ -1,0 +1,37 @@
+flowchart TB
+  subgraph singlePage["Single HTML document: index.html - anchor navigation"]
+    root["Portfolio / index.html"]
+    nav["Section navigation - desktop links / mobile disclosure"]
+    language["KK / RU / EN controls - same document and section"]
+    intro["#intro - Introduction"]
+    education["#education - Education"]
+    subjects["#subjects - Subjects: 20 items in 6 categories"]
+    activities["#activities - Hobbies and sporting participation"]
+    projects["#projects - NFC presentation and skills"]
+    plans["#plans - Future career intentions"]
+    contact["#contact - Professional contact"]
+    privacy["#privacy - Privacy statement"]
+    skills["Within Projects: self-reported skills / academic foundations"]
+    hobbies["Within Activities: games / guitar / swimming / Muay Thai"]
+    root --> nav
+    root --> language
+    nav --> intro
+    nav --> education
+    nav --> subjects
+    nav --> activities
+    nav --> projects
+    nav --> plans
+    nav --> contact
+    nav --> privacy
+    projects --> skills
+    activities --> hobbies
+  end
+  subgraph external["External HTTPS destinations - links only, no embeds"]
+    github["GitHub professional profile"]
+    linkedin["LinkedIn professional profile"]
+  end
+  contact -->|"HTTPS link"| github
+  contact -->|"HTTPS link"| linkedin
+  click github "https://github.com/Thecool01" "Student-supplied GitHub profile"
+  click linkedin "https://www.linkedin.com/in/nikolay-ishutin-0b9185296/" "Student-supplied LinkedIn profile"
+  %% Proposed design only. Sections are anchors, not separate HTML pages.

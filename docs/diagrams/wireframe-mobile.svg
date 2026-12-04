@@ -1,0 +1,392 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1650" height="1899" viewBox="0 0 1650 1899" role="img" aria-labelledby="board-title board-description" data-design="dark-bento-grayscale">
+  <title id="board-title">Mobile Dark Bento Grid wireframe — 375 px viewport</title>
+  <desc id="board-description">Panels A–D are scroll continuations of one document, not routes. All eight sections, twenty subjects, ten self-reported skills and ten academic foundations are retained. Menu inset is an annotation.</desc>
+  <rect x="0" y="0" width="1650" height="1899" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5" id="canvas-background" />
+  <text x="30" y="48" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#222222">Dark Bento Grid — mobile / 375 px</text>
+  <text x="30" y="82" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#222222">A → B → C → D: one single-column page. Every outlined viewport is 375 px wide; no horizontal content flow.</text>
+  <text x="30" y="122" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#222222">A / top of page</text>
+  <rect x="30" y="145" width="375" height="1649" rx="0" fill="#fafafa" stroke="#555555" stroke-width="1.5" data-viewport="375" />
+  <text x="435" y="122" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#222222">B / scroll continuation</text>
+  <rect x="435" y="145" width="375" height="1649" rx="0" fill="#fafafa" stroke="#555555" stroke-width="1.5" data-viewport="375" />
+  <text x="840" y="122" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#222222">C / scroll continuation</text>
+  <rect x="840" y="145" width="375" height="1649" rx="0" fill="#fafafa" stroke="#555555" stroke-width="1.5" data-viewport="375" />
+  <text x="1245" y="122" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#222222">D / scroll continuation</text>
+  <rect x="1245" y="145" width="375" height="1649" rx="0" fill="#fafafa" stroke="#555555" stroke-width="1.5" data-viewport="375" />
+  <rect x="46" y="165" width="343" height="132" rx="16" fill="#eeeeee" stroke="#555555" stroke-width="1.5" />
+  <text x="60" y="200" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#222222">NI / Student portfolio</text>
+  <g data-testid="menu">
+    <rect x="297" y="178" width="78" height="44" rx="9" fill="#dedede" stroke="#555555" stroke-width="1.5" />
+    <text x="309" y="207" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#222222">Menu</text>
+  </g>
+  <g data-testid="lang-kk">
+    <rect x="60" y="237" width="94" height="44" rx="9" fill="#dedede" stroke="#555555" stroke-width="1.5" />
+    <text x="72" y="266" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#222222">KK</text>
+  </g>
+  <g data-testid="lang-ru">
+    <rect x="165" y="237" width="94" height="44" rx="9" fill="#dedede" stroke="#555555" stroke-width="1.5" />
+    <text x="177" y="266" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#222222">RU</text>
+  </g>
+  <g data-testid="lang-en">
+    <rect x="270" y="237" width="94" height="44" rx="9" fill="#dedede" stroke="#555555" stroke-width="1.5" />
+    <text x="282" y="266" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#222222">EN</text>
+  </g>
+  <rect x="56" y="233" width="102" height="52" rx="12" fill="none" stroke="#222222" stroke-width="1.5" stroke-dasharray="4 3" data-example="keyboard-focus" />
+  <g id="section-intro" data-section="intro">
+    <g data-card="hero">
+      <rect x="46" y="317" width="343" height="277" rx="16" fill="#f3f3f3" stroke="#555555" stroke-width="1.5" />
+      <text x="66" y="353" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#222222">01 / Introduction</text>
+      <g>
+        <text x="66" y="395" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#222222">Nikolay Ishutin</text>
+      </g>
+      <g>
+        <text x="66" y="432" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#222222">Information Systems · third-year</text>
+        <text x="66" y="459" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#222222">KBTU student</text>
+      </g>
+      <g>
+        <text x="66" y="496" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#222222">Interests in system</text>
+        <text x="66" y="523" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#222222">administration, networking and</text>
+        <text x="66" y="550" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#222222">software development</text>
+      </g>
+    </g>
+    <g data-card="network-graphic">
+      <rect x="46" y="610" width="343" height="200" rx="16" fill="#f3f3f3" stroke="#555555" stroke-width="1.5" />
+      <text x="66" y="646" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#222222">Original network motif</text>
+      <line x1="100.88" y1="690.0" x2="217.5" y2="666.0" stroke="#888888" stroke-width="2" />
+      <line x1="217.5" y1="666.0" x2="327.26" y2="694.0" stroke="#888888" stroke-width="2" />
+      <line x1="100.88" y1="690.0" x2="121.46" y2="746.0" stroke="#888888" stroke-width="2" />
+      <line x1="217.5" y1="666.0" x2="241.51" y2="740.0" stroke="#888888" stroke-width="2" />
+      <line x1="327.26" y1="694.0" x2="241.51" y2="740.0" stroke="#888888" stroke-width="2" />
+      <line x1="121.46" y1="746.0" x2="241.51" y2="740.0" stroke="#888888" stroke-width="2" />
+      <line x1="241.51" y1="740.0" x2="330.69" y2="762.0" stroke="#888888" stroke-width="2" />
+      <circle cx="100.88" cy="690.0" r="9" fill="#cccccc" stroke="#444444" stroke-width="2" />
+      <circle cx="217.5" cy="666.0" r="9" fill="#cccccc" stroke="#444444" stroke-width="2" />
+      <circle cx="327.26" cy="694.0" r="9" fill="#cccccc" stroke="#444444" stroke-width="2" />
+      <circle cx="121.46" cy="746.0" r="9" fill="#cccccc" stroke="#444444" stroke-width="2" />
+      <circle cx="241.51" cy="740.0" r="9" fill="#cccccc" stroke="#444444" stroke-width="2" />
+      <circle cx="330.69" cy="762.0" r="9" fill="#cccccc" stroke="#444444" stroke-width="2" />
+      <text x="66" y="790" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#222222">Decorative; not a live topology</text>
+    </g>
+  </g>
+  <g id="section-education" data-section="education">
+    <g data-card="education">
+      <rect x="46" y="826" width="343" height="219" rx="16" fill="#f3f3f3" stroke="#555555" stroke-width="1.5" />
+      <text x="66" y="862" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#222222">02 / Education</text>
+      <g>
+        <text x="66" y="904" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#222222">KBTU · Information Systems</text>
+      </g>
+      <g>
+        <text x="66" y="940" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#222222">Private school «Немере»</text>
+      </g>
+      <g>
+        <text x="66" y="976" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#222222">Certificates with honors after</text>
+        <text x="66" y="1002" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#222222">grades 9 and 11; text only</text>
+      </g>
+    </g>
+    <g data-card="academic-statistics">
+      <rect x="46" y="1061" width="343" height="205" rx="16" fill="#f3f3f3" stroke="#555555" stroke-width="1.5" />
+      <text x="66" y="1097" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#222222">Academic snapshot</text>
+      <g>
+        <text x="66" y="1139" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#222222">3rd-year student</text>
+      </g>
+      <g>
+        <text x="66" y="1179" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#222222">20 supplied subjects</text>
+      </g>
+      <g>
+        <text x="66" y="1219" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#222222">Academic facts only</text>
+      </g>
+    </g>
+  </g>
+  <g id="section-subjects" data-section="subjects">
+    <text x="50" y="1310" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#222222">03 / Completed subjects</text>
+    <text x="50" y="1339" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#222222">20 subjects in six categories. Each final</text>
+    <text x="50" y="1362" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#222222">entry includes its reviewed localized title and</text>
+    <text x="50" y="1385" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#222222">summary.</text>
+    <g data-card="subject-category-1">
+      <rect x="46" y="1424" width="343" height="334" rx="16" fill="#f3f3f3" stroke="#555555" stroke-width="1.5" />
+      <text x="64" y="1458" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#222222">Programming and discrete</text>
+      <text x="64" y="1485" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#222222">foundations (6)</text>
+      <g data-course-id="CSCI1102">
+        <text x="64" y="1522" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#222222">CSCI1102 — Discrete Structures</text>
+      </g>
+      <g data-course-id="CSCI2105">
+        <text x="64" y="1555" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#222222">CSCI2105 — Algorithms and Data</text>
+        <text x="64" y="1578" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#222222">Structures</text>
+      </g>
+      <g data-course-id="CSCI2106">
+        <text x="64" y="1611" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#222222">CSCI2106 — Object-Oriented</text>
+        <text x="64" y="1634" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#222222">Programming and Design</text>
+      </g>
+      <g data-course-id="CSCI1103">
+        <text x="64" y="1667" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#222222">CSCI1103 — Programming Principles I</text>
+      </g>
+      <g data-course-id="CSCI1204">
+        <text x="64" y="1700" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#222222">CSCI1204 — Programming Principles II</text>
+      </g>
+      <g data-course-id="INFT2205">
+        <text x="64" y="1733" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#222222">INFT2205 — Web Development</text>
+      </g>
+    </g>
+    <text x="455" y="191" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#222222">03 / Subjects — continued</text>
+    <g data-card="subject-category-2">
+      <rect x="451" y="223" width="343" height="96" rx="16" fill="#f3f3f3" stroke="#555555" stroke-width="1.5" />
+      <text x="469" y="257" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#222222">Databases (1)</text>
+      <g data-course-id="CSCI2104">
+        <text x="469" y="294" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#222222">CSCI2104 — Databases</text>
+      </g>
+    </g>
+    <g data-card="subject-category-3">
+      <rect x="451" y="335" width="343" height="291" rx="16" fill="#f3f3f3" stroke="#555555" stroke-width="1.5" />
+      <text x="469" y="369" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#222222">Systems, networks and</text>
+      <text x="469" y="396" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#222222">protection (4)</text>
+      <g data-course-id="CSE1204">
+        <text x="469" y="433" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#222222">CSE1204 — Applied Cryptography</text>
+      </g>
+      <g data-course-id="INFT1101">
+        <text x="469" y="466" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#222222">INFT1101 — Information and</text>
+        <text x="469" y="489" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#222222">Communication Technologies</text>
+      </g>
+      <g data-course-id="CSCI3115">
+        <text x="469" y="522" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#222222">CSCI3115 — Computer Systems</text>
+        <text x="469" y="545" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#222222">Architecture</text>
+      </g>
+      <g data-course-id="INFT2102">
+        <text x="469" y="578" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#222222">INFT2102 — IT Infrastructure and</text>
+        <text x="469" y="601" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#222222">Computer Networks</text>
+      </g>
+    </g>
+    <g data-card="subject-category-4">
+      <rect x="451" y="642" width="343" height="218" rx="16" fill="#f3f3f3" stroke="#555555" stroke-width="1.5" />
+      <text x="469" y="676" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#222222">Mathematics and statistics (4)</text>
+      <g data-course-id="МАТ 1246">
+        <text x="469" y="713" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#222222">МАТ 1246 — Calculus II</text>
+      </g>
+      <g data-course-id="МАТН1203">
+        <text x="469" y="746" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#222222">МАТН1203 — Linear Algebra for</text>
+        <text x="469" y="769" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#222222">Engineers</text>
+      </g>
+      <g data-course-id="МАТ1245">
+        <text x="469" y="802" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#222222">МАТ1245 — Calculus I</text>
+      </g>
+      <g data-course-id="STAT2201">
+        <text x="469" y="835" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#222222">STAT2201 — Statistics</text>
+      </g>
+    </g>
+    <g data-card="subject-category-5">
+      <rect x="451" y="876" width="343" height="231" rx="16" fill="#f3f3f3" stroke="#555555" stroke-width="1.5" />
+      <text x="469" y="910" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#222222">Languages (3)</text>
+      <g data-course-id="LAN1115">
+        <text x="469" y="947" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#222222">LAN1115 — General Kazakh Language</text>
+        <text x="469" y="970" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#222222">II, A2</text>
+      </g>
+      <g data-course-id="LAN1175">
+        <text x="469" y="1003" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#222222">LAN1175 — General Kazakh Language I,</text>
+        <text x="469" y="1026" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#222222">A1</text>
+      </g>
+      <g data-course-id="LAN1197">
+        <text x="469" y="1059" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#222222">LAN1197 — Foreign Language:</text>
+        <text x="469" y="1082" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#222222">Intermediate English, B1</text>
+      </g>
+    </g>
+    <g data-card="subject-category-6">
+      <rect x="451" y="1123" width="343" height="175" rx="16" fill="#f3f3f3" stroke="#555555" stroke-width="1.5" />
+      <text x="469" y="1157" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#222222">History and social studies (2)</text>
+      <g data-course-id="HUM1101">
+        <text x="469" y="1194" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#222222">HUM1101 — History of Kazakhstan</text>
+      </g>
+      <g data-course-id="HUM1141">
+        <text x="469" y="1227" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#222222">HUM1141 — Social and Political Studies</text>
+        <text x="469" y="1250" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#222222">Module: Political Science, Sociology,</text>
+        <text x="469" y="1273" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#222222">Cultural Studies and Psychology</text>
+      </g>
+    </g>
+  </g>
+  <g id="section-activities" data-section="activities">
+    <g data-card="activities">
+      <rect x="451" y="1314" width="343" height="245" rx="16" fill="#f3f3f3" stroke="#555555" stroke-width="1.5" />
+      <text x="471" y="1350" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#222222">04 / Interests and sport</text>
+      <g>
+        <text x="471" y="1392" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#222222">Computer games, guitar, swimming</text>
+      </g>
+      <g>
+        <text x="471" y="1428" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#222222">Swimming participation and</text>
+        <text x="471" y="1454" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#222222">medals; no unconfirmed count</text>
+      </g>
+      <g>
+        <text x="471" y="1490" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#222222">Muay Thai competition</text>
+        <text x="471" y="1516" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#222222">participation</text>
+      </g>
+    </g>
+  </g>
+  <g id="section-projects" data-section="projects">
+    <text x="860" y="192" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#222222">05 / Projects and skills</text>
+    <g data-card="nfc-presentation">
+      <rect x="856" y="225" width="343" height="238" rx="16" fill="#f3f3f3" stroke="#555555" stroke-width="1.5" />
+      <text x="876" y="261" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#222222">NFC Tags and Their</text>
+      <text x="876" y="291" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#222222">Everyday Applications</text>
+      <g>
+        <text x="876" y="333" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#222222">Grade-10 scientific presentation</text>
+        <text x="876" y="359" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#222222">participation.</text>
+      </g>
+      <g>
+        <text x="876" y="395" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#222222">No implementation, demo or award</text>
+        <text x="876" y="421" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#222222">claimed.</text>
+      </g>
+    </g>
+    <g data-card="self-reported-skills">
+      <rect x="856" y="479" width="343" height="445" rx="16" fill="#f3f3f3" stroke="#555555" stroke-width="1.5" />
+      <text x="876" y="515" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#222222">Self-reported technical skills</text>
+      <g data-item="SK-01">
+        <text x="876" y="557" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#222222">C++</text>
+      </g>
+      <g data-item="SK-02">
+        <text x="876" y="593" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#222222">Python</text>
+      </g>
+      <g data-item="SK-03">
+        <text x="876" y="629" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#222222">Java</text>
+      </g>
+      <g data-item="SK-04">
+        <text x="876" y="665" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#222222">HTML</text>
+      </g>
+      <g data-item="SK-05">
+        <text x="876" y="701" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#222222">JavaScript</text>
+      </g>
+      <g data-item="SK-06">
+        <text x="876" y="737" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#222222">Git</text>
+      </g>
+      <g data-item="SK-07">
+        <text x="876" y="773" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#222222">GitHub</text>
+      </g>
+      <g data-item="SK-08">
+        <text x="876" y="809" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#222222">Networking fundamentals</text>
+      </g>
+      <g data-item="SK-09">
+        <text x="876" y="845" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#222222">Object-oriented programming</text>
+      </g>
+      <g data-item="SK-10">
+        <text x="876" y="881" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#222222">Software project development</text>
+      </g>
+    </g>
+    <g data-card="academic-foundations">
+      <rect x="856" y="940" width="343" height="445" rx="16" fill="#f3f3f3" stroke="#555555" stroke-width="1.5" />
+      <text x="876" y="976" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#222222">Academic foundations</text>
+      <g data-item="AK-01">
+        <text x="876" y="1018" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#222222">Database fundamentals</text>
+      </g>
+      <g data-item="AK-02">
+        <text x="876" y="1054" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#222222">Algorithms and data structures</text>
+      </g>
+      <g data-item="AK-03">
+        <text x="876" y="1090" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#222222">Discrete structures</text>
+      </g>
+      <g data-item="AK-04">
+        <text x="876" y="1126" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#222222">IT infrastructure</text>
+      </g>
+      <g data-item="AK-05">
+        <text x="876" y="1162" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#222222">Computer architecture</text>
+      </g>
+      <g data-item="AK-06">
+        <text x="876" y="1198" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#222222">Applied cryptography</text>
+      </g>
+      <g data-item="AK-07">
+        <text x="876" y="1234" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#222222">Web development fundamentals</text>
+      </g>
+      <g data-item="AK-08">
+        <text x="876" y="1270" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#222222">Linear algebra</text>
+      </g>
+      <g data-item="AK-09">
+        <text x="876" y="1306" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#222222">Calculus</text>
+      </g>
+      <g data-item="AK-10">
+        <text x="876" y="1342" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#222222">Statistics</text>
+      </g>
+    </g>
+  </g>
+  <g id="section-plans" data-section="plans">
+    <g data-card="future-career">
+      <rect x="1261" y="165" width="343" height="240" rx="16" fill="#f3f3f3" stroke="#555555" stroke-width="1.5" />
+      <text x="1281" y="201" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#222222">06 / Future career</text>
+      <g>
+        <text x="1281" y="243" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#222222">System administration and</text>
+        <text x="1281" y="270" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#222222">computer networking, including</text>
+        <text x="1281" y="297" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#222222">network engineering.</text>
+      </g>
+      <g>
+        <text x="1281" y="334" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#222222">Future intentions, not</text>
+        <text x="1281" y="361" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#222222">employment or qualifications.</text>
+      </g>
+    </g>
+  </g>
+  <g id="section-contact" data-section="contact">
+    <g data-card="contact">
+      <rect x="1261" y="421" width="343" height="223" rx="16" fill="#f3f3f3" stroke="#555555" stroke-width="1.5" />
+      <text x="1281" y="457" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#222222">07 / Professional contact</text>
+      <g>
+        <text x="1281" y="499" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#222222">GitHub profile →</text>
+      </g>
+      <g>
+        <text x="1281" y="536" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#222222">LinkedIn profile →</text>
+      </g>
+      <g>
+        <text x="1281" y="573" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#222222">Approved HTTPS links; no</text>
+        <text x="1281" y="600" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#222222">collection form.</text>
+      </g>
+    </g>
+  </g>
+  <g id="section-privacy" data-section="privacy">
+    <g data-card="privacy">
+      <rect x="1261" y="660" width="343" height="219" rx="16" fill="#f3f3f3" stroke="#555555" stroke-width="1.5" />
+      <text x="1281" y="696" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#222222">08 / Privacy</text>
+      <g>
+        <text x="1281" y="738" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#222222">Selected public facts only.</text>
+      </g>
+      <g>
+        <text x="1281" y="774" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#222222">No app storage, analytics or</text>
+        <text x="1281" y="800" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#222222">embeds.</text>
+      </g>
+      <g>
+        <text x="1281" y="836" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#222222">External profile policies apply.</text>
+      </g>
+    </g>
+  </g>
+  <g data-annotation="expanded-menu-state">
+    <text x="1265" y="937" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#222222">Menu open / state inset</text>
+    <g data-target="#intro">
+      <rect x="1261" y="971" width="167" height="46" rx="9" fill="#dedede" stroke="#555555" stroke-width="1.5" />
+      <text x="1273" y="1000" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#222222">Intro</text>
+    </g>
+    <g data-target="#education">
+      <rect x="1437" y="971" width="167" height="46" rx="9" fill="#dedede" stroke="#555555" stroke-width="1.5" />
+      <text x="1449" y="1000" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#222222">Education</text>
+    </g>
+    <g data-target="#subjects">
+      <rect x="1261" y="1029" width="167" height="46" rx="9" fill="#dedede" stroke="#555555" stroke-width="1.5" />
+      <text x="1273" y="1058" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#222222">Subjects</text>
+    </g>
+    <g data-target="#activities">
+      <rect x="1437" y="1029" width="167" height="46" rx="9" fill="#dedede" stroke="#555555" stroke-width="1.5" />
+      <text x="1449" y="1058" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#222222">Activities</text>
+    </g>
+    <g data-target="#projects">
+      <rect x="1261" y="1087" width="167" height="46" rx="9" fill="#dedede" stroke="#555555" stroke-width="1.5" />
+      <text x="1273" y="1116" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#222222">Projects</text>
+    </g>
+    <g data-target="#plans">
+      <rect x="1437" y="1087" width="167" height="46" rx="9" fill="#dedede" stroke="#555555" stroke-width="1.5" />
+      <text x="1449" y="1116" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#222222">Plans</text>
+    </g>
+    <g data-target="#contact">
+      <rect x="1261" y="1145" width="167" height="46" rx="9" fill="#dedede" stroke="#555555" stroke-width="1.5" />
+      <text x="1273" y="1174" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#222222">Contact</text>
+    </g>
+    <g data-target="#privacy">
+      <rect x="1437" y="1145" width="167" height="46" rx="9" fill="#dedede" stroke="#555555" stroke-width="1.5" />
+      <text x="1449" y="1174" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#222222">Privacy</text>
+    </g>
+    <text x="1265" y="1227" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#222222">Languages remain outside Menu. Escape</text>
+    <text x="1265" y="1251" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#222222">closes it and returns focus. Plain anchors</text>
+    <text x="1265" y="1275" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#222222">are the no-script fallback.</text>
+  </g>
+  <text x="30" y="1832" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#222222">Low-fidelity annotations, not final public copy. Final cards grow for KK/RU text and summaries; no clipping or fixed-height scroll boxes.</text>
+  <text x="30" y="1864" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#222222">Report insertion: show panels individually or in two-panel crops to preserve readable text. Violet palette is specified in docs/03_design.md.</text>
+</svg>

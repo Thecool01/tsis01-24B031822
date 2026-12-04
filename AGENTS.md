@@ -4,7 +4,9 @@
 
 This is an original, individually owned KBTU TSIS #01 personal portfolio. Proposed product: a single-page static site in semantic HTML5, CSS3 and vanilla JavaScript for kk/ru/en, with a public HTTPS InfinityFree free subdomain. Proposed exclusions: backend, database, authentication, collection forms, analytics, cookies, browser persistence and runtime dependencies. Personal claims must come from verified student input, never inference or generated biography.
 
-Current authorization is **permanent workflow instructions only**. Modify only `AGENTS.md` to establish the two-phase documentation workflow below. Do not begin or resume an assignment task, modify the website, requirements or other documentation, edit either Word report or any AI exchange, generate artifacts, install dependencies, commit, push, tag or deploy. Preserve all existing work and permanent requirements. Validate this instruction change, report the actual result and stop for human review. This request does not approve Task #02 or authorize its Phase 2 documentation.
+Current authorization is **Task #03, Phase 1 — Engineering work only**. The student states that Task #02 engineering documentation was reviewed and committed; this is not teacher approval. Modify only `docs/03_design.md`, Task #03 artifacts within `docs/diagrams/`, `LICENSES.md` and `AGENTS.md`. Prepare the single-page sitemap, original grayscale desktop/mobile SVG wireframes, two editable PlantUML diagrams, proposed architecture/locale/storage plan and at least three design decisions with trade-offs. Attempt local rendering/validation using existing tools only; report unavailable rendering honestly. Preserve the requirements baseline and approved content inventory. Do not implement the website, edit `src/`, start Task #04, update Word reports, create or modify AI exchanges, install dependencies, use an external rendering service with private content, fabricate teacher approval, commit, push, tag or deploy. Stop for student review before Phase 2 documentation.
+
+The existing Task #03 architecture is provisionally accepted by the student. Current Phase 1 work is the **Dark Bento Grid visual revision**: revise `docs/03_design.md`, the two original grayscale SVG wireframes and their locally rendered PNG previews, and the private-reference/licensing note in `LICENSES.md`. Change sitemap/UML sources or exports only if consistency requires it; retain the static architecture, budgets, privacy, baseline and approved inventory. Add a Bento-versus-linear design decision; validate source/visual/keyboard reading-order intent, all 20 subjects, all eight markers, three locales, SVG bounds and palette contrast. Inspect available local reference imagery only as inspiration; do not copy or redistribute its photograph, branding, graphics, text or statistics. Keep the reference private and report missing requested filenames or unknown rights honestly. No implementation, report/exchange edits, dependency install or later task is authorized; stop for student review before Phase 2.
 
 Use only the student's supplied non-sensitive facts. All content is provisional. Distinguish ten self-reported skills from academic foundations; preserve all 20 supplied course identifiers exactly, including Cyrillic characters and spacing. Treat English/Kazakh course titles and all AI-assisted summaries as working wording requiring student review, not official syllabuses or qualifications. Omit childhood sporting ages, unconfirmed medal counts, competition titles, rankings, dates and championship claims. Describe the NFC entry only as participation in a grade-10 scientific project presentation on the supplied topic. Career plans are future intentions. Use only the supplied GitHub/LinkedIn profile URLs for contact; no Instagram, personal email, phone/address or collection form. Do not collect extra profile information. Link availability remains unverified unless a real check is performed and reported.
 
@@ -20,14 +22,14 @@ Human approval is required before starting a later task, making major scope/arch
 - `AGENTS.md`: agent scope, conventions and acceptance/evidence rules.
 - `LICENSES.md`: current content/asset rights status and source, owner and license of every future reused asset/component.
 - `submission.json`: preserve original keys; complete only when authorized and values are verified.
-- `src/`: future website files corresponding to hosted `htdocs`; untouched in documentation-only T1/T2.
+- `src/`: future website files corresponding to hosted `htdocs`; untouched in requirements/content/design-only T1/T2/T3.
 - `docs/01_requirements.md`, `docs/requirements.csv`: proposed baseline, backlog and traceability.
-- `docs/02_content_privacy.md`: current provisional trilingual inventory, classification, ethics and verification status. `docs/03_design.md`: later architecture and trade-offs.
+- `docs/02_content_privacy.md`: reviewed T2 trilingual inventory, classification, ethics and stated verification limits; unchanged in T3. `docs/03_design.md`: current proposed T3 architecture and trade-offs.
 - `docs/04_testing.md`, `docs/tests.csv`: later actual tests, failures, fixes and security evidence.
 - `docs/05_ai_review.md`: later verified agent review with decision/evidence table.
 - `docs/06_deployment.md`, `docs/07_reflection.md`: later launch evidence and 400-600 word reflection.
 - `docs/08_checkpoints.md`: genuine teacher checkpoint records only; currently blank headings.
-- `docs/diagrams/`: later editable `.mmd`/`.puml` sources, sitemap and desktop/mobile wireframes.
+- `docs/diagrams/`: current T3 editable Mermaid sitemap, PlantUML sequence/component sources, original SVG wireframes and locally available SVG/PNG exports.
 - `docs/evidence/`: later actual screenshots, exact initial implementation prompt and first usable output.
 - `ai/exchange-NN.md`: at least six real exchanges spanning the required stages, when authorized.
 - `submission/`: exact final `01_Report.pdf`, `02_Source.txt`, `03_AI_Evidence.pdf`, `04_Demo.txt`, `05_presentation.pptx`.
@@ -54,6 +56,8 @@ After explicit student approval, document the completed task in the local `01_Re
 Write professional, clear English. Keep each task concise, approximately 1–3 pages excluding necessary diagrams/screenshots, and focus on mandatory university requirements. Include the objective, essential engineering decisions, relevant tables, implementation or task results, actual validation and remaining limitations. Avoid unnecessary explanation and duplication of entire Markdown/CSV inventories. Preserve consistency with repository documentation; distinguish completed work from planned work, and do not invent results, personal information or teacher feedback.
 
 ### AI evidence and transcript integrity
+
+Record substantive engineering interactions in numbered engineering exchanges. Administrative report-writing, document-formatting, pagination/export, screenshot-placement and reporting-workflow configuration interactions must not be recorded as separate engineering exchanges. Substantive engineering corrections must still be recorded: if an interaction changes requirements, architecture, code, tests, security findings or an engineering decision, retain its actual prompt, complete response, correction and verification evidence under the approved documentation workflow. An administrative label does not exempt real engineering corrections from evidence requirements. Apply the Phase 2 approval gate; no exchange record is edited during the current Phase 1 design task.
 
 For every recorded substantive engineering exchange include all of the following:
 
@@ -83,11 +87,11 @@ Use existing screenshots from `docs/evidence/` where relevant. Inspect the files
 
 The working `01_Report.docx` and `03_AI_Evidence.docx` remain local and must not be staged or committed unless explicitly authorized. Do not edit ignore rules or delete/untrack files without authorization. Never commit private university materials, credentials or unnecessary personal information. Preserve the existing rules for public repository data and HTTPS.
 
-Do not commit, push, tag or deploy without explicit approval. Documentation approval is not Git/release approval. At each phase boundary, report the completed authorized work, real validation, remaining defects/limitations and unresolved questions, then stop for human review. Do not treat this permanent workflow as authorization to edit reports or exchange files during the current instructions-only interaction.
+Do not commit, push, tag or deploy without explicit approval. Documentation approval is not Git/release approval. At each phase boundary, report the completed authorized work, real validation, remaining defects/limitations and unresolved questions, then stop for human review. Do not treat this permanent workflow as permission to skip a phase approval gate or modify files outside the current authorized scope.
 
 ## Commands
 
-Run commands from the actual repository root. Read-only `git status --short`, `git diff --stat`, `git diff --check` and targeted `git diff -- AGENTS.md` are appropriate for review. Never claim a check passed without running it and inspecting the result.
+Run commands from the actual repository root. Read-only `git status --short`, `git diff --stat`, `git diff --check` and targeted `git diff -- AGENTS.md LICENSES.md docs/03_design.md docs/diagrams/` are appropriate for review. Never claim a check passed without running it and inspecting the result.
 
 No runnable page, package manifest or test suite currently exists. The following are **planned, unverified commands**, for later authorized work only:
 
@@ -98,7 +102,7 @@ python -m http.server 8000 --bind 127.0.0.1 --directory src
 npx --no-install playwright test
 ```
 
-Loopback development may use `http://127.0.0.1:8000/`; all public hosting/URLs/assets must use HTTPS. Do not install packages or let a command fetch them during documentation-only T1/T2. Document actual prerequisites, tested commands and browser/environment versions when future implementation/testing occurs. Do not add a build system or runtime framework without human approval.
+Loopback development may use `http://127.0.0.1:8000/`; all public hosting/URLs/assets must use HTTPS. Do not install packages or let a command fetch them during requirements/content/design-only T1/T2/T3. Document actual prerequisites, tested commands and browser/environment versions when future implementation/testing occurs. Do not add a build system or runtime framework without human approval.
 
 For T1 CSV validation, use a real CSV parser with strict UTF-8 decoding, the exact header and six fields per record. Check unique/pattern-correct IDs, allowed types, empty FR/NFR parents, US-to-FR/NFR and AC-to-US parents, no missing/cyclic references, at least 10 FR/seven NFR/six US, at least one AC per US, two valid iterations and consistent priorities/iteration inheritance. Compare all root IDs against the backlog and all criteria against the planned verification mapping. Also inspect the actual diff and pre-existing status. Do not create permanent validator files outside the user's allowed scope.
 
@@ -138,7 +142,19 @@ Save real exact prompts and complete responses with tool/date, visible model, st
 
 ## Acceptance criteria
 
-### Current instructions-only change
+### Current Task #03 — Phase 1 engineering design
+
+- Change only `docs/03_design.md`, Task #03 artifacts in `docs/diagrams/`, `LICENSES.md` and `AGENTS.md`; preserve all unrelated work and approved requirements/content.
+- Preserve all existing design-template headings; document one static page, eight marked sections, desktop/mobile navigation, locale data/key parity, safe text updates, coherent failure behavior, temporary in-memory state and InfinityFree static compatibility assumptions.
+- Create `sitemap.mmd`, `wireframe-desktop.svg`, `wireframe-mobile.svg`, `language-switching-sequence.puml` and `website-components.puml` under `docs/diagrams/`. Show 1440 px desktop and 375 px mobile layouts; continuation panels must be labeled as the same page.
+- Model the required sequence participants, HTML lang/metadata updates and current-section preservation; separate browser runtime, hosting and external profile destinations in the component diagram. No backend/database/authentication.
+- Include at least three decisions with context, selected approach, alternative, advantages, disadvantages/trade-offs and valid requirement IDs. Distinguish proposed styling/targets from mandatory university rules.
+- Attempt local rendering with existing tools; save readable exports where available, check syntax/coverage/XML/requirements/markers/privacy/licensing and visually inspect exports. Never claim unavailable Mermaid/UML rendering or future website tests passed. Install no dependencies and send no private content to external renderers.
+- Identify original internal reuse versus actual third-party resources; document verified tool metadata without declaring those tools website runtime dependencies or inventing licenses/permissions.
+- Preserve the permanent two-phase workflow and its exclusion of administrative reporting/formatting from separate engineering exchanges; real engineering corrections remain evidence obligations for later approved documentation.
+- No `src/`, baseline/content, Word report, AI exchange or later-task edits; no commit, push, tag or deployment. Stop for student review before Phase 2.
+
+### Previous permanent-workflow configuration
 
 - Modify only `AGENTS.md`; preserve pre-existing changes in all files.
 - Establish both phases and their explicit student-approval gate, concise main-report rules, all AI evidence fields and exact-transcript/pending-evidence/redaction rules.
@@ -146,7 +162,7 @@ Save real exact prompts and complete responses with tool/date, visible model, st
 - Keep working Word reports local and uncommitted unless explicitly authorized; retain permanent privacy, HTTPS, requirements, testing, integrity and Git approval rules.
 - Perform actual instruction/diff/file-scope checks and stop for human review. No report, exchange, website or other assignment-task edits are authorized now.
 
-### Task #02 engineering acceptance criteria (awaiting student review)
+### Task #02 engineering acceptance criteria (reviewed and committed per student)
 
 - Only `docs/02_content_privacy.md`, `LICENSES.md` and `AGENTS.md` change; preserve template headings, exact repository paths and permanent privacy/browser/evidence rules.
 - All eight content sections have matching kk/ru/en headings and candidate public copy, with translated contact labels; no visible future-site placeholders.
