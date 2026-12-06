@@ -1,0 +1,17 @@
+{
+  "created_at": "2026-12-04T21:53:02.705000+05:00",
+  "source_files": {
+    "index.html": "01fbb906cf6d2a6977cea68b77eadb868499f5df88822ff5b9f6aa91e7daed7d",
+    "assets/localization.js": "0755dfeebcb08daf84f3865c632c67eeb8f5ae2609d6771f4775626c16ea9653",
+    "assets/main.js": "94112960c2b72d329526113b03616c0afa7f9360a24799f8eec0fca7134921c0",
+    "assets/navigation.js": "f78ab09b3e78f8980e8d3701f335aa76a007272f3bad914a8190a807cbd4e3d2",
+    "assets/styles.css": "964f4a59ab105196fec05e0804c9bffc4d8383294707d1d6fc2f52271229ab32",
+    "content/translations.js": "2534972dd5d15a4618dbc27e8b368f2a322f0e16415cdfda5b8198a996888c23"
+  },
+  "preview_url": "http://127.0.0.1:8000/",
+  "environment": {
+    "Chrome": "158.0.8127.89",
+    "Playwright": "1.62.1"
+  },
+  "status": "First usable output captured before code cleanup or visual improvement; immutable historical evidence."
+}

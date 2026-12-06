@@ -1,0 +1,72 @@
+[
+  {
+    "controlledStaleAssets": false,
+    "viewport": 1440,
+    "scrollWidth": 1440,
+    "hero": {
+      "width": 846.65625,
+      "height": 415.9375,
+      "scrollWidth": 955,
+      "display": "block",
+      "gridColumn": "span 8"
+    },
+    "portrait": {
+      "width": 371.34375,
+      "height": 270,
+      "scrollWidth": 371,
+      "display": "block",
+      "gridColumn": "auto"
+    },
+    "education": {
+      "width": 846.65625,
+      "height": 388.734375,
+      "scrollWidth": 845,
+      "display": "block",
+      "gridColumn": "span 8"
+    },
+    "medals": {
+      "width": 1280,
+      "height": 287,
+      "scrollWidth": 1278,
+      "display": "grid",
+      "gridColumn": "1 / -1"
+    },
+    "status": "",
+    "languageEnabled": true
+  },
+  {
+    "controlledStaleAssets": true,
+    "viewport": 1440,
+    "scrollWidth": 1821,
+    "hero": {
+      "width": 846.65625,
+      "height": 838.71875,
+      "scrollWidth": 955,
+      "display": "block",
+      "gridColumn": "span 8"
+    },
+    "portrait": {
+      "width": 480,
+      "height": 640,
+      "scrollWidth": 480,
+      "display": "inline",
+      "gridColumn": "auto"
+    },
+    "education": {
+      "width": 846.65625,
+      "height": 1040.9375,
+      "scrollWidth": 845,
+      "display": "block",
+      "gridColumn": "span 8"
+    },
+    "medals": {
+      "width": 88.34375,
+      "height": 1692.234375,
+      "scrollWidth": 548,
+      "display": "block",
+      "gridColumn": "auto"
+    },
+    "status": "Language switching is unavailable. The complete English portfolio and section links remain available.",
+    "languageEnabled": false
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "name": "desktop",
+    "bounds": [
+      1440,
+      2940
+    ],
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "name": "mobile",
+    "bounds": [
+      1650,
+      2210
+    ],
+    "outside": [],
+    "overlaps": []
+  }
+]

@@ -1,0 +1,395 @@
+{
+  "date": "2026-12-06T20:49:13.591Z",
+  "node": "v24.22.3",
+  "playwright": "1.62.1",
+  "browser": "158.0.8127.108",
+  "scope": "Task #05 refinement regression; same existing assertions with versioned-module URL adaptation; no human linguistic review, screen-reader certification, deployment or comprehensive Task #06 testing",
+  "views": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "cases": [
+        {
+          "locale": "en",
+          "translations": {
+            "texts": true,
+            "labels": true,
+            "alts": true,
+            "title": true,
+            "metadata": true,
+            "skills": 10,
+            "foundations": 10,
+            "invalidCharacters": false
+          },
+          "images": [
+            {
+              "alt": "Portrait of Nikolay Ishutin in a dark suit",
+              "width": 220,
+              "height": 275,
+              "naturalWidth": 400,
+              "naturalHeight": 533,
+              "objectFit": "cover",
+              "currentSrc": "/assets/images/portrait-480.webp"
+            },
+            {
+              "alt": "Student holding a closed school certificate at grade-11 graduation",
+              "width": 128,
+              "height": 204.265625,
+              "naturalWidth": 480,
+              "naturalHeight": 766,
+              "objectFit": "contain",
+              "currentSrc": "/assets/images/graduation-480.webp"
+            },
+            {
+              "alt": "Acoustic guitar beside a soft toy",
+              "width": 116,
+              "height": 154.65625,
+              "naturalWidth": 480,
+              "naturalHeight": 640,
+              "objectFit": "fill",
+              "currentSrc": "/assets/images/guitar-480.webp"
+            },
+            {
+              "alt": "Collection of sporting medals arranged on a carpet",
+              "width": 260,
+              "height": 195,
+              "naturalWidth": 480,
+              "naturalHeight": 360,
+              "objectFit": "contain",
+              "currentSrc": "/assets/images/medals-480.webp"
+            }
+          ],
+          "destinations": [
+            "intro",
+            "education",
+            "subjects",
+            "activities",
+            "projects",
+            "plans",
+            "contact",
+            "privacy"
+          ],
+          "semanticHeadings": true,
+          "reducedMotion": true,
+          "categories": 6,
+          "accessibleCourseIDs": [
+            "CSCI1102",
+            "CSCI2105",
+            "CSCI2106",
+            "CSCI1103",
+            "CSCI1204",
+            "INFT2205",
+            "CSCI2104",
+            "CSE1204",
+            "INFT1101",
+            "CSCI3115",
+            "INFT2102",
+            "МАТ 1246",
+            "МАТН1203",
+            "МАТ1245",
+            "STAT2201",
+            "LAN1115",
+            "LAN1175",
+            "LAN1197",
+            "HUM1101",
+            "HUM1141"
+          ],
+          "keyboardEnterSpace": true,
+          "nativeExpandedState": true,
+          "allExpandCollapse": true,
+          "openCategorySurvivesLanguageSwitch": true,
+          "visibleFocus": {
+            "style": "solid",
+            "width": "3px"
+          },
+          "geometry": {
+            "radius": "20px",
+            "headerWidth": 1280,
+            "headerHeight": 127.296875,
+            "controlsContained": true,
+            "viewport": 1440,
+            "scrollWidth": 1440,
+            "rootOverflow": "visible",
+            "bodyOverflow": "visible"
+          },
+          "typography": {
+            "hero": 64,
+            "section": 28.8,
+            "card": 20,
+            "body": 16,
+            "course": 16,
+            "support": 13,
+            "navigation": 14,
+            "stat": 44,
+            "devicePixelRatio": 1,
+            "visualScale": 1
+          }
+        },
+        {
+          "locale": "ru",
+          "translations": {
+            "texts": true,
+            "labels": true,
+            "alts": true,
+            "title": true,
+            "metadata": true,
+            "skills": 10,
+            "foundations": 10,
+            "invalidCharacters": false
+          },
+          "images": [
+            {
+              "alt": "Портрет Николая Ишутина в тёмном костюме",
+              "width": 220,
+              "height": 275,
+              "naturalWidth": 400,
+              "naturalHeight": 533,
+              "objectFit": "cover",
+              "currentSrc": "/assets/images/portrait-480.webp"
+            },
+            {
+              "alt": "Ученик с закрытым школьным аттестатом на выпускном 11-го класса",
+              "width": 128,
+              "height": 204.265625,
+              "naturalWidth": 480,
+              "naturalHeight": 766,
+              "objectFit": "contain",
+              "currentSrc": "/assets/images/graduation-480.webp"
+            },
+            {
+              "alt": "Акустическая гитара рядом с мягкой игрушкой",
+              "width": 116,
+              "height": 154.65625,
+              "naturalWidth": 480,
+              "naturalHeight": 640,
+              "objectFit": "fill",
+              "currentSrc": "/assets/images/guitar-480.webp"
+            },
+            {
+              "alt": "Коллекция спортивных медалей, разложенных на ковре",
+              "width": 260,
+              "height": 195,
+              "naturalWidth": 480,
+              "naturalHeight": 360,
+              "objectFit": "contain",
+              "currentSrc": "/assets/images/medals-480.webp"
+            }
+          ],
+          "destinations": [
+            "intro",
+            "education",
+            "subjects",
+            "activities",
+            "projects",
+            "plans",
+            "contact",
+            "privacy"
+          ],
+          "semanticHeadings": true,
+          "reducedMotion": true,
+          "categories": 6,
+          "accessibleCourseIDs": [
+            "CSCI1102",
+            "CSCI2105",
+            "CSCI2106",
+            "CSCI1103",
+            "CSCI1204",
+            "INFT2205",
+            "CSCI2104",
+            "CSE1204",
+            "INFT1101",
+            "CSCI3115",
+            "INFT2102",
+            "МАТ 1246",
+            "МАТН1203",
+            "МАТ1245",
+            "STAT2201",
+            "LAN1115",
+            "LAN1175",
+            "LAN1197",
+            "HUM1101",
+            "HUM1141"
+          ],
+          "keyboardEnterSpace": true,
+          "nativeExpandedState": true,
+          "allExpandCollapse": true,
+          "openCategorySurvivesLanguageSwitch": true,
+          "visibleFocus": {
+            "style": "solid",
+            "width": "3px"
+          },
+          "geometry": {
+            "radius": "20px",
+            "headerWidth": 1280,
+            "headerHeight": 127.296875,
+            "controlsContained": true,
+            "viewport": 1440,
+            "scrollWidth": 1440,
+            "rootOverflow": "visible",
+            "bodyOverflow": "visible"
+          },
+          "typography": {
+            "hero": 64,
+            "section": 28.8,
+            "card": 20,
+            "body": 16,
+            "course": 16,
+            "support": 13,
+            "navigation": 14,
+            "stat": 44,
+            "devicePixelRatio": 1,
+            "visualScale": 1
+          }
+        },
+        {
+          "locale": "kk",
+          "translations": {
+            "texts": true,
+            "labels": true,
+            "alts": true,
+            "title": true,
+            "metadata": true,
+            "skills": 10,
+            "foundations": 10,
+            "invalidCharacters": false
+          },
+          "images": [
+            {
+              "alt": "Қара костюмдегі Николай Ишутиннің портреті",
+              "width": 220,
+              "height": 275,
+              "naturalWidth": 400,
+              "naturalHeight": 533,
+              "objectFit": "cover",
+              "currentSrc": "/assets/images/portrait-480.webp"
+            },
+            {
+              "alt": "11-сынып бітіру кешінде жабық мектеп аттестатын ұстап тұрған оқушы",
+              "width": 128,
+              "height": 204.265625,
+              "naturalWidth": 480,
+              "naturalHeight": 766,
+              "objectFit": "contain",
+              "currentSrc": "/assets/images/graduation-480.webp"
+            },
+            {
+              "alt": "Жұмсақ ойыншықтың жанындағы акустикалық гитара",
+              "width": 116,
+              "height": 154.65625,
+              "naturalWidth": 480,
+              "naturalHeight": 640,
+              "objectFit": "fill",
+              "currentSrc": "/assets/images/guitar-480.webp"
+            },
+            {
+              "alt": "Кілемге жайылған спорттық медальдар жинағы",
+              "width": 260,
+              "height": 195,
+              "naturalWidth": 480,
+              "naturalHeight": 360,
+              "objectFit": "contain",
+              "currentSrc": "/assets/images/medals-480.webp"
+            }
+          ],
+          "destinations": [
+            "intro",
+            "education",
+            "subjects",
+            "activities",
+            "projects",
+            "plans",
+            "contact",
+            "privacy"
+          ],
+          "semanticHeadings": true,
+          "reducedMotion": true,
+          "categories": 6,
+          "accessibleCourseIDs": [
+            "CSCI1102",
+            "CSCI2105",
+            "CSCI2106",
+            "CSCI1103",
+            "CSCI1204",
+            "INFT2205",
+            "CSCI2104",
+            "CSE1204",
+            "INFT1101",
+            "CSCI3115",
+            "INFT2102",
+            "МАТ 1246",
+            "МАТН1203",
+            "МАТ1245",
+            "STAT2201",
+            "LAN1115",
+            "LAN1175",
+            "LAN1197",
+            "HUM1101",
+            "HUM1141"
+          ],
+          "keyboardEnterSpace": true,
+          "nativeExpandedState": true,
+          "allExpandCollapse": true,
+          "openCategorySurvivesLanguageSwitch": true,
+          "visibleFocus": {
+            "style": "solid",
+            "width": "3px"
+          },
+          "geometry": {
+            "radius": "20px",
+            "headerWidth": 1280,
+            "headerHeight": 127.296875,
+            "controlsContained": true,
+            "viewport": 1440,
+            "scrollWidth": 1440,
+            "rootOverflow": "visible",
+            "bodyOverflow": "visible"
+          },
+          "typography": {
+            "hero": 64,
+            "section": 28.8,
+            "card": 20,
+            "body": 16,
+            "course": 16,
+            "support": 13,
+            "navigation": 14,
+            "stat": 44,
+            "devicePixelRatio": 1,
+            "visualScale": 1
+          }
+        }
+      ],
+      "initialPerformance": {
+        "requests": 10,
+        "decodedBytes": 218686,
+        "resources": [
+          "/",
+          "/assets/styles.css",
+          "/assets/main.js",
+          "/assets/images/portrait-480.webp",
+          "/assets/navigation.js",
+          "/assets/localization.js",
+          "/assets/images/graduation-480.webp",
+          "/assets/images/guitar-480.webp",
+          "/assets/images/medals-480.webp",
+          "/content/translations.js"
+        ]
+      },
+      "performanceAfterAllSections": {
+        "requests": 10,
+        "decodedBytes": 218686,
+        "cookies": "",
+        "localStorageKeys": [],
+        "sessionStorageKeys": [],
+        "collapsedPageHeight": 4045
+      },
+      "errors": [],
+      "failed": []
+    }
+  ],
+  "noScript": [],
+  "failures": [
+    "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n2 !== 0\n\n    at [PRIVACY REDACTION: local repository root]\\docs\\evidence\\t5-refinement\\browser-check.cjs:58:177"
+  ],
+  "result": "FAIL"
+}

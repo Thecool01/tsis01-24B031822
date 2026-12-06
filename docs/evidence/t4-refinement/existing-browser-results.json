@@ -1,0 +1,451 @@
+{
+  "date": "2026-12-04T18:17:45.196Z",
+  "node": "v24.22.3",
+  "playwright": "1.62.1",
+  "browser": "158.0.8127.89",
+  "base": "http://127.0.0.1:8000/",
+  "scope": "Task #04 implementation smoke only; no formal Task #05/#06 acceptance or deployment",
+  "views": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "cases": [
+        {
+          "locale": "en",
+          "lang": "en",
+          "title": "Nikolay Ishutin — Student Portfolio",
+          "expectedTitle": "Nikolay Ishutin — Student Portfolio",
+          "description": "Education, interests and future plans of Nikolay Ishutin, a third-year Information Systems student at KBTU.",
+          "expectedDescription": "Education, interests and future plans of Nikolay Ishutin, a third-year Information Systems student at KBTU.",
+          "mismatches": [],
+          "labels": true,
+          "sections": [
+            "intro",
+            "education",
+            "subjects",
+            "activities",
+            "projects",
+            "plans",
+            "contact",
+            "privacy"
+          ],
+          "courses": 20,
+          "skills": 10,
+          "foundations": 10,
+          "width": 1440,
+          "scrollWidth": 1440,
+          "selected": [
+            "en"
+          ],
+          "buttonColor": "rgb(192, 132, 252)",
+          "destinations": [
+            "intro",
+            "education",
+            "subjects",
+            "activities",
+            "projects",
+            "plans",
+            "contact",
+            "privacy"
+          ],
+          "sectionPreserved": true
+        },
+        {
+          "locale": "ru",
+          "lang": "ru",
+          "title": "Ишутин Николай — студенческое портфолио",
+          "expectedTitle": "Ишутин Николай — студенческое портфолио",
+          "description": "Образование, интересы и планы Ишутина Николая, студента третьего курса специальности «Информационные системы» в KBTU.",
+          "expectedDescription": "Образование, интересы и планы Ишутина Николая, студента третьего курса специальности «Информационные системы» в KBTU.",
+          "mismatches": [],
+          "labels": true,
+          "sections": [
+            "intro",
+            "education",
+            "subjects",
+            "activities",
+            "projects",
+            "plans",
+            "contact",
+            "privacy"
+          ],
+          "courses": 20,
+          "skills": 10,
+          "foundations": 10,
+          "width": 1440,
+          "scrollWidth": 1440,
+          "selected": [
+            "ru"
+          ],
+          "buttonColor": "rgb(192, 132, 252)",
+          "destinations": [
+            "intro",
+            "education",
+            "subjects",
+            "activities",
+            "projects",
+            "plans",
+            "contact",
+            "privacy"
+          ],
+          "sectionPreserved": true
+        },
+        {
+          "locale": "kk",
+          "lang": "kk",
+          "title": "Николай Ишутин — студенттік портфолио",
+          "expectedTitle": "Николай Ишутин — студенттік портфолио",
+          "description": "KBTU университетінің «Ақпараттық жүйелер» мамандығының 3-курс студенті Николай Ишутиннің білімі, қызығушылықтары мен болашақ жоспарлары.",
+          "expectedDescription": "KBTU университетінің «Ақпараттық жүйелер» мамандығының 3-курс студенті Николай Ишутиннің білімі, қызығушылықтары мен болашақ жоспарлары.",
+          "mismatches": [],
+          "labels": true,
+          "sections": [
+            "intro",
+            "education",
+            "subjects",
+            "activities",
+            "projects",
+            "plans",
+            "contact",
+            "privacy"
+          ],
+          "courses": 20,
+          "skills": 10,
+          "foundations": 10,
+          "width": 1440,
+          "scrollWidth": 1440,
+          "selected": [
+            "kk"
+          ],
+          "buttonColor": "rgb(192, 132, 252)",
+          "destinations": [
+            "intro",
+            "education",
+            "subjects",
+            "activities",
+            "projects",
+            "plans",
+            "contact",
+            "privacy"
+          ],
+          "sectionPreserved": true
+        }
+      ],
+      "errors": [],
+      "failed": [],
+      "performance": {
+        "firstPartyRequests": 6,
+        "decodedBytes": 90458,
+        "resources": [
+          "/",
+          "/assets/styles.css",
+          "/assets/main.js",
+          "/assets/navigation.js",
+          "/assets/localization.js",
+          "/content/translations.js"
+        ],
+        "cookies": "",
+        "localStorageKeys": [],
+        "sessionStorageKeys": []
+      },
+      "reducedMotion": true
+    },
+    {
+      "name": "tablet",
+      "width": 768,
+      "height": 1000,
+      "cases": [
+        {
+          "locale": "en",
+          "lang": "en",
+          "title": "Nikolay Ishutin — Student Portfolio",
+          "expectedTitle": "Nikolay Ishutin — Student Portfolio",
+          "description": "Education, interests and future plans of Nikolay Ishutin, a third-year Information Systems student at KBTU.",
+          "expectedDescription": "Education, interests and future plans of Nikolay Ishutin, a third-year Information Systems student at KBTU.",
+          "mismatches": [],
+          "labels": true,
+          "sections": [
+            "intro",
+            "education",
+            "subjects",
+            "activities",
+            "projects",
+            "plans",
+            "contact",
+            "privacy"
+          ],
+          "courses": 20,
+          "skills": 10,
+          "foundations": 10,
+          "width": 768,
+          "scrollWidth": 768,
+          "selected": [
+            "en"
+          ],
+          "buttonColor": "rgb(192, 132, 252)",
+          "destinations": [
+            "intro",
+            "education",
+            "subjects",
+            "activities",
+            "projects",
+            "plans",
+            "contact",
+            "privacy"
+          ],
+          "sectionPreserved": true
+        },
+        {
+          "locale": "ru",
+          "lang": "ru",
+          "title": "Ишутин Николай — студенческое портфолио",
+          "expectedTitle": "Ишутин Николай — студенческое портфолио",
+          "description": "Образование, интересы и планы Ишутина Николая, студента третьего курса специальности «Информационные системы» в KBTU.",
+          "expectedDescription": "Образование, интересы и планы Ишутина Николая, студента третьего курса специальности «Информационные системы» в KBTU.",
+          "mismatches": [],
+          "labels": true,
+          "sections": [
+            "intro",
+            "education",
+            "subjects",
+            "activities",
+            "projects",
+            "plans",
+            "contact",
+            "privacy"
+          ],
+          "courses": 20,
+          "skills": 10,
+          "foundations": 10,
+          "width": 768,
+          "scrollWidth": 768,
+          "selected": [
+            "ru"
+          ],
+          "buttonColor": "rgb(192, 132, 252)",
+          "destinations": [
+            "intro",
+            "education",
+            "subjects",
+            "activities",
+            "projects",
+            "plans",
+            "contact",
+            "privacy"
+          ],
+          "sectionPreserved": true
+        },
+        {
+          "locale": "kk",
+          "lang": "kk",
+          "title": "Николай Ишутин — студенттік портфолио",
+          "expectedTitle": "Николай Ишутин — студенттік портфолио",
+          "description": "KBTU университетінің «Ақпараттық жүйелер» мамандығының 3-курс студенті Николай Ишутиннің білімі, қызығушылықтары мен болашақ жоспарлары.",
+          "expectedDescription": "KBTU университетінің «Ақпараттық жүйелер» мамандығының 3-курс студенті Николай Ишутиннің білімі, қызығушылықтары мен болашақ жоспарлары.",
+          "mismatches": [],
+          "labels": true,
+          "sections": [
+            "intro",
+            "education",
+            "subjects",
+            "activities",
+            "projects",
+            "plans",
+            "contact",
+            "privacy"
+          ],
+          "courses": 20,
+          "skills": 10,
+          "foundations": 10,
+          "width": 768,
+          "scrollWidth": 768,
+          "selected": [
+            "kk"
+          ],
+          "buttonColor": "rgb(192, 132, 252)",
+          "destinations": [
+            "intro",
+            "education",
+            "subjects",
+            "activities",
+            "projects",
+            "plans",
+            "contact",
+            "privacy"
+          ],
+          "sectionPreserved": true
+        }
+      ],
+      "errors": [],
+      "failed": [],
+      "performance": {
+        "firstPartyRequests": 6,
+        "decodedBytes": 90458,
+        "resources": [
+          "/",
+          "/assets/styles.css",
+          "/assets/main.js",
+          "/assets/navigation.js",
+          "/assets/localization.js",
+          "/content/translations.js"
+        ],
+        "cookies": "",
+        "localStorageKeys": [],
+        "sessionStorageKeys": []
+      },
+      "reducedMotion": true
+    },
+    {
+      "name": "mobile",
+      "width": 375,
+      "height": 900,
+      "cases": [
+        {
+          "locale": "en",
+          "lang": "en",
+          "title": "Nikolay Ishutin — Student Portfolio",
+          "expectedTitle": "Nikolay Ishutin — Student Portfolio",
+          "description": "Education, interests and future plans of Nikolay Ishutin, a third-year Information Systems student at KBTU.",
+          "expectedDescription": "Education, interests and future plans of Nikolay Ishutin, a third-year Information Systems student at KBTU.",
+          "mismatches": [],
+          "labels": true,
+          "sections": [
+            "intro",
+            "education",
+            "subjects",
+            "activities",
+            "projects",
+            "plans",
+            "contact",
+            "privacy"
+          ],
+          "courses": 20,
+          "skills": 10,
+          "foundations": 10,
+          "width": 375,
+          "scrollWidth": 375,
+          "selected": [
+            "en"
+          ],
+          "buttonColor": "rgb(192, 132, 252)",
+          "destinations": [
+            "intro",
+            "education",
+            "subjects",
+            "activities",
+            "projects",
+            "plans",
+            "contact",
+            "privacy"
+          ],
+          "sectionPreserved": true
+        },
+        {
+          "locale": "ru",
+          "lang": "ru",
+          "title": "Ишутин Николай — студенческое портфолио",
+          "expectedTitle": "Ишутин Николай — студенческое портфолио",
+          "description": "Образование, интересы и планы Ишутина Николая, студента третьего курса специальности «Информационные системы» в KBTU.",
+          "expectedDescription": "Образование, интересы и планы Ишутина Николая, студента третьего курса специальности «Информационные системы» в KBTU.",
+          "mismatches": [],
+          "labels": true,
+          "sections": [
+            "intro",
+            "education",
+            "subjects",
+            "activities",
+            "projects",
+            "plans",
+            "contact",
+            "privacy"
+          ],
+          "courses": 20,
+          "skills": 10,
+          "foundations": 10,
+          "width": 375,
+          "scrollWidth": 375,
+          "selected": [
+            "ru"
+          ],
+          "buttonColor": "rgb(192, 132, 252)",
+          "destinations": [
+            "intro",
+            "education",
+            "subjects",
+            "activities",
+            "projects",
+            "plans",
+            "contact",
+            "privacy"
+          ],
+          "sectionPreserved": true
+        },
+        {
+          "locale": "kk",
+          "lang": "kk",
+          "title": "Николай Ишутин — студенттік портфолио",
+          "expectedTitle": "Николай Ишутин — студенттік портфолио",
+          "description": "KBTU университетінің «Ақпараттық жүйелер» мамандығының 3-курс студенті Николай Ишутиннің білімі, қызығушылықтары мен болашақ жоспарлары.",
+          "expectedDescription": "KBTU университетінің «Ақпараттық жүйелер» мамандығының 3-курс студенті Николай Ишутиннің білімі, қызығушылықтары мен болашақ жоспарлары.",
+          "mismatches": [],
+          "labels": true,
+          "sections": [
+            "intro",
+            "education",
+            "subjects",
+            "activities",
+            "projects",
+            "plans",
+            "contact",
+            "privacy"
+          ],
+          "courses": 20,
+          "skills": 10,
+          "foundations": 10,
+          "width": 375,
+          "scrollWidth": 375,
+          "selected": [
+            "kk"
+          ],
+          "buttonColor": "rgb(192, 132, 252)",
+          "destinations": [
+            "intro",
+            "education",
+            "subjects",
+            "activities",
+            "projects",
+            "plans",
+            "contact",
+            "privacy"
+          ],
+          "sectionPreserved": true
+        }
+      ],
+      "errors": [],
+      "failed": [],
+      "performance": {
+        "firstPartyRequests": 6,
+        "decodedBytes": 90458,
+        "resources": [
+          "/",
+          "/assets/styles.css",
+          "/assets/main.js",
+          "/assets/navigation.js",
+          "/assets/localization.js",
+          "/content/translations.js"
+        ],
+        "cookies": "",
+        "localStorageKeys": [],
+        "sessionStorageKeys": []
+      },
+      "reducedMotion": true
+    }
+  ],
+  "failures": [],
+  "noJavaScriptFallback": true,
+  "invalidLocaleRetainsEnglish": true,
+  "missingModuleKeepsReadableEnglishAndNavigation": true,
+  "invalidInitialMetadataKeepsStaticFallback": true,
+  "result": "PASS"
+}

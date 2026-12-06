@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-06T18:35:31.017Z",
+  "node": "v24.22.3",
+  "playwright": "1.62.1",
+  "browser": "158.0.8127.89",
+  "scope": "Task #05 local Chrome checks; no human linguistic review, screen-reader certification, deployment or comprehensive Task #06 testing",
+  "views": [],
+  "noScript": [],
+  "failures": [
+    "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n+ actual - expected\n\n+ ''\n- 'subjects-heading'\n\n    at [PRIVACY REDACTION: local repository root]\\docs\\evidence\\t5\\browser-check.cjs:37:14"
+  ],
+  "result": "FAIL"
+}

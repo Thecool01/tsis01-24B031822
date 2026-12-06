@@ -1,0 +1,10 @@
+{
+  "command": [
+    "python.exe",
+    "-X",
+    "utf8",
+    "docs/evidence/t5/source-check.py"
+  ],
+  "exitCode": 0,
+  "output": "PASS: six UTF-8 files, 98564 authored bytes; 3 matching locale schemas; 20 exact course IDs/titles/summaries per locale; 10 skills + 10 foundations; every public-copy row preserved.\nPASS: balanced generated HTML, one leading h1, 8 stable sections, required controls, unique IDs, complete default-English text/metadata, local asset paths, approved links, limited privacy/dependency pattern review; immutable first-output hashes match.\nLIMITS: structural/pattern smoke checks, not HTML certification, comprehensive security, fluent translation review or formal acceptance.\nPASS: 4 localized images, 8 existing responsive WebP variants, no EXIF, correct intrinsic dimensions, lazy loading; six independent disclosures and complete source parity.\n{\"contrastPairs\": [{\"foreground\": \"#f1f0f5\", \"background\": \"#0c0c14\", \"ratio\": 17.18}, {\"foreground\": \"#f1f0f5\", \"background\": \"#1c192b\", \"ratio\": 15.14}, {\"foreground\": \"#b7aec9\", \"background\": \"#1c192b\", \"ratio\": 8.1}, {\"foreground\": \"#c084fc\", \"background\": \"#1c192b\", \"ratio\": 6.5}, {\"foreground\": \"#c084fc\", \"background\": \"#0c0c14\", \"ratio\": 7.37}, {\"foreground\": \"#0c0c14\", \"background\": \"#c084fc\", \"ratio\": 7.37}, {\"foreground\": \"#f1f0f5\", \"background\": \"#362747\", \"ratio\": 12.04}, {\"foreground\": \"#b7aec9\", \"background\": \"#191126\", \"ratio\": 8.62}], \"minimumRatio\": 6.5, \"result\": \"PASS\"}\nPASS: new multilingual inventory rows exactly match translations; medal statistics 22/13/7/2, no excluded coursework projects.\n"
+}

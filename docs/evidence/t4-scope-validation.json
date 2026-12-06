@@ -1,0 +1,96 @@
+{
+  "checked_at": "2026-12-04T22:16:25.183196+05:00",
+  "scope": "Task #04 Phase 1 file-boundary audit; full Git check has known pre-existing finding",
+  "audit_result": "PASS",
+  "checks": {
+    "only_three_existing_docs_changed": true,
+    "no_deletions": true,
+    "new_files_in_scope": true,
+    "unhashed_Word_metadata_unchanged": true,
+    "pre_existing_gitignore_preserved": true,
+    "HEAD_unchanged": true,
+    "no_staged_changes": true,
+    "full_diff_only_known_pre_existing_whitespace": true,
+    "scoped_diff_check_pass": true,
+    "exact_initial_prompt": true,
+    "first_sources_immutable": true,
+    "first_manifest_unchanged": true,
+    "first_screenshots_unchanged": true,
+    "first_smoke_unchanged": true,
+    "final_captures_match": true,
+    "final_source_size_matches_browser": true,
+    "permanent_workflow_preserved": true,
+    "previous_licenses_preserved": true,
+    "PNG_signatures_and_sizes_valid": true
+  },
+  "changed_existing_files": [
+    "AGENTS.md",
+    "LICENSES.md",
+    "README.md"
+  ],
+  "new_source_files": [
+    "src/assets/localization.js",
+    "src/assets/main.js",
+    "src/assets/navigation.js",
+    "src/assets/styles.css",
+    "src/content/translations.js",
+    "src/index.html"
+  ],
+  "new_files_total": 46,
+  "new_evidence_files": 40,
+  "deleted_files": [],
+  "unchanged_initial_hash_count": 46,
+  "initial_hash_unavailable": [
+    {
+      "file": "01_Report.docx",
+      "initial_hash_unavailable": true,
+      "size_and_mtime_unchanged": true
+    },
+    {
+      "file": "03_AI_Evidence.docx",
+      "initial_hash_unavailable": true,
+      "size_and_mtime_unchanged": true
+    }
+  ],
+  "HEAD": "fe5ce71f004e9c523d94f64f086d31f6c9571e09",
+  "index_entries": 45,
+  "git_checks": [
+    {
+      "command": "git diff --cached --exit-code",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": "git diff --check",
+      "exit_code": 2,
+      "stdout": ".gitignore:29: trailing whitespace.\n+/ai-transcripts/    \n",
+      "stderr": ""
+    },
+    {
+      "command": "git diff --check -- AGENTS.md README.md LICENSES.md",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "PNG_captures": 22,
+  "authored_source_bytes": 77370,
+  "source_sha256": {
+    "index.html": "871231d2b0ba7bd8281e7b961b399141debc9ee80cbd626c1ae6cb232ba15c2b",
+    "assets/localization.js": "e3d957abdae6ab7bc2f2a3ba551aee2ca696cb0d8eed7779ab2f55aca5511f90",
+    "assets/main.js": "94112960c2b72d329526113b03616c0afa7f9360a24799f8eec0fca7134921c0",
+    "assets/navigation.js": "8aa47e4af18dd42aefd256500b5f7a4cd4f4e9daafd206aeb40a370c5cfa050c",
+    "assets/styles.css": "586a29f212b56189b2371202285d84f8e3a573b33d52c817d798efb326184d20",
+    "content/translations.js": "2534972dd5d15a4618dbc27e8b368f2a322f0e16415cdfda5b8198a996888c23"
+  },
+  "audit_harness_notes": [
+    "The initial index text capture was empty. Direct index-to-HEAD comparison and git diff --cached confirmed no staged changes; an earlier direct comparison to the empty capture failed.",
+    "A first final-audit assertion expected the PowerShell wrapper exit 1. Direct subprocess measurement established Git native exit 2 for the existing whitespace; the assertion and documentation were corrected. Neither audit-harness issue changes website results."
+  ],
+  "limitations": [
+    "Initial Word hashes unavailable; only unchanged size/mtime verified.",
+    "Full git diff --check exit 2 is from preserved pre-existing .gitignore whitespace.",
+    "No formal Task #05/#06 acceptance or deployment."
+  ]
+}

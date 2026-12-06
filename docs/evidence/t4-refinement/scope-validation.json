@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-04T23:37:45.816190+05:00",
+  "result": "PASS",
+  "checks": {
+    "exact_changed_file_scope": true,
+    "no_deleted_files": true,
+    "new_files_only_in_separate_refinement_evidence": true,
+    "unhashable_Word_metadata_unchanged": true,
+    "all_previous_evidence_unchanged": true,
+    "requirements_inventory_sitemap_UML_and_LICENSES_preserved": true,
+    "first_usable_source_hashes_match": true,
+    "permanent_workflow_preserved": true,
+    "new_request_byte_exact": true,
+    "HEAD_unchanged": true,
+    "index_unchanged": true,
+    "no_staged_changes": true,
+    "diff_check_pass": true,
+    "browser_tests_pass": true,
+    "source_bytes_match_browser": true,
+    "saved_browser_script_identical_to_executed_script": true,
+    "screenshots_match_genuine_final_captures": true,
+    "preview_HTTP_200_serves_final_HTML": true
+  },
+  "changed_since_refinement_start": [
+    ".gitignore",
+    "AGENTS.md",
+    "README.md",
+    "docs/03_design.md",
+    "docs/diagrams/wireframe-desktop.png",
+    "docs/diagrams/wireframe-desktop.svg",
+    "docs/diagrams/wireframe-mobile.png",
+    "docs/diagrams/wireframe-mobile.svg",
+    "src/assets/navigation.js",
+    "src/assets/styles.css",
+    "src/content/translations.js",
+    "src/index.html"
+  ],
+  "new_evidence_files": 36,
+  "new_evidence_paths": [
+    "docs/evidence/t4-refinement/VALIDATION.md",
+    "docs/evidence/t4-refinement/before-browser.json",
+    "docs/evidence/t4-refinement/before-desktop-scrolled.png",
+    "docs/evidence/t4-refinement/before-desktop.png",
+    "docs/evidence/t4-refinement/before-header-edge.png",
+    "docs/evidence/t4-refinement/before-mobile-scrolled.png",
+    "docs/evidence/t4-refinement/before-mobile.png",
+    "docs/evidence/t4-refinement/before-tablet-scrolled.png",
+    "docs/evidence/t4-refinement/before-tablet.png",
+    "docs/evidence/t4-refinement/browser-harness-run-01.json",
+    "docs/evidence/t4-refinement/browser-smoke.cjs",
+    "docs/evidence/t4-refinement/check-wireframe-bounds.cjs",
+    "docs/evidence/t4-refinement/desktop-collapsed-full.png",
+    "docs/evidence/t4-refinement/desktop-en-top.png",
+    "docs/evidence/t4-refinement/desktop-kk-top.png",
+    "docs/evidence/t4-refinement/desktop-ru-top.png",
+    "docs/evidence/t4-refinement/desktop-subjects-expanded.png",
+    "docs/evidence/t4-refinement/existing-browser-results.json",
+    "docs/evidence/t4-refinement/final-check-command-results.json",
+    "docs/evidence/t4-refinement/git-command-results.json",
+    "docs/evidence/t4-refinement/initial-source-command-results.json",
+    "docs/evidence/t4-refinement/mobile-en-top.png",
+    "docs/evidence/t4-refinement/mobile-kk-top.png",
+    "docs/evidence/t4-refinement/mobile-ru-top.png",
+    "docs/evidence/t4-refinement/mobile-subject-interaction.png",
+    "docs/evidence/t4-refinement/mobile-subjects-expanded.png",
+    "docs/evidence/t4-refinement/refinement-browser-results.json",
+    "docs/evidence/t4-refinement/render-wireframes.cjs",
+    "docs/evidence/t4-refinement/request.md",
+    "docs/evidence/t4-refinement/scope-validation.json",
+    "docs/evidence/t4-refinement/source-check.py",
+    "docs/evidence/t4-refinement/tablet-en-top.png",
+    "docs/evidence/t4-refinement/tablet-kk-top.png",
+    "docs/evidence/t4-refinement/tablet-ru-top.png",
+    "docs/evidence/t4-refinement/tablet-subjects-expanded.png",
+    "docs/evidence/t4-refinement/wireframe-browser-bounds.json"
+  ],
+  "deleted": [],
+  "unchanged_initial_file_hashes": 83,
+  "unavailable_initial_hashes": [
+    {
+      "file": "01_Report.docx",
+      "initial_hash_unavailable": true,
+      "size_and_mtime_unchanged": true
+    },
+    {
+      "file": "03_AI_Evidence.docx",
+      "initial_hash_unavailable": true,
+      "size_and_mtime_unchanged": true
+    }
+  ],
+  "HEAD": "fe5ce71f004e9c523d94f64f086d31f6c9571e09",
+  "git_commands": [
+    {
+      "command": "git diff --check",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": "git diff --cached --exit-code",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "authored_source_bytes": 90458,
+  "source_sha256": {
+    "index.html": "a8749c6939f6c9549d085b5df2e4d8f1f1ac1fd0dbfcc4f97cdce71b6ac58990",
+    "assets/localization.js": "e3d957abdae6ab7bc2f2a3ba551aee2ca696cb0d8eed7779ab2f55aca5511f90",
+    "assets/main.js": "94112960c2b72d329526113b03616c0afa7f9360a24799f8eec0fca7134921c0",
+    "assets/navigation.js": "1d0dbd890d2d8fb49ff9838a76f29ac023ecb80af2d6f3577b6bab660a277af6",
+    "assets/styles.css": "0eed37f87f000b592cc6cccda24b005aacf1449e2c4f8b3b566c20c33778f797",
+    "content/translations.js": "6657edb88bf5868858cf0a198ab5f3a5797e9783c464d83ae74a5973115ac955"
+  },
+  "new_browser_PNGs": 21,
+  "limits": [
+    "Initial Word hashes unavailable: only unchanged size/mtime checked.",
+    "T4 implementation refinement smoke only, not formal T5/T6 or full accessibility/security acceptance."
+  ]
+}

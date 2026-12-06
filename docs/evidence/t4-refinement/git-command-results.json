@@ -1,0 +1,32 @@
+[
+  {
+    "command": "git diff --check",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "command": "git check-ignore --no-index personal-photos/not-created.jpg",
+    "exit_code": 0,
+    "stdout": "personal-photos/not-created.jpg\n",
+    "stderr": ""
+  },
+  {
+    "command": "git check-ignore --no-index src/assets/images/future-approved.jpg",
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "command": "git diff --cached --exit-code",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "command": "git --version",
+    "exit_code": 0,
+    "stdout": "git version 2.54.0.windows.1\n",
+    "stderr": ""
+  }
+]

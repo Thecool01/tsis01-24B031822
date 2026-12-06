@@ -2,7 +2,7 @@
 
 ## Status, provenance and publication boundary
 
-Task #02 working draft prepared from the student's current request on 3 December 2026. Task #01 has been provisionally accepted by the student; this does not establish teacher approval. Final student review of the drafted wording and translations is pending. No website content has been implemented or published, and no security control, teacher checkpoint or external-link availability is claimed as verified.
+Historical Task #02 draft prepared from the student's current request on 3 December 2026. Task #01 has been provisionally accepted by the student; this does not establish teacher approval. Final student review of the drafted wording and translations is pending. The website is now implemented locally; Task #05 updates below supersede historical no-implementation/no-photo notes. Public deployment, teacher checkpoints and external-link availability are not verified.
 
 The student's message is the source of all personal statements below. Education, completion of the listed subjects, skills, sporting participation and the NFC presentation are student-reported facts, not independently verified institutional records. The concise text, translations, categories and course summaries are AI-assisted editorial drafts. They do not add employment, certifications, proficiency levels, awards, official syllabuses or implementation evidence. References to school years identify educational stages, not academic marks.
 
@@ -17,9 +17,9 @@ The existing requirements baseline is unchanged. FR-01 through FR-08 map to the 
 | Section key / future marker | Parent requirement | Included content | Fact source / rights status | Publication status |
 | --- | --- | --- | --- | --- |
 | `intro` / `data-section="intro"` | FR-01 | Display name, KBTU, Information Systems, third year | Student message; AI-assisted wording/translation; no third-party asset | Public candidate; final wording review pending |
-| `education` / `data-section="education"` | FR-02 | Current education, private school «Немере», certificates with honors after grades 9 and 11 | Student message; no records or certificate images collected | Public candidate; final wording review pending |
+| `education` / `data-section="education"` | FR-02 | Current education, private school «Немере», certificates with honors after grades 9 and 11 | Student facts; Task #05 permits a closed-certificate graduation crop, with no private interior/grades | Public candidate; final wording review pending |
 | `subjects` / `data-section="subjects"` | FR-03 | All 20 supplied subjects, working translated names and brief summaries | Student-supplied identifiers/names; AI-assisted summaries, not official syllabuses | Public candidate; academic/translation review pending |
-| `activities` / `data-section="activities"` | FR-04 | Three hobbies, swimming and Muay Thai participation | Student message; no medal images or competition documents | Public candidate; sporting wording review pending |
+| `activities` / `data-section="activities"` | FR-04 | Three hobbies, swimming and Muay Thai participation | Student facts; Task #05 confirms combined counts and a medal-collection photograph | Public candidate; sporting wording review pending |
 | `projects` / `data-section="projects"` | FR-05 | One NFC presentation; self-reported skills and separate academic foundations | Student message; no implementation artifact or external project asset supplied | Public candidate; no unsupported project/skill evidence claims |
 | `plans` / `data-section="plans"` | FR-06 | System administration and computer networking/network engineering goals | Student message; career intentions, not qualifications | Public candidate; final wording review pending |
 | `contact` / `data-section="contact"` | FR-07 | Student-provided GitHub and LinkedIn profile links | Student message; URL availability not checked; profile content not collected | Public candidate; destinations preserved exactly |
@@ -154,15 +154,15 @@ Category labels: **kk:** Тарих және әлеуметтік пәндер; 
 | ru | Мои увлечения — компьютерные игры, игра на гитаре и плавание. | Занимался плаванием, участвовал в нескольких соревнованиях и получал медали. | Занимался муай-тай и участвовал в нескольких соревнованиях, включая одно соревнование республиканского уровня в Казахстане. |
 | en | My interests include computer games, playing guitar and swimming. | I practiced swimming, participated in several competitions and received medals. | I practiced Muay Thai and participated in several competitions, including one national-level competition in Kazakhstan. |
 
-Working note, not public copy: childhood age ranges are deliberately omitted. No medal counts, competition titles, rankings, championship claims, dates or Muay Thai medal claims are added. The fact of receiving swimming medals is student-reported; the number is unconfirmed and omitted. The national-level participation statement does not imply a win, ranking or championship title. Final sporting wording still requires student review.
+Working note: childhood ages, competition titles, rankings, dates and championship claims remain omitted. On 6 December 2026 the student confirmed 22 combined medals (13 gold, 7 silver, 2 bronze), including two personalized Muay Thai gold medals. Distribution by sport is unknown. National-level participation does not imply a win or title.
 
 ### projects — candidate public copy
 
 | Language | Project title | Description |
 | --- | --- | --- |
-| kk | NFC тегтері және оларды күнделікті өмірде қолдану | 10-сыныпта NFC тегтері және оларды күнделікті өмірде қолдану тақырыбындағы ғылыми жобаның таныстырылымына қатыстым. |
-| ru | NFC-метки и их повседневное применение | В 10-м классе участвовал в представлении научного проекта о NFC-метках и их повседневном применении. |
-| en | NFC Tags and Their Everyday Applications | In grade 10, I participated in a scientific project presentation about NFC tags and their everyday applications. |
+| kk | NFC тегтері және оларды күнделікті өмірде қолдану | 10-сыныпта NFC тегтері бар ғылыми жобаны бетпе-бет таныстыруға және олардың күнделікті өмірдегі практикалық қолданылуын көрсетуге қатыстым. |
+| ru | NFC-метки и их повседневное применение | В 10-м классе участвовал в очном представлении научного проекта с NFC-метками и демонстрацией их практического применения в повседневной жизни. |
+| en | NFC Tags and Their Everyday Applications | In grade 10, I participated in an in-person scientific project presentation involving NFC tags and a demonstration of their practical everyday applications. |
 
 Working note, not public copy: participation and topic are the only supplied project facts. No source code, demo, technical implementation, hardware, features, product, prize, presentation file or ownership of the whole project has been established. GitHub is a profile/contact link, not verified evidence that this project was implemented. Additional projects may be added only after facts and publication rights are supplied; do not render empty cards, invented projects or visible “coming soon” placeholders.
 
@@ -253,7 +253,8 @@ Classification describes intended disclosure, not proof that data has been publi
 | Computer games, guitar and swimming | Public | Student-approved general interests; no accounts, schedules, locations or photographs needed. |
 | General swimming and Muay Thai participation, swimming medals, one Kazakhstan national-level Muay Thai event | Public | Limited to supplied facts; student reviews wording; no winner/ranking/title inference. |
 | Childhood sporting age ranges | Omitted | Unnecessary biographical detail; general experience is sufficient. |
-| Medal counts, competition titles, rankings and dates | Omitted | Unconfirmed or not supplied; never invent or publish speculative values. |
+| 22 total medals: 13 gold, 7 silver, 2 bronze; two personalized Muay Thai gold medals | Public | Student-confirmed Task #05 facts; do not infer distribution by sport. |
+| Distribution by sport, competition titles, rankings and dates | Omitted | Not supplied; never invent. |
 | Grade-10 NFC presentation topic and participation | Public | Limit to these facts; grade number is educational context, not an academic mark. |
 | Additional projects, technical features, prizes and commercial claims | Omitted | Not supplied or evidenced; no public placeholder cards. |
 | System administration/network engineering intentions | Public | Future goals only; never present as current employment or certification. |
@@ -261,9 +262,9 @@ Classification describes intended disclosure, not proof that data has been publi
 | Instagram | Omitted | Explicitly excluded at this stage; no handle or URL recorded. |
 | Personal email, phone number and home address | Private | Not needed for the proposed profile-link contact method; no actual values are collected or reproduced. |
 | Private/unnecessary identifiers and academic marks | Private | Exclude student/private ID values, grades and unnecessary identifiers from portfolio documentation/content. Required final submission fields are a separate later task. |
-| Private documents, certificate scans and private photographs | Private | Exclude rather than host behind nonexistent authentication; no scans/images are requested or copied. |
+| Private documents, certificate scans and private photographs | Private | Exclude rather than host behind nonexistent authentication; private originals remain local; Task #05 permits only privacy-reviewed optimized public derivatives, never document interiors/grades. |
 | Passwords, API keys, tokens, test logins and hosting credentials | Private | Never place in public documentation, source, screenshots or Git history. No values recorded. |
-| Information or photographs identifying other people | Omitted | None supplied or selected; require permission and necessity review before any future inclusion. |
+| Information or photographs identifying other people | Omitted | Supplied originals include other people; Task #05 omits group/classroom/ceremony images and removes other identifiable faces from the graduation crop. Other-person permission is unavailable. |
 | Original university materials and login-protected files | Private | Local references only; do not publish or commit originals. |
 | Contact form, analytics and tracking integrations | Omitted | Outside the approved scope; no personal-data collection feature is designed or implemented here. |
 
@@ -271,19 +272,19 @@ Classification describes intended disclosure, not proof that data has been publi
 
 The student explicitly supplied the listed non-sensitive facts and two professional links for this provisional content task. This authorizes preparation of the working draft; final wording and publication remain subject to student review and later implementation/deployment authorization. No teacher approval or third-party permission is implied.
 
-No external photograph, icon, font, logo, certificate image or visual component has been selected. No other person's information/image is included. No permission request or permission grant from a third party has occurred. Institution names and course labels are factual text references, not a license to use institutional logos, syllabuses or documents.
+Task #02 selected no external visual assets. Task #05 now includes four student-supplied photo subjects under the explicit ownership/publication-permission confirmation recorded below. Other identifiable people remain omitted; no other-person consent or blanket license is claimed. Institution names and course labels are factual text references, not a license to use institutional logos, syllabuses or documents.
 
 Personal facts are student-supplied. Translations, descriptions and editorial wording were prepared with AI assistance for this assignment. No external copyright owner, release license or unrestricted ownership of AI-assisted wording has been established or invented. `LICENSES.md` records this status and the future asset-admission rules. Do not copy images or profile text from GitHub/LinkedIn merely because the profiles are public.
 
 ## Risk assessment: oversharing, copyright, false claims, bias, account security
 
-Qualitative levels describe potential impact and likelihood for the proposed publication before controls are verified: **High** = significant privacy/integrity harm requiring explicit review; **Medium** = plausible content/rights harm requiring review. They are editorial judgments, not measured security scores. Every mitigation below is a publication rule or future action, not proof of an implemented technical control.
+Qualitative levels describe potential impact and likelihood for the proposed publication before controls are verified: **High** = significant privacy/integrity harm requiring explicit review; **Medium** = plausible content/rights harm requiring review. They are editorial judgments, not measured security scores. The historical risk descriptions remain relevant. Task #05 mitigation/verification updates below describe actual local controls; planned hosting/account/history review remains unverified.
 
 | Risk | Description | Potential impact | Qualitative level | Mitigation and verification status |
 | --- | --- | --- | --- | --- |
 | Oversharing | Education, school and sporting details could be combined with profile information; photographs, documents, direct contacts and childhood details add unnecessary exposure. | Loss of privacy, unwanted contact or persistent disclosure in Git history. | High | Minimize public facts; omit childhood ages, direct personal contacts and all private material; student reviews the actual content and later staged/history data. Classification drafted; future source/history and deployment review pending. |
-| Copyright | Later copying of logos, profile photos, fonts, components, certificate scans or official course text may lack permission. | Infringement, unattributed reuse or academic-integrity problems. | Medium | No external visual assets selected; use original concise summaries rather than copying syllabuses; record source/owner/license and evidence before later asset use. No third-party permissions or licenses claimed. |
-| False claims | AI text could turn national-level participation into a title, invent medals or NFC features, imply official translations, or overstate course completion/technical proficiency. | Misleading portfolio, reputational damage or grading penalties. | High | Use only student facts; omit counts, titles and implementation claims; label skills self-reported and academic foundations separately; mark working translations for review. Student content/translation confirmation pending; no independent credential verification performed. |
+| Copyright | Later copying of logos, profile photos, fonts, components, certificate scans or official course text may lack permission. | Infringement, unattributed reuse or academic-integrity problems. | Medium | Task #05 uses four student-supplied photo subjects under student-confirmed ownership or publication permission. Record exact local sources and unknown photographer identity; omit other identifiable people. No general redistribution license is invented. Use original summaries rather than copied syllabuses. |
+| False claims | AI text could turn national-level participation into a title, invent medals or NFC features, imply official translations, or overstate course completion/technical proficiency. | Misleading portfolio, reputational damage or grading penalties. | High | Use only student facts; use only confirmed combined medal counts; omit unknown sport distribution, competition titles and unsupported implementation claims; label skills self-reported and academic foundations separately; mark working translations for review. Student content/translation confirmation pending; no independent credential verification performed. |
 | Bias in AI-generated text | Translation may distort names or terminology, imply professional seniority, stereotype interests or make one language more flattering than another. | Unequal meaning across languages, misrepresentation or exclusion. | Medium | Keep parallel facts in kk/ru/en; use neutral student-level language; compare names, career intentions and sporting qualifiers; student reviews all three versions. Drafts prepared; fluent-human language review pending. |
 | Account security | Credentials or hosting details could leak; links could be mistyped or lead to the wrong profile; future uploads could expose private files. | Account compromise, impersonation or loss of control over source/site. | High | Preserve only the two supplied HTTPS profile links; no credential collection; later verify destinations and account protections privately, inspect staged files/history and restrict hosted files to approved release contents. No account settings, link availability, hosting or deployed controls verified. |
 
@@ -299,8 +300,8 @@ Use plain, clearly labeled links to the exact GitHub and LinkedIn URLs in the co
 - Course identifiers are preserved as supplied; their mixed Cyrillic/Latin-looking characters and the space in `МАТ 1246` are not independently validated against an official catalog. Do not silently correct them.
 - Confirm course-name translations and title-based descriptions. English/Kazakh titles and all summaries are not verified official university wording; A1/A2/B1 do not establish personal proficiency certificates.
 - Confirm the short honors statement and sporting wording from personal knowledge. Do not request or publish grades, scans or private educational/sporting records to support this task.
-- Exact medal counts remain unconfirmed and omitted. Confirmation is optional unless the student later wishes to publish them; no competition titles, rankings, dates or championship claims are authorized.
-- The NFC entry establishes only participation in a grade-10 scientific project presentation on the supplied topic. No artifact, implementation, prize or public evidence link was supplied. Additional projects require new facts and explicit publication choices.
+- Combined medal counts were confirmed for Task #05; distribution by sport remains unknown. No competition title, ranking, date or championship claim is authorized.
+- The updated NFC entry establishes grade-10 in-person scientific presentation participation and demonstration of practical everyday applications. No artifact, implementation, prize or public evidence link was supplied. Additional projects require new facts and explicit publication choices.
 - Technical skills are self-reported with no proficiency ratings. Academic foundations are derived only from the supplied subject list; no independent competence assessment occurred.
 - GitHub/LinkedIn availability and destination ownership are unverified. No additional profile information was collected.
 - The privacy text must be reconciled with actual hosted behavior before launch; no website/security controls or future assets have been implemented.
@@ -333,3 +334,42 @@ No website tests, profile-availability checks, credential/qualification verifica
 Read-only local sources: `Lesson 14 - Software Engineering - TSIS 01.pdf`, pp. 10 and 20-21 (truthful selective disclosure, inventory, permissions, ethics and safe contact), pp. 26-27 and 34-35 (three-language content and required sections); `TSIS #01 Submission Guide.pdf`, pp. 1-3 (working-source paths, UTF-8, licenses, browser section keys and public-data restrictions), p. 4 (real evidence and integrity). Both PDFs remain local and unmodified. They match the files fully reviewed during T1; all page text was re-extracted for this task.
 
 The current student request supplies the personal facts, contact links and three-file authorization. The unchanged `docs/01_requirements.md` and `docs/requirements.csv` supply the established functional/privacy baseline; they are not sources of new personal claims. No external profile, syllabus or asset research was performed.
+
+## Task #05 — authorized content and photo update (6 December 2026)
+
+Student-supplied updates are implemented locally in KK/RU/EN. They are not independently verified credentials or human linguistic approval. No photograph of the actual NFC demonstration exists. `project-nfc.jpg` depicts a classroom certificate scene with other people; it is omitted and does not substantiate a demonstration or award. No university coursework is added as a project. Requirements remain unchanged. Earlier no-photo/no-medal-count notes describe Task #02, superseded only by this authorization.
+
+### Additional multilingual public copy
+
+| Key | kk | ru | en |
+| --- | --- | --- | --- |
+| achievements.medalsTitle | Спорттық жетістіктер | Спортивные достижения | Sporting achievements |
+| achievements.total | Барлық медаль | Всего медалей | Total medals |
+| achievements.gold | Алтын | Золото | Gold |
+| achievements.silver | Күміс | Серебро | Silver |
+| achievements.bronze | Қола | Бронза | Bronze |
+| achievements.medalsNote | Жүзу мен муай-тайдан барлығы 22 медаль, оның ішінде муай-тайдан екі атаулы алтын медаль бар. Екі спорт түрі бойынша медальдардың нақты бөлінісі белгісіз. | 22 медали по плаванию и муай-тай, включая две именные золотые медали по муай-тай. Распределение медалей между двумя видами спорта не установлено. | 22 medals across swimming and Muay Thai, including two personalized Muay Thai gold medals. The distribution between the two sports is not recorded. |
+| media.portraitAlt | Қара костюмдегі Николай Ишутиннің портреті | Портрет Николая Ишутина в тёмном костюме | Portrait of Nikolay Ishutin in a dark suit |
+| media.portraitCaption | Николай Ишутин | Николай Ишутин | Nikolay Ishutin |
+| media.graduationAlt | 11-сынып бітіру кешінде жабық мектеп аттестатын ұстап тұрған оқушы | Ученик с закрытым школьным аттестатом на выпускном 11-го класса | Student holding a closed school certificate at grade-11 graduation |
+| media.graduationCaption | 11-сынып бітіру кеші · мектеп аттестаты | Выпускной 11-го класса · школьный аттестат | Grade-11 graduation · school certificate |
+| media.medalsAlt | Кілемге жайылған спорттық медальдар жинағы | Коллекция спортивных медалей, разложенных на ковре | Collection of sporting medals arranged on a carpet |
+| media.medalsCaption | Жүзу және муай-тай медальдары | Медали по плаванию и муай-тай | Swimming and Muay Thai medal collection |
+| media.guitarAlt | Жұмсақ ойыншықтың жанындағы акустикалық гитара | Акустическая гитара рядом с мягкой игрушкой | Acoustic guitar beside a soft toy |
+| media.guitarCaption | Гитарада ойнау · жеке қызығушылық | Игра на гитаре · личное увлечение | Playing guitar · a personal interest |
+
+### Photo publication and privacy decisions
+
+The student explicitly confirmed “I own them or have publication permission” on 6 December 2026. This is the actual permission basis; individual photographer identities and a general redistribution license are not established. It does not establish permission for other depicted people. Sources are private local originals, never profile downloads. Originals stay private and unchanged; only WebP derivatives are public candidates. No certificate interior, grades, identifier or readable private record is published.
+
+| Private original (actual filename) | Classification / public derivative | Decision |
+| --- | --- | --- |
+| personal-photo.JPG | Public copy: portrait-480/960.webp | Student portrait; resized to 3:4, no other person or document. |
+| standing-with-a-certificate..jpg | Public copy: graduation-480/960.webp | Student holding closed grade-11 school certificate; crop excludes other faces. A partial unidentifiable forearm may remain. Graduation, never professional certification/NFC award. |
+| 22-medals.jpg | Public copy: medals-480/960.webp | Medal collection; no people or private documents. Counts come from student confirmation, not image counting. |
+| gittar.jpg | Public copy: guitar-480/960.webp | Guitar/hobby photograph; no people or documents. |
+| 11th‑grade graduation.jpg | Private original; public copy omitted | Group photograph with identifiable others; their permission is unavailable. |
+| Swimming-award-ceremony.jpg | Private original; public copy omitted | Other children/people and documents; permission unavailable. No historical ranking inferred. |
+| project-nfc.jpg | Private original; public copy omitted | Classroom certificate scene, identifiable others and document; no confirmed NFC demonstration depiction. |
+
+All derivatives are local, stripped of EXIF/XMP/IPTC metadata and served with localized alt/captions, explicit dimensions and responsive source candidates. Below-fold images use native lazy loading. See `docs/evidence/t5/` for actual validation, asset metadata and remaining limits. The five earlier risk categories remain applicable: oversharing is mitigated by face/document omission and metadata removal; copyright by student-confirmed permission with no invented license; false claims by exact supplied totals/NFC scope; bias by parallel factual wording and localized alternatives pending human review; account security by no credentials/collection, private originals kept ignored and only approved profile links. Actual responsive/keyboard checks also address accessibility. Human translation review, other-person consent, independent credential verification and deployed checks remain pending or outside scope.

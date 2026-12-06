@@ -2,9 +2,9 @@
 
 ## Review status and assignment basis
 
-Task #03, Phase 1 engineering design, revised on 4 December 2026. The student provisionally accepts the existing architectural design and requests a Dark Bento Grid visual revision before Phase 2. The earlier Task #03 changes are already present in the working tree at commit `1f0a7be` and are preserved; this revision does not start from a clean tree. The revised visual design awaits student review; teacher Design Checkpoint #02 approval is not established. No website component, runtime behavior, browser test, teacher checkpoint, Word report or AI exchange is completed by these artifacts.
+Task #03 engineering/design documentation is accepted by the student. The initial Task #04 implementation is functionally accepted; the current Task #04 Phase 1 UI/UX refinement is awaiting visual review. This document now describes its compact Dark Bento layout, native subject disclosures and affected wireframes, revised on 4 December 2026. The original static architecture, requirements, inventory, sitemap and UML are preserved. Historical Task #03 validation is retained below with its original scope, including the unresolved minor SVG heading limitation. No teacher approval, Phase 2 report update or deployment is implied.
 
-Mandatory design outputs come from `Lesson 14 - Software Engineering - TSIS 01.pdf`, pp. 22–23: sitemap, desktop/mobile wireframes, one use-case or sequence diagram plus one component or class diagram in editable source, architecture/navigation/localization/storage explanation and at least two decisions with trade-offs. `TSIS #01 Submission Guide.pdf`, pp. 1 and 3, fixes paths, editable diagram requirements, browser markers, licensing and public-data rules. This request additionally specifies two PlantUML sources, Mermaid sitemap, editable SVG wireframes and at least three decisions. The Dark Bento Grid direction is the student's new preference; its palette, default English locale, file split and breakpoints are project proposals, not university mandates.
+Mandatory design outputs come from `Lesson 14 - Software Engineering - TSIS 01.pdf`, pp. 22–23: sitemap, desktop/mobile wireframes, one use-case or sequence diagram plus one component or class diagram in editable source, architecture/navigation/localization/storage explanation and at least two decisions with trade-offs. `TSIS #01 Submission Guide.pdf`, pp. 1 and 3, fixes paths, editable diagram requirements, browser markers, licensing and public-data rules. This request additionally specifies two PlantUML sources, Mermaid sitemap, editable SVG wireframes and at least three decisions. The Dark Bento direction, violet palette, English default and six-file split are student-approved project choices, not university mandates. Current refinement adjusts presentation and disclosure interaction within that architecture.
 
 The approved requirements and content inventory remain unchanged. Historical status text in README/Task #01 documents does not supersede the current user authorization. All public copy must come from the reviewed `docs/02_content_privacy.md` inventory; no new biography, proficiency level, award or NFC implementation claim is introduced here.
 
@@ -15,14 +15,14 @@ The approved requirements and content inventory remain unchanged. Historical sta
 | Artifact | Source | Available export | Meaning |
 | --- | --- | --- | --- |
 | Sitemap | `diagrams/sitemap.mmd` | `diagrams/sitemap.svg` and `diagrams/sitemap.png` — student manual Mermaid Live Editor exports | One `index.html` document, eight anchor destinations, shared language controls, nested skills/hobbies and two external HTTPS profiles |
-| Desktop wireframe | `diagrams/wireframe-desktop.svg` | `diagrams/wireframe-desktop.png` | 1440 px-wide desktop composition; all eight content regions |
-| Mobile wireframe | `diagrams/wireframe-mobile.svg` | `diagrams/wireframe-mobile.png` | Four 375 px-wide continuation panels of the same page, plus an expanded-menu state inset |
+| Desktop wireframe | `diagrams/wireframe-desktop.svg` | `diagrams/wireframe-desktop.png` | 1440 px-wide compact composition; all eight regions, six collapsed summaries and an expanded-category detail inset |
+| Mobile wireframe | `diagrams/wireframe-mobile.svg` | `diagrams/wireframe-mobile.png` | Four 375 px-wide source-order continuation panels; expanded-category and menu-state detail insets |
 | Language-switch sequence | `diagrams/language-switching-sequence.puml` | Matching `.svg` and `.png` | Successful switch, missing-data fallback and rollback on update failure |
 | Static component diagram | `diagrams/website-components.puml` | Matching `.svg` and `.png` | Browser responsibilities, InfinityFree static hosting and external link destinations |
 
 The sitemap represents sections as `#intro` through `#privacy`, never separate HTML pages. Technical skills/academic foundations belong within Projects; hobbies and sporting participation belong within Activities. Professional links point only to the exact GitHub and LinkedIn URLs already supplied by the student. These URLs were not visited or checked for availability.
 
-Both wireframes are original grayscale, low-fidelity vector drawings with no external image/font/icon/template files. Their labels describe planned regions and review annotations, not final public text or functional controls. Each SVG includes eight `data-section` groups and three language-control annotations; the mobile menu also carries `data-testid="menu"` in its drawing metadata. This does not implement or pass the website's browser checks.
+Both wireframes are original grayscale vector drawings without external assets. The revised desktop board is 1440 × 2940 px and the mobile board is 1650 × 2210 px. Each SVG has eight section groups, three language annotations and eight navigation destinations; the mobile drawing retains the menu marker. Category summaries show counts and expand indicators. Detail insets show all six first-category identifiers/titles with schematic full-description lines. SVG metadata preserves all 20 reviewed English course records and both separate ten-item lists for consistency checks. This metadata is design documentation, not website behavior or a substitute for actual content access tests.
 
 ### Original Bento composition and reading order
 
@@ -32,18 +32,18 @@ Desktop proposes a 12-column CSS Grid with variable card spans, 24 px schematic 
 | --- | --- | --- |
 | 1. Introduction | Hero/name/specialization/interests: 8 columns; original network motif: 4 columns, both inside Intro | Hero then non-interactive motif |
 | 2. Education | Education: 8 columns; academic snapshot: 4 columns, both inside Education | Education then third-year / 20-subject snapshot |
-| 3. Subjects | Full-width section, six category cards in three columns; preserve inventory category/item order | Six stacked categories; all 20 entries remain visible |
-| 4. Activities | 4-column card at the start of the Activities/Projects row | Hobbies and cautious sporting participation |
-| 5. Projects | 8-column region: featured NFC presentation above two skill/foundation cards | NFC topic, ten self-reported skills, ten separate foundations |
+| 3. Subjects | Full-width stack of six native disclosures, collapsed initially; counts, original icons, indicators and optional bulk controls | Six stacked summaries; opening each reveals every complete subject/description in normal flow |
+| 4. Activities | Full-width section with intrinsic hobby/swimming/Muay Thai cards in 5/3/4 spans | Hobbies followed by swimming and Muay Thai |
+| 5. Projects | Full-width NFC presentation, then 5/7 skill/foundation cards; foundations use a compact two-column list where space permits | NFC topic, ten skills, ten separate foundations in source order |
 | 6. Plans | 8-column career-intentions card | Future career intentions |
 | 7. Contact | 4-column professional-link card | GitHub and LinkedIn |
 | 8. Privacy | Full-width statement | Privacy statement |
 
 The DOM, visual and keyboard reading order is introduction → education → subjects → activities → projects → plans → contact → privacy, left-to-right within desktop rows. The academic snapshot means third-year study and 20 supplied completed subjects, not three years of employment, a project total or a qualification. The featured NFC card describes presentation participation only. No client percentages, fabricated metrics, professional experience, employment badges, medal counts or project implementation are introduced.
 
-The grayscale wireframes show all 20 exact course IDs with their inventory English titles, all ten self-reported skills and ten distinct academic foundations. These labels establish coverage, not complete final trilingual copy: each actual subject must also show its reviewed localized summary. Full summaries are not squeezed into this low-fidelity drawing. Final section/card heights are intrinsic and grow with text; do not interpret drawing heights as CSS limits or add nested scroll boxes, clipped excerpts, carousels or a reduced subject subset.
+The compact wireframes intentionally show collapsed summaries rather than twenty always-open course entries. The expanded example and content metadata preserve coverage; the actual HTML contains all 20 exact IDs, localized titles and complete descriptions without fetches or truncation. Open panels have intrinsic height, no nested scroll container and two course columns only when they fit. All six can remain open together. No content is removed to achieve a shorter initial page.
 
-Mobile uses one column of fluid cards at 375 px, with 16 px schematic side margins and gaps. Panels A–D show successive scroll continuations of the same document, not routes or four fixed-height screens. Panel A starts Subjects; B continues that same section before Activities; C contains Projects; D completes Plans/Contact/Privacy and a separately labeled menu-state inset. The Subjects SVG group remains one section even though its illustration crosses panels. Language controls remain visible outside the menu. The wider 1650 px drawing canvas is a report board, not website overflow. Insert individual panels or two-panel detail crops for readable report figures; SVG is the preferred editable source and PNG a preview.
+Mobile uses one column at 375 px with 16 px side margins. Panels A–D are scroll continuations of one page: A introduction/education, B collapsed Subjects, C Activities/NFC, D remaining Projects/Plans/Contact/Privacy. The expanded first-category inset is an alternative state of B; the menu inset is an alternative disclosure state. Neither is an extra route or duplicate runtime content. The wide drawing board is a report canvas, not browser overflow; panel heights are schematic, never CSS content limits. Use detail crops at readable scale in a later authorized report.
 
 For intermediate widths, propose a two-column composition only when the longest reviewed headings and controls fit; retain source order and collapse to one column otherwise. Keep the existing proposed 768 px transition as a starting point, with the full 12-column composition proposed from 1200 px. Breakpoints and spans are content-driven proposals to validate at 375/768/1440 px in KK/RU/EN. Use `minmax(0, 1fr)`, `min-width: 0`, wrapping text/links and auto-height rows; no fixed content heights, absolute card positioning or visual reordering. The drawings do not simulate a translated responsive browser.
 
@@ -65,7 +65,7 @@ The component source separates the visitor device/browser runtime, InfinityFree 
 
 ## Architecture and page structure
 
-### Proposed source structure — not created in this task
+### Approved six-file structure — implemented in Task #04
 
 ```text
 src/
@@ -79,14 +79,14 @@ src/
     translations.js          one public static module exporting kk/ru/en content
 ```
 
-These are proposed responsibilities, not a scaffold or implemented source. Upload the future contents of `src/` directly to InfinityFree `htdocs/`; do not deploy repository metadata, diagrams, reports, university PDFs or credentials. Relative asset/module URLs and hash anchors need no server-side routing, framework, build service, API or database. Static ES-module serving, MIME types, case-sensitive paths and HTTPS behavior must be verified on the actual host later. Hosting compatibility is a design expectation, not a tested deployment claim.
+These six responsibilities are implemented in Task #04. Future deployment uploads only the reviewed contents of `src/` to InfinityFree `htdocs/`; no diagram, evidence, report, private PDF or credential belongs there. Relative asset/module paths and anchors require no framework, backend or build service. Hosting HTTPS, MIME, case sensitivity and network behavior remain unverified until a later approved deployment.
 
-| Planned component | Responsibility | Boundary |
+| Browser component | Responsibility | Boundary |
 | --- | --- | --- |
 | `index.html` | Semantic header/nav/main/footer, eight stable sections, language/status controls, meaningful title/description, charset/viewport and default content | Structure and progressive fallback; no private data |
 | `styles.css` | Shared cards, typography, spacing, responsive grids, wrapping, focus indicators and anchor scroll margins | No textual translations or external font requests |
 | `main.js` | Initialize independent navigation and localization enhancements; report initialization failure without destroying fallback content | No business server/API or package runtime |
-| `navigation.js` | Disclosure state, Escape/focus handling, stable anchor destinations and current section/offset capture/restore | Temporary UI state only |
+| `navigation.js` | Mobile disclosure, Escape/focus, anchors/current-section state and optional subject bulk-control synchronization | Temporary UI state only |
 | `localization.js` | Accept only kk/ru/en, validate bundle/key completeness, stage updates, set language/metadata and retain/restore coherent view | Use text operations and approved attribute targets, not executable translations |
 | `translations.js` | Student-approved public content for all three locales with equal keys; source-ordered subjects/skills | No fetched profile content, private facts, secrets or copied syllabuses |
 
@@ -105,9 +105,9 @@ These are proposed responsibilities, not a scaffold or implemented source. Uploa
 
 Subjects retain the T2 categories and counts: programming/discrete foundations 6, databases 1, systems/networks/protection 4, mathematics/statistics 4, languages 3, history/social studies 2. Category names are editorial, not official university departments. Preserve mixed Cyrillic/Latin-looking course identifiers and spacing exactly. Ten reported skills and ten academic foundations remain distinct; no visual proficiency percentages or fabricated project evidence.
 
-### Proposed visual direction and accessibility
+### Refined visual direction and accessibility
 
-Propose an original Dark Bento Grid with charcoal/deep-navy surfaces, unequal rounded cards, purple/violet accents, consistent spacing and locally resolved system typography. Maintain a professional student portfolio rather than a game/dashboard aesthetic. The wireframes remain grayscale; intended color is specified here rather than applied to low-fidelity drawings. No external font, photograph, icon, logo or copied template is selected.
+The implemented direction uses original charcoal/deep-navy cards, violet accents, unequal spans, rounded borders, shared spacing and system typography. The rounded opaque header fixes the square background boundary without global overflow clipping. Solid card interiors retain the approved text colors; restrained gradient borders, confined hero rings, network geometry and NFC outlines provide variation. New category icons are original inline SVG. No photograph, third-party template, font or icon asset is introduced.
 
 | Actual proposed foreground / background | Calculated contrast | Decision / intended use |
 | --- | --- | --- |
@@ -126,7 +126,7 @@ Ratios were calculated locally from sRGB relative luminance for these exact opaq
 
 Optional subtle gradients stay in decorative areas behind the network motif or card edges; body copy and controls remain on the tested opaque surfaces. If any future gradient sits behind text, test its lightest local background and all states separately. Limit neon-like emphasis to a restrained static shadow on one decorative motif/selected detail; no pulsing, particle fields, blur over text or full-screen animated glow. The original non-interactive motif is decorative (`aria-hidden="true"` if inline SVG; no focusable parts); if made informative later, supply an appropriate localized accessible description. Any actual image still requires alt text.
 
-Motion is optional and absent by default. If approved later, use short opacity/transform transitions, never layout-shifting animated grids, and disable nonessential transitions/animations under `prefers-reduced-motion: reduce`. Information and focus must remain clear with effects disabled. These palette/geometry checks do not certify future CSS states, translated layouts or full WCAG conformance.
+The refinement uses brief 0.15 s control color/transform transitions and a small hover lift, never layout-shifting animated grids. Nonessential transitions and animation are disabled under `prefers-reduced-motion: reduce`. Information and focus must remain clear with effects disabled. These palette/geometry checks do not certify future CSS states, translated layouts or full WCAG conformance.
 
 Use one h1, ordered section headings, semantic landmarks, a keyboard-visible skip link, descriptive links, actual buttons for actions and visible focus. Every image, if later selected, needs an appropriate localized `alt` attribute, with empty alt only for decoration. Avoid fixed content heights and horizontal carousels. Use fluid widths, wrapping for long translations/URLs and one-column mobile cards. Propose content-driven 768 px / 1200 px layout transitions and 375/768/1440 px checks; only the 375 px no-horizontal-scroll threshold is explicitly mandated. Suggested 44 px control targets and spacing are proposed usability choices, not university numerical requirements. Honor reduced-motion preferences as described above; decoration must not carry essential information.
 
@@ -150,14 +150,14 @@ All essential content, navigation, buttons, metadata and applicable messages/alt
 
 ### Proposed switching algorithm
 
-1. Propose `en` as the initial reviewed HTML language, pending student approval. The default HTML contains complete reviewed content and plain anchors so that script failure does not erase the portfolio. Its English text is a fallback snapshot that must be checked against `translations.en`; this limited duplication is an explicit maintenance trade-off.
+1. Use the student-approved `en` as the initial HTML language. The default HTML contains complete reviewed content and plain anchors so that script failure does not erase the portfolio. Its English text is a fallback snapshot that must be checked against `translations.en`; this limited duplication is an explicit maintenance trade-off.
 2. On a supported locale request, capture the current section/offset, active language control and previous coherent state. Read the requested bundle from the already loaded local module; switching does not call an API or re-fetch a remote language file.
 3. Validate locale membership, expected keys and all required public strings before mutating the DOM. Prepare updates for existing text nodes/approved attributes; keep structure and section IDs unchanged.
 4. Apply safe `textContent` updates and fixed-target text attributes. Change `document.documentElement.lang`, `document.title`, description metadata, navigation/control labels and `aria-pressed` together before the next paint. Do not replace the page using translated `innerHTML`, evaluate strings, or let translations choose arbitrary executable attributes/URLs.
 5. Restore the same section and a bounded viewport offset without animation; keep focus on the activated language control and announce success in the selected language using a non-blocking status region.
 6. If the bundle is missing/invalid, retain the previous complete language, selected-control state and metadata and announce failure in that retained language. If a DOM update unexpectedly fails, restore the prior snapshot. Never set `lang="ru"` while retaining English content. On initial script/data failure, preserve the default HTML; the base text can explain that interactive switching requires JavaScript. These failures block release acceptance for the affected locale, although the fallback remains useful.
 
-This is a design only. Safe rendering, atomic-looking visual updates, focus preservation, failure recovery, character rendering and complete translations remain unimplemented and must be tested in later tasks.
+Task #04 implements this algorithm with safe text updates and limited smoke verification. Native subject disclosure elements are not replaced during localization, so their open states survive; visible category counts, hints and bulk labels also change language. Comprehensive fallback, assistive-technology and human translation acceptance remain later work, not established by this design or its smoke results.
 
 ## Storage
 
@@ -182,7 +182,7 @@ Load the six planned authored files from the same HTTPS host, using relative pat
 - **Selected:** one static module with matching locale keys, safe fixed-target updates and an initial complete English HTML fallback snapshot.
 - **Alternative:** separate HTML pages for each language.
 - **Advantages:** one structural DOM/marker set and a single locale contract; no reload for switching; shared item IDs and section restoration.
-- **Trade-offs:** interactive switching depends on JavaScript, with explicit validation/rollback complexity. The default HTML duplicates some English content, so validate it against the central data after every change. Separate language pages improve no-script locale access but duplicate structure and can drift. Default English and the duplication policy await student approval.
+- **Trade-offs:** interactive switching depends on JavaScript, with explicit validation/rollback complexity. The default HTML duplicates some English content, so validate it against the central data after every change. Separate language pages improve no-script locale access but duplicate structure and can drift. English default and the complete-HTML fallback policy are student-approved; new localized UI wording still needs human review.
 - **Related requirements:** FR-09, FR-10; NFR-02, NFR-03, NFR-05, NFR-07.
 
 ### ADR-03 — Professional links instead of a form
@@ -205,7 +205,7 @@ Load the six planned authored files from the same HTTPS host, using relative pat
 
 ## Reused components
 
-Planned internal reuse consists of shared spacing/color/type tokens, card patterns, native anchor/disclosure behavior, one navigation state model, one locale-key schema, and safe text-update/validation functions. These are original proposed structures; no runtime implementation or copied third-party component is claimed. The small network motif is authored geometric decoration, not a reused illustration; the private visual reference is inspiration only, with unknown ownership/license and no redistribution permission.
+Implemented internal reuse consists of shared spacing/color/type tokens, card patterns, native anchor/disclosure behavior, one navigation state model, one locale-key schema, and safe text-update/validation functions. These are original structures and browser-native controls; no third-party runtime component is copied. The small network motif is authored geometric decoration, not a reused illustration; the private visual reference is inspiration only, with unknown ownership/license and no redistribution permission.
 
 No website photograph, icon, font file, UI template, CSS framework or runtime package is selected. System-resolved fonts do not require shipping a font file. Local PlantUML/Java and sharp render development artifacts only; they are not website runtime dependencies and their binaries/source packages are not copied into this repository. `LICENSES.md` records verified tool metadata and the distinction between internal design reuse and actual external-asset reuse.
 
@@ -233,7 +233,9 @@ No website photograph, icon, font file, UI template, CSS framework or runtime pa
 
 Every root maps through the existing CSV stories/criteria; this design does not renumber or change them. Final tests must cover every AC as well as the official minimum of 12 executed tests. No test result is entered into `docs/tests.csv` in this task.
 
-## Local artifact validation and remaining decisions
+## Historical Task #03 artifact validation
+
+The following records describe Task #03 before the current refinement. Statements about preserving the then-approved wireframes and their earlier dimensions refer to that historical check; the new affected wireframes and T4 checks are documented afterward. The sitemap/UML observations remain applicable because those files are unchanged.
 
 This final diagram verification preserves `sitemap.mmd`, both student-provided sitemap exports, the language-switch/component sources and exports, and both approved wireframes/previews. They were reviewed against the Bento proposal: the page/anchors, section order, six browser file responsibilities, locale/key validation, metadata/lang updates, current-section restoration, memory-only state, static hosting and external-link boundaries remain unchanged. CSS layout and small inline decoration fit the existing HTML/CSS components; no UML/sitemap edit is warranted.
 
@@ -268,4 +270,55 @@ Run `git diff --check` and compare the final saved file hashes/status against th
 
 These are design-artifact checks, not browser responsiveness, keyboard, accessibility, translation correctness, performance, security or hosting tests. The drawings contain reviewed-inventory labels and schematic summary space; final localized summaries, long KK/RU text, zoom, all states and reduced-motion behavior require later implementation testing. Reference-image ownership/license and the requested filename equivalence are unverified; no reference image is redistributed. Supplied profile availability/ownership remains unverified.
 
-Pending student decisions: revised palette/typography, grid spans/transitions, proposed default English and fallback duplication, localized menu/status wording, module split, target sizing and optional sticky-header/effect behavior. The prior architecture is provisionally accepted by the student; the revised visual artifacts still await review. No teacher Design Checkpoint #02 approval is claimed. Word reports and AI exchange records remain unchanged until separately approved Phase 2; Task #04 has not started.
+Current status: architecture, violet palette and English default are student-approved; initial T4 behavior is functionally accepted. The compact visual refinement and new UI translations await student review. No teacher checkpoint or release approval is fabricated. Word reports/AI exchanges remain untouched in Phase 1; Task #05 has not begun.
+## Task #04 UI/UX refinement — 4 December 2026
+
+### ADR-05 — Native academic disclosure instead of tall category cards
+
+- **Context:** unequal category lengths (6/1/4/4/3/2 subjects) made the original three-column subject block tall and uneven; stretched skill/activity cards amplified unused space.
+- **Selected:** six independent native `details`/`summary` elements, initially closed, with category title, localized count, original geometric icon and plus/minus indicator. Enter/Space operate native controls and expose the browser's expanded state. Optional Expand all/Collapse all buttons are revealed only after enhancement and synchronize disabled states. They and every new hint/count are localized.
+- **Alternative:** keep all six categories expanded, use custom ARIA scripting, or move descriptions into dialogs.
+- **Advantages:** a compact initial scan, less script, keyboard/no-script access, all 20 full descriptions in normal document flow and no modal/focus trap or internal scrolling. Multiple groups stay open; text-only locale updates preserve their state.
+- **Trade-offs:** reading a closed group takes an extra activation; collapsed copy is initially outside the visible scan. All content is still loaded, so this is a presentation improvement rather than a download reduction. Native disclosure presentation/announcements need later cross-browser and screen-reader review.
+- **Requirements interpretation:** FR-03 says the section shall list the approved subjects/descriptions; AC-03 says every selected item and accurate description appears when viewing Subjects. Neither explicitly mandates every category be expanded **by default**. Current student authorization explicitly requests an accordion, interpreted as accessible disclosure of the entire list, without changing FR-03/AC-03. Every ID/title/complete description is present in the HTML, can be exposed individually or together and works without JavaScript. This interpretation and formal AC-03 acceptance remain for human review; no requirement is silently weakened or marked formally passed.
+- **Related requirements:** FR-03, FR-09, FR-10; NFR-01, NFR-02, NFR-03, NFR-06, NFR-07.
+
+### Composition, typography and future approved media
+
+Activities now uses three intrinsic cards rather than a 100%-height column beside Projects. NFC spans the section as a feature, followed by unequal skill/foundation cards with independent heights; foundations form two compact columns only when space permits. Plans and Contact keep unequal spans. DOM, visual and keyboard order remain source-aligned; no dense packing, CSS order or fixed content height is used. Education and factual academic figures remain distinct from employment/achievement statistics.
+
+Shared CSS type tokens replace the previous 93.6 px desktop hero, 12 px navigation and 13.92 px descriptions. Actual computed sizes at normal zoom/device scale 1:
+
+| Width | Hero | Section | Card | Body / course description | Supporting / navigation | Academic figure |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1440 px | 64 px | 28.8 px | 20 px | 16 / 16 px | 13 / 14 px | 44 px |
+| 768 px | 48 px | 24 px | 20 px | 16 / 16 px | 13 / 14 px | 44 px |
+| 375 px | 45 px | 24 px | 18 px | 16 / 16 px | 13 / 14 px | 40 px |
+
+Body/course line height is 1.65, with flexible wrapping for long KK/RU text. Text remains on solid approved surfaces; gradients/glow are restrained decoration. Numeric contrast checks cover the intended opaque pairs, not every rendered pixel or full WCAG conformance. Reduced-motion rules remain in place.
+
+No photograph or empty image placeholder is displayed. The existing graphic-bearing visual card and modular activity cards can accommodate a later approved media element with intrinsic aspect ratio, responsive sizing and meaningful alt text. `/personal-photos/` is ignored for private originals; do not put originals in `src/`. Only separately approved, rights-cleared, optimized public copies may later be placed in `src/assets/images/`; approval, filenames, metadata removal and image budgets are not assumed here.
+
+### Actual implementation verification and limits
+
+The unchanged original source/browser checks and the new refinement checks pass. All nine locale/viewport combinations were exercised, all six disclosures operated by keyboard, all 20 complete descriptions exposed, bulk controls synchronized, open state retained during language switching and no-script native expansion verified at all three widths. Chrome's accessibility tree reports native disclosure/expanded state; a text-snapshot harness assumption was corrected rather than treated as a website defect. Genuine screenshots were visually reviewed, including rounded header, collapsed full page and expanded desktop/mobile states. New evidence is isolated in `evidence/t4-refinement/`; all earlier screenshots, initial prompt and first-output source are preserved.
+
+Local loads made six first-party requests and decoded 90,458 authored bytes (six source files), below the proposed ten-request/1 MiB budgets. Normal loads had no captured console/page errors or failed requests and no horizontal overflow at 375/768/1440 px. Cookies/local/session storage stayed empty in fresh checked contexts. These are implementation smoke results; human translations, complete keyboard/screen-reader/zoom/browser coverage, independent tester, formal AC testing, profile availability and hosted HTTPS behavior remain pending. The sitemap's previously documented SVG clipping limitation is unchanged.
+
+## Task #05 — local photo and multilingual accessibility integration
+
+On 6 December 2026 the student authorized updated sporting/NFC facts and suitable personal photographs. The six authored source files, eight section IDs, native six-category subject accordion, violet Dark Bento direction and default English remain. Four photo subjects add eight local responsive WebP assets: portrait in the hero-side card, a small privacy crop of the closed-certificate graduation scene in Education, guitar in Activities and a compact medal image/statistics card. Original inline NFC decoration remains schematic; no NFC demonstration photograph exists. Sitemap/UML/wireframes remain historical approved design artifacts and were not regenerated in this task.
+
+Explicit intrinsic dimensions reserve layout space; responsive source candidates and max-width/auto-height styles preserve image proportions. Below-fold native lazy loading may prefetch (as measured in desktop Chrome). Safe localization now validates and rolls back fixed `alt` attributes along with text, labels and metadata; captions are ordinary text targets. No storage, runtime library, external media, new section or portfolio coursework project is introduced. The trade-off is four additional possible image requests, 114,510 decoded image bytes and 8,106 additional authored bytes at DPR=1, while staying within the original 10-request/1-MiB budgets. The site still uses system fonts and source order.
+
+Actual Task #05 local checks and six representative screenshots are recorded in `evidence/t5/VALIDATION.md`. Nine width/locale cases passed; after all sections the measured load is 10 requests / 213,074 decoded bytes. These results do not resolve the historical sitemap SVG clipping limitation, establish deployed behavior or substitute for human linguistic, comprehensive screen-reader/WCAG/security review or formal Task #06 testing. Rights/privacy decisions are in LICENSES and the current content inventory; other identifiable people are not published without consent.
+
+## Task #05 visual repair — composition, cache coherence and motion (7 December 2026)
+
+A controlled old-styles/old-locale-data + new-markup test reproduced the student's screenshot failure; a fresh pre-repair load did not. Missing photo rules left intrinsic-width images and default figure margins, the medal card auto-placed in an unallocated narrow grid track, and the intro row stretched to the oversized portrait. Missing new locale keys triggered the deliberate static English fallback. The student's actual cache state was not inspected. All stylesheet/module URLs now share one query version to prevent this known mixed-version combination on a refreshed document, without introducing files, a build step or runtime dependencies.
+
+The hero now combines a text column and a bounded portrait/interests panel in one card; it stacks into text + a compact profile row on mobile. Education groups text beside a small closed-certificate image and aligns its academic summary card. Activities uses explicit named areas: desktop hobbies beside two sport cards, then medals across the full row; tablet puts hobbies above the two sports; mobile uses one source-ordered column. Each photograph has a bounded wrapper, responsive maximum width and explicit cover/contain fitting. No root overflow hiding, CSS reordering, extra section or new photo is used. The lower-right hero corner decoration is removed. New age/country/city and music copy is an explicitly authorized KK/RU/EN supplement recorded in README; the base inventory remains untouched.
+
+Motion is progressive enhancement: one-time 360 ms IntersectionObserver/Web Animations reveals leave source content visible; hover effects are modest glow/brightness changes. Native details interpolate block size with content visibility over 220 ms in supporting engines, retaining native keyboard and expanded-state semantics. Other engines toggle instantly. Reduced-motion preferences skip/cancel reveals and disable CSS transitions, including details content. Trade-offs: small authored-byte growth, manual coherent URL-version maintenance, and animation interpolation depending on browser support; no animation library or persistent state. Reveal observers unobserve completed cards and finished animations leave no fill styles.
+
+Actual regression, geometric and motion verification plus four screenshots are in `evidence/t5-refinement/VALIDATION.md`. Editable sitemap/UML/wireframes remain unchanged historical artifacts. The existing SVG heading limitation, human linguistic review and comprehensive/deployed acceptance are not resolved by this local refinement.

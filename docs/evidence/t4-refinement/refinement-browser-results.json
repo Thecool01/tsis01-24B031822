@@ -1,0 +1,583 @@
+{
+  "date": "2026-12-04T18:27:11.521Z",
+  "node": "v24.22.3",
+  "playwright": "1.62.1",
+  "browser": "158.0.8127.89",
+  "scope": "Task #04 refinement implementation smoke, not formal Task #05/#06 acceptance",
+  "views": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "cases": [
+        {
+          "locale": "en",
+          "categories": 6,
+          "accessibleCourseIDs": [
+            "CSCI1102",
+            "CSCI2105",
+            "CSCI2106",
+            "CSCI1103",
+            "CSCI1204",
+            "INFT2205",
+            "CSCI2104",
+            "CSE1204",
+            "INFT1101",
+            "CSCI3115",
+            "INFT2102",
+            "МАТ 1246",
+            "МАТН1203",
+            "МАТ1245",
+            "STAT2201",
+            "LAN1115",
+            "LAN1175",
+            "LAN1197",
+            "HUM1101",
+            "HUM1141"
+          ],
+          "keyboardEnterSpace": true,
+          "nativeExpandedState": true,
+          "allExpandCollapse": true,
+          "openCategorySurvivesLanguageSwitch": true,
+          "visibleFocus": {
+            "style": "solid",
+            "width": "3px"
+          },
+          "geometry": {
+            "radius": "20px",
+            "headerWidth": 1280,
+            "headerHeight": 127.296875,
+            "controlsContained": true,
+            "viewport": 1440,
+            "scrollWidth": 1440,
+            "rootOverflow": "visible",
+            "bodyOverflow": "visible"
+          },
+          "typography": {
+            "hero": 64,
+            "section": 28.8,
+            "card": 20,
+            "body": 16,
+            "course": 16,
+            "support": 13,
+            "navigation": 14,
+            "stat": 44,
+            "devicePixelRatio": 1,
+            "visualScale": 1
+          }
+        },
+        {
+          "locale": "ru",
+          "categories": 6,
+          "accessibleCourseIDs": [
+            "CSCI1102",
+            "CSCI2105",
+            "CSCI2106",
+            "CSCI1103",
+            "CSCI1204",
+            "INFT2205",
+            "CSCI2104",
+            "CSE1204",
+            "INFT1101",
+            "CSCI3115",
+            "INFT2102",
+            "МАТ 1246",
+            "МАТН1203",
+            "МАТ1245",
+            "STAT2201",
+            "LAN1115",
+            "LAN1175",
+            "LAN1197",
+            "HUM1101",
+            "HUM1141"
+          ],
+          "keyboardEnterSpace": true,
+          "nativeExpandedState": true,
+          "allExpandCollapse": true,
+          "openCategorySurvivesLanguageSwitch": true,
+          "visibleFocus": {
+            "style": "solid",
+            "width": "3px"
+          },
+          "geometry": {
+            "radius": "20px",
+            "headerWidth": 1280,
+            "headerHeight": 127.296875,
+            "controlsContained": true,
+            "viewport": 1440,
+            "scrollWidth": 1440,
+            "rootOverflow": "visible",
+            "bodyOverflow": "visible"
+          },
+          "typography": {
+            "hero": 64,
+            "section": 28.8,
+            "card": 20,
+            "body": 16,
+            "course": 16,
+            "support": 13,
+            "navigation": 14,
+            "stat": 44,
+            "devicePixelRatio": 1,
+            "visualScale": 1
+          }
+        },
+        {
+          "locale": "kk",
+          "categories": 6,
+          "accessibleCourseIDs": [
+            "CSCI1102",
+            "CSCI2105",
+            "CSCI2106",
+            "CSCI1103",
+            "CSCI1204",
+            "INFT2205",
+            "CSCI2104",
+            "CSE1204",
+            "INFT1101",
+            "CSCI3115",
+            "INFT2102",
+            "МАТ 1246",
+            "МАТН1203",
+            "МАТ1245",
+            "STAT2201",
+            "LAN1115",
+            "LAN1175",
+            "LAN1197",
+            "HUM1101",
+            "HUM1141"
+          ],
+          "keyboardEnterSpace": true,
+          "nativeExpandedState": true,
+          "allExpandCollapse": true,
+          "openCategorySurvivesLanguageSwitch": true,
+          "visibleFocus": {
+            "style": "solid",
+            "width": "3px"
+          },
+          "geometry": {
+            "radius": "20px",
+            "headerWidth": 1280,
+            "headerHeight": 127.296875,
+            "controlsContained": true,
+            "viewport": 1440,
+            "scrollWidth": 1440,
+            "rootOverflow": "visible",
+            "bodyOverflow": "visible"
+          },
+          "typography": {
+            "hero": 64,
+            "section": 28.8,
+            "card": 20,
+            "body": 16,
+            "course": 16,
+            "support": 13,
+            "navigation": 14,
+            "stat": 44,
+            "devicePixelRatio": 1,
+            "visualScale": 1
+          }
+        }
+      ],
+      "performance": {
+        "requests": 6,
+        "decodedBytes": 90458,
+        "cookies": "",
+        "localStorageKeys": [],
+        "sessionStorageKeys": [],
+        "collapsedPageHeight": 3008
+      },
+      "errors": [],
+      "failed": []
+    },
+    {
+      "name": "tablet",
+      "width": 768,
+      "height": 1000,
+      "cases": [
+        {
+          "locale": "en",
+          "categories": 6,
+          "accessibleCourseIDs": [
+            "CSCI1102",
+            "CSCI2105",
+            "CSCI2106",
+            "CSCI1103",
+            "CSCI1204",
+            "INFT2205",
+            "CSCI2104",
+            "CSE1204",
+            "INFT1101",
+            "CSCI3115",
+            "INFT2102",
+            "МАТ 1246",
+            "МАТН1203",
+            "МАТ1245",
+            "STAT2201",
+            "LAN1115",
+            "LAN1175",
+            "LAN1197",
+            "HUM1101",
+            "HUM1141"
+          ],
+          "keyboardEnterSpace": true,
+          "nativeExpandedState": true,
+          "allExpandCollapse": true,
+          "openCategorySurvivesLanguageSwitch": true,
+          "visibleFocus": {
+            "style": "solid",
+            "width": "3px"
+          },
+          "geometry": {
+            "radius": "20px",
+            "headerWidth": 720,
+            "headerHeight": 76,
+            "controlsContained": true,
+            "viewport": 768,
+            "scrollWidth": 768,
+            "rootOverflow": "visible",
+            "bodyOverflow": "visible"
+          },
+          "typography": {
+            "hero": 48,
+            "section": 24,
+            "card": 20,
+            "body": 16,
+            "course": 16,
+            "support": 13,
+            "navigation": 14,
+            "stat": 44,
+            "devicePixelRatio": 1,
+            "visualScale": 1
+          }
+        },
+        {
+          "locale": "ru",
+          "categories": 6,
+          "accessibleCourseIDs": [
+            "CSCI1102",
+            "CSCI2105",
+            "CSCI2106",
+            "CSCI1103",
+            "CSCI1204",
+            "INFT2205",
+            "CSCI2104",
+            "CSE1204",
+            "INFT1101",
+            "CSCI3115",
+            "INFT2102",
+            "МАТ 1246",
+            "МАТН1203",
+            "МАТ1245",
+            "STAT2201",
+            "LAN1115",
+            "LAN1175",
+            "LAN1197",
+            "HUM1101",
+            "HUM1141"
+          ],
+          "keyboardEnterSpace": true,
+          "nativeExpandedState": true,
+          "allExpandCollapse": true,
+          "openCategorySurvivesLanguageSwitch": true,
+          "visibleFocus": {
+            "style": "solid",
+            "width": "3px"
+          },
+          "geometry": {
+            "radius": "20px",
+            "headerWidth": 720,
+            "headerHeight": 76,
+            "controlsContained": true,
+            "viewport": 768,
+            "scrollWidth": 768,
+            "rootOverflow": "visible",
+            "bodyOverflow": "visible"
+          },
+          "typography": {
+            "hero": 48,
+            "section": 24,
+            "card": 20,
+            "body": 16,
+            "course": 16,
+            "support": 13,
+            "navigation": 14,
+            "stat": 44,
+            "devicePixelRatio": 1,
+            "visualScale": 1
+          }
+        },
+        {
+          "locale": "kk",
+          "categories": 6,
+          "accessibleCourseIDs": [
+            "CSCI1102",
+            "CSCI2105",
+            "CSCI2106",
+            "CSCI1103",
+            "CSCI1204",
+            "INFT2205",
+            "CSCI2104",
+            "CSE1204",
+            "INFT1101",
+            "CSCI3115",
+            "INFT2102",
+            "МАТ 1246",
+            "МАТН1203",
+            "МАТ1245",
+            "STAT2201",
+            "LAN1115",
+            "LAN1175",
+            "LAN1197",
+            "HUM1101",
+            "HUM1141"
+          ],
+          "keyboardEnterSpace": true,
+          "nativeExpandedState": true,
+          "allExpandCollapse": true,
+          "openCategorySurvivesLanguageSwitch": true,
+          "visibleFocus": {
+            "style": "solid",
+            "width": "3px"
+          },
+          "geometry": {
+            "radius": "20px",
+            "headerWidth": 720,
+            "headerHeight": 76,
+            "controlsContained": true,
+            "viewport": 768,
+            "scrollWidth": 768,
+            "rootOverflow": "visible",
+            "bodyOverflow": "visible"
+          },
+          "typography": {
+            "hero": 48,
+            "section": 24,
+            "card": 20,
+            "body": 16,
+            "course": 16,
+            "support": 13,
+            "navigation": 14,
+            "stat": 44,
+            "devicePixelRatio": 1,
+            "visualScale": 1
+          }
+        }
+      ],
+      "performance": {
+        "requests": 6,
+        "decodedBytes": 90458,
+        "cookies": "",
+        "localStorageKeys": [],
+        "sessionStorageKeys": [],
+        "collapsedPageHeight": 3605
+      },
+      "errors": [],
+      "failed": []
+    },
+    {
+      "name": "mobile",
+      "width": 375,
+      "height": 900,
+      "cases": [
+        {
+          "locale": "en",
+          "categories": 6,
+          "accessibleCourseIDs": [
+            "CSCI1102",
+            "CSCI2105",
+            "CSCI2106",
+            "CSCI1103",
+            "CSCI1204",
+            "INFT2205",
+            "CSCI2104",
+            "CSE1204",
+            "INFT1101",
+            "CSCI3115",
+            "INFT2102",
+            "МАТ 1246",
+            "МАТН1203",
+            "МАТ1245",
+            "STAT2201",
+            "LAN1115",
+            "LAN1175",
+            "LAN1197",
+            "HUM1101",
+            "HUM1141"
+          ],
+          "keyboardEnterSpace": true,
+          "nativeExpandedState": true,
+          "allExpandCollapse": true,
+          "openCategorySurvivesLanguageSwitch": true,
+          "visibleFocus": {
+            "style": "solid",
+            "width": "3px"
+          },
+          "geometry": {
+            "radius": "18px",
+            "headerWidth": 343,
+            "headerHeight": 70,
+            "controlsContained": true,
+            "viewport": 375,
+            "scrollWidth": 375,
+            "rootOverflow": "visible",
+            "bodyOverflow": "visible"
+          },
+          "typography": {
+            "hero": 45,
+            "section": 24,
+            "card": 18,
+            "body": 16,
+            "course": 16,
+            "support": 13,
+            "navigation": 14,
+            "stat": 40,
+            "devicePixelRatio": 1,
+            "visualScale": 1
+          }
+        },
+        {
+          "locale": "ru",
+          "categories": 6,
+          "accessibleCourseIDs": [
+            "CSCI1102",
+            "CSCI2105",
+            "CSCI2106",
+            "CSCI1103",
+            "CSCI1204",
+            "INFT2205",
+            "CSCI2104",
+            "CSE1204",
+            "INFT1101",
+            "CSCI3115",
+            "INFT2102",
+            "МАТ 1246",
+            "МАТН1203",
+            "МАТ1245",
+            "STAT2201",
+            "LAN1115",
+            "LAN1175",
+            "LAN1197",
+            "HUM1101",
+            "HUM1141"
+          ],
+          "keyboardEnterSpace": true,
+          "nativeExpandedState": true,
+          "allExpandCollapse": true,
+          "openCategorySurvivesLanguageSwitch": true,
+          "visibleFocus": {
+            "style": "solid",
+            "width": "3px"
+          },
+          "geometry": {
+            "radius": "18px",
+            "headerWidth": 343,
+            "headerHeight": 70,
+            "controlsContained": true,
+            "viewport": 375,
+            "scrollWidth": 375,
+            "rootOverflow": "visible",
+            "bodyOverflow": "visible"
+          },
+          "typography": {
+            "hero": 45,
+            "section": 24,
+            "card": 18,
+            "body": 16,
+            "course": 16,
+            "support": 13,
+            "navigation": 14,
+            "stat": 40,
+            "devicePixelRatio": 1,
+            "visualScale": 1
+          }
+        },
+        {
+          "locale": "kk",
+          "categories": 6,
+          "accessibleCourseIDs": [
+            "CSCI1102",
+            "CSCI2105",
+            "CSCI2106",
+            "CSCI1103",
+            "CSCI1204",
+            "INFT2205",
+            "CSCI2104",
+            "CSE1204",
+            "INFT1101",
+            "CSCI3115",
+            "INFT2102",
+            "МАТ 1246",
+            "МАТН1203",
+            "МАТ1245",
+            "STAT2201",
+            "LAN1115",
+            "LAN1175",
+            "LAN1197",
+            "HUM1101",
+            "HUM1141"
+          ],
+          "keyboardEnterSpace": true,
+          "nativeExpandedState": true,
+          "allExpandCollapse": true,
+          "openCategorySurvivesLanguageSwitch": true,
+          "visibleFocus": {
+            "style": "solid",
+            "width": "3px"
+          },
+          "geometry": {
+            "radius": "18px",
+            "headerWidth": 343,
+            "headerHeight": 70,
+            "controlsContained": true,
+            "viewport": 375,
+            "scrollWidth": 375,
+            "rootOverflow": "visible",
+            "bodyOverflow": "visible"
+          },
+          "typography": {
+            "hero": 45,
+            "section": 24,
+            "card": 18,
+            "body": 16,
+            "course": 16,
+            "support": 13,
+            "navigation": 14,
+            "stat": 40,
+            "devicePixelRatio": 1,
+            "visualScale": 1
+          }
+        }
+      ],
+      "performance": {
+        "requests": 6,
+        "decodedBytes": 90458,
+        "cookies": "",
+        "localStorageKeys": [],
+        "sessionStorageKeys": [],
+        "collapsedPageHeight": 5280
+      },
+      "errors": [],
+      "failed": []
+    }
+  ],
+  "noScript": [
+    {
+      "width": 375,
+      "nativeKeyboardExpansion": true,
+      "all20CompleteDescriptionsAccessible": true
+    },
+    {
+      "width": 768,
+      "nativeKeyboardExpansion": true,
+      "all20CompleteDescriptionsAccessible": true
+    },
+    {
+      "width": 1440,
+      "nativeKeyboardExpansion": true,
+      "all20CompleteDescriptionsAccessible": true
+    }
+  ],
+  "failures": [],
+  "result": "PASS"
+}

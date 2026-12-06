@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-06T20:46:08.485Z",
+  "browser": "158.0.8127.108",
+  "cases": [],
+  "failures": [
+    "AssertionError [ERR_ASSERTION]: {\"collapsed\":88,\"opening\":337.375,\"expanded\":460.140625,\"closing\":88,\"final\":88}\n    at [PRIVACY REDACTION: repository root]\\docs\\evidence\\t5-refinement\\visual-check.cjs:15:92"
+  ],
+  "result": "FAIL"
+}

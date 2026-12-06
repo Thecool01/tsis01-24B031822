@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-06T20:43:46.943Z",
+  "node": "v24.22.3",
+  "playwright": "1.62.1",
+  "browser": "158.0.8127.108",
+  "scope": "Task #05 refinement regression; same existing assertions with versioned-module URL adaptation; no human linguistic review, screen-reader certification, deployment or comprehensive Task #06 testing",
+  "views": [],
+  "noScript": [],
+  "failures": [
+    "AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\n\n  assert.ok(Math.abs(info.width/info.height-info.naturalWidth/info.naturalHeight)<.02||info.objectFit==='contain')\n\n    at [PRIVACY REDACTION: local repository root]\\docs\\evidence\\t5-refinement\\browser-check.cjs:43:87"
+  ],
+  "result": "FAIL"
+}

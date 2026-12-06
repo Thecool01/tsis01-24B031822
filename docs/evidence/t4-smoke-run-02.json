@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-04T16:58:18.008Z",
+  "node": "v24.22.3",
+  "playwright": "1.62.1",
+  "browser": "158.0.8127.89",
+  "base": "http://127.0.0.1:8000/",
+  "scope": "Task #04 implementation smoke only; no formal Task #05/#06 acceptance or deployment",
+  "views": [],
+  "failures": [
+    "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n+ actual - expected\n\n+ 'rgba(0, 0, 0, 0)'\n- 'rgb(192, 132, 252)'\n      ^\n\n    at [PRIVACY REDACTION: local repository root]\\docs\\evidence\\t4-smoke.cjs:28:396"
+  ],
+  "result": "FAIL",
+  "redactions": "Local repository root in validation-harness stack only."
+}

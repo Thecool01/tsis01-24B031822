@@ -1,0 +1,1566 @@
+{
+  "date": "2026-12-06T20:47:58.482Z",
+  "browser": "158.0.8127.108",
+  "cases": [
+    {
+      "width": 1440,
+      "locale": "en",
+      "geometry": {
+        "viewport": 1440,
+        "scrollWidth": 1440,
+        "hero": {
+          "left": 80,
+          "right": 1360,
+          "top": -1334.703125,
+          "bottom": -852.328125,
+          "width": 1280,
+          "height": 482.375
+        },
+        "education": {
+          "left": 80,
+          "right": 926.65625,
+          "top": -832.328125,
+          "bottom": -499.0625,
+          "width": 846.65625,
+          "height": 333.265625
+        },
+        "medals": {
+          "left": 80,
+          "right": 1360,
+          "top": 721.25,
+          "bottom": 1024.25,
+          "width": 1280,
+          "height": 303
+        },
+        "activities": {
+          "left": 80,
+          "right": 1360,
+          "top": 337.703125,
+          "bottom": 1024.25,
+          "width": 1280,
+          "height": 686.546875
+        },
+        "images": [
+          {
+            "src": "/assets/images/portrait-480.webp",
+            "box": {
+              "left": 1103,
+              "right": 1323,
+              "top": -1301.703125,
+              "bottom": -1026.703125,
+              "width": 220,
+              "height": 275
+            },
+            "card": {
+              "left": 80,
+              "right": 1360,
+              "top": -1334.703125,
+              "bottom": -852.328125,
+              "width": 1280,
+              "height": 482.375
+            },
+            "fit": "cover",
+            "alt": "Portrait of Nikolay Ishutin in a dark suit"
+          },
+          {
+            "src": "/assets/images/graduation-480.webp",
+            "box": {
+              "left": 769.65625,
+              "right": 897.65625,
+              "top": -803.328125,
+              "bottom": -599.0625,
+              "width": 128,
+              "height": 204.265625
+            },
+            "card": {
+              "left": 80,
+              "right": 926.65625,
+              "top": -832.328125,
+              "bottom": -499.0625,
+              "width": 846.65625,
+              "height": 333.265625
+            },
+            "fit": "contain",
+            "alt": "Student holding a closed school certificate at grade-11 graduation"
+          },
+          {
+            "src": "/assets/images/guitar-480.webp",
+            "box": {
+              "left": 565,
+              "right": 681,
+              "top": 422.6875,
+              "bottom": 577.34375,
+              "width": 116,
+              "height": 154.65625
+            },
+            "card": {
+              "left": 80,
+              "right": 710,
+              "top": 393.6875,
+              "bottom": 701.25,
+              "width": 630,
+              "height": 307.5625
+            },
+            "fit": "fill",
+            "alt": "Acoustic guitar beside a soft toy"
+          },
+          {
+            "src": "/assets/images/medals-480.webp",
+            "box": {
+              "left": 109,
+              "right": 369,
+              "top": 750.25,
+              "bottom": 945.25,
+              "width": 260,
+              "height": 195
+            },
+            "card": {
+              "left": 80,
+              "right": 1360,
+              "top": 721.25,
+              "bottom": 1024.25,
+              "width": 1280,
+              "height": 303
+            },
+            "fit": "contain",
+            "alt": "Collection of sporting medals arranged on a carpet"
+          }
+        ],
+        "stats": [
+          {
+            "left": 397,
+            "right": 618.5,
+            "top": 828.46875,
+            "bottom": 889.25,
+            "width": 221.5,
+            "height": 60.78125
+          },
+          {
+            "left": 634.5,
+            "right": 856,
+            "top": 828.46875,
+            "bottom": 889.25,
+            "width": 221.5,
+            "height": 60.78125
+          },
+          {
+            "left": 872,
+            "right": 1093.5,
+            "top": 828.46875,
+            "bottom": 889.25,
+            "width": 221.5,
+            "height": 60.78125
+          },
+          {
+            "left": 1109.5,
+            "right": 1331,
+            "top": 828.46875,
+            "bottom": 889.25,
+            "width": 221.5,
+            "height": 60.78125
+          }
+        ],
+        "corner": "none",
+        "profile": "I am 19, was born in Kazakhstan and live in Kaskelen.",
+        "music": "Music is an important part of my day, often accompanying study or work. I enjoy rock and hip-hop, especially English-language music, including Twenty One Pilots and Linkin Park.",
+        "status": "Language changed to English."
+      },
+      "accordion": {
+        "collapsed": 88,
+        "opening": 337.296875,
+        "expanded": 460.171875,
+        "closing": 280.984375,
+        "final": 88
+      },
+      "reducedMotion": true
+    },
+    {
+      "width": 1440,
+      "locale": "ru",
+      "geometry": {
+        "viewport": 1440,
+        "scrollWidth": 1440,
+        "hero": {
+          "left": 80,
+          "right": 1360,
+          "top": -1334.703125,
+          "bottom": -852.328125,
+          "width": 1280,
+          "height": 482.375
+        },
+        "education": {
+          "left": 80,
+          "right": 926.65625,
+          "top": -832.328125,
+          "bottom": -499.0625,
+          "width": 846.65625,
+          "height": 333.265625
+        },
+        "medals": {
+          "left": 80,
+          "right": 1360,
+          "top": 721.25,
+          "bottom": 1003.25,
+          "width": 1280,
+          "height": 282
+        },
+        "activities": {
+          "left": 80,
+          "right": 1360,
+          "top": 337.703125,
+          "bottom": 1003.25,
+          "width": 1280,
+          "height": 665.546875
+        },
+        "images": [
+          {
+            "src": "/assets/images/portrait-480.webp",
+            "box": {
+              "left": 1103,
+              "right": 1323,
+              "top": -1301.703125,
+              "bottom": -1026.703125,
+              "width": 220,
+              "height": 275
+            },
+            "card": {
+              "left": 80,
+              "right": 1360,
+              "top": -1334.703125,
+              "bottom": -852.328125,
+              "width": 1280,
+              "height": 482.375
+            },
+            "fit": "cover",
+            "alt": "Портрет Николая Ишутина в тёмном костюме"
+          },
+          {
+            "src": "/assets/images/graduation-480.webp",
+            "box": {
+              "left": 769.65625,
+              "right": 897.65625,
+              "top": -803.328125,
+              "bottom": -599.0625,
+              "width": 128,
+              "height": 204.265625
+            },
+            "card": {
+              "left": 80,
+              "right": 926.65625,
+              "top": -832.328125,
+              "bottom": -499.0625,
+              "width": 846.65625,
+              "height": 333.265625
+            },
+            "fit": "contain",
+            "alt": "Ученик с закрытым школьным аттестатом на выпускном 11-го класса"
+          },
+          {
+            "src": "/assets/images/guitar-480.webp",
+            "box": {
+              "left": 565,
+              "right": 681,
+              "top": 422.6875,
+              "bottom": 577.34375,
+              "width": 116,
+              "height": 154.65625
+            },
+            "card": {
+              "left": 80,
+              "right": 710,
+              "top": 393.6875,
+              "bottom": 701.25,
+              "width": 630,
+              "height": 307.5625
+            },
+            "fit": "fill",
+            "alt": "Акустическая гитара рядом с мягкой игрушкой"
+          },
+          {
+            "src": "/assets/images/medals-480.webp",
+            "box": {
+              "left": 109,
+              "right": 369,
+              "top": 750.25,
+              "bottom": 945.25,
+              "width": 260,
+              "height": 195
+            },
+            "card": {
+              "left": 80,
+              "right": 1360,
+              "top": 721.25,
+              "bottom": 1003.25,
+              "width": 1280,
+              "height": 282
+            },
+            "fit": "contain",
+            "alt": "Коллекция спортивных медалей, разложенных на ковре"
+          }
+        ],
+        "stats": [
+          {
+            "left": 397,
+            "right": 618.5,
+            "top": 817.96875,
+            "bottom": 878.75,
+            "width": 221.5,
+            "height": 60.78125
+          },
+          {
+            "left": 634.5,
+            "right": 856,
+            "top": 817.96875,
+            "bottom": 878.75,
+            "width": 221.5,
+            "height": 60.78125
+          },
+          {
+            "left": 872,
+            "right": 1093.5,
+            "top": 817.96875,
+            "bottom": 878.75,
+            "width": 221.5,
+            "height": 60.78125
+          },
+          {
+            "left": 1109.5,
+            "right": 1331,
+            "top": 817.96875,
+            "bottom": 878.75,
+            "width": 221.5,
+            "height": 60.78125
+          }
+        ],
+        "corner": "none",
+        "profile": "Мне 19 лет. Я родился в Казахстане и живу в Каскелене.",
+        "music": "Музыка — важное увлечение: я часто слушаю её во время учёбы или работы. Предпочитаю рок и хип-хоп, особенно англоязычную музыку, в том числе Twenty One Pilots и Linkin Park.",
+        "status": "Язык изменён на русский."
+      },
+      "accordion": {
+        "collapsed": 88,
+        "opening": 358.71875,
+        "expanded": 539.34375,
+        "closing": 199.453125,
+        "final": 88
+      },
+      "reducedMotion": true
+    },
+    {
+      "width": 1440,
+      "locale": "kk",
+      "geometry": {
+        "viewport": 1440,
+        "scrollWidth": 1440,
+        "hero": {
+          "left": 80,
+          "right": 1360,
+          "top": -1334.703125,
+          "bottom": -852.328125,
+          "width": 1280,
+          "height": 482.375
+        },
+        "education": {
+          "left": 80,
+          "right": 926.65625,
+          "top": -832.328125,
+          "bottom": -499.0625,
+          "width": 846.65625,
+          "height": 333.265625
+        },
+        "medals": {
+          "left": 80,
+          "right": 1360,
+          "top": 713.34375,
+          "bottom": 995.34375,
+          "width": 1280,
+          "height": 282
+        },
+        "activities": {
+          "left": 80,
+          "right": 1360,
+          "top": 337.703125,
+          "bottom": 995.34375,
+          "width": 1280,
+          "height": 657.640625
+        },
+        "images": [
+          {
+            "src": "/assets/images/portrait-480.webp",
+            "box": {
+              "left": 1103,
+              "right": 1323,
+              "top": -1301.703125,
+              "bottom": -1026.703125,
+              "width": 220,
+              "height": 275
+            },
+            "card": {
+              "left": 80,
+              "right": 1360,
+              "top": -1334.703125,
+              "bottom": -852.328125,
+              "width": 1280,
+              "height": 482.375
+            },
+            "fit": "cover",
+            "alt": "Қара костюмдегі Николай Ишутиннің портреті"
+          },
+          {
+            "src": "/assets/images/graduation-480.webp",
+            "box": {
+              "left": 769.65625,
+              "right": 897.65625,
+              "top": -803.328125,
+              "bottom": -599.0625,
+              "width": 128,
+              "height": 204.265625
+            },
+            "card": {
+              "left": 80,
+              "right": 926.65625,
+              "top": -832.328125,
+              "bottom": -499.0625,
+              "width": 846.65625,
+              "height": 333.265625
+            },
+            "fit": "contain",
+            "alt": "11-сынып бітіру кешінде жабық мектеп аттестатын ұстап тұрған оқушы"
+          },
+          {
+            "src": "/assets/images/guitar-480.webp",
+            "box": {
+              "left": 565,
+              "right": 681,
+              "top": 422.6875,
+              "bottom": 577.34375,
+              "width": 116,
+              "height": 154.65625
+            },
+            "card": {
+              "left": 80,
+              "right": 710,
+              "top": 393.6875,
+              "bottom": 693.34375,
+              "width": 630,
+              "height": 299.65625
+            },
+            "fit": "fill",
+            "alt": "Жұмсақ ойыншықтың жанындағы акустикалық гитара"
+          },
+          {
+            "src": "/assets/images/medals-480.webp",
+            "box": {
+              "left": 109,
+              "right": 369,
+              "top": 742.34375,
+              "bottom": 937.34375,
+              "width": 260,
+              "height": 195
+            },
+            "card": {
+              "left": 80,
+              "right": 1360,
+              "top": 713.34375,
+              "bottom": 995.34375,
+              "width": 1280,
+              "height": 282
+            },
+            "fit": "contain",
+            "alt": "Кілемге жайылған спорттық медальдар жинағы"
+          }
+        ],
+        "stats": [
+          {
+            "left": 397,
+            "right": 618.5,
+            "top": 810.0625,
+            "bottom": 870.84375,
+            "width": 221.5,
+            "height": 60.78125
+          },
+          {
+            "left": 634.5,
+            "right": 856,
+            "top": 810.0625,
+            "bottom": 870.84375,
+            "width": 221.5,
+            "height": 60.78125
+          },
+          {
+            "left": 872,
+            "right": 1093.5,
+            "top": 810.0625,
+            "bottom": 870.84375,
+            "width": 221.5,
+            "height": 60.78125
+          },
+          {
+            "left": 1109.5,
+            "right": 1331,
+            "top": 810.0625,
+            "bottom": 870.84375,
+            "width": 221.5,
+            "height": 60.78125
+          }
+        ],
+        "corner": "none",
+        "profile": "Мен 19 жастамын. Қазақстанда дүниеге келдім, Қаскелеңде тұрамын.",
+        "music": "Музыка — маңызды әуестігім: оқу немесе жұмыс кезінде жиі музыка тыңдаймын. Рок пен хип-хопты, әсіресе ағылшын тіліндегі музыканы, соның ішінде Twenty One Pilots пен Linkin Park әндерін ұнатамын.",
+        "status": "Тіл қазақшаға ауыстырылды."
+      },
+      "accordion": {
+        "collapsed": 88,
+        "opening": 333.4375,
+        "expanded": 539.34375,
+        "closing": 217.296875,
+        "final": 88
+      },
+      "reducedMotion": true
+    },
+    {
+      "width": 768,
+      "locale": "en",
+      "geometry": {
+        "viewport": 768,
+        "scrollWidth": 768,
+        "hero": {
+          "left": 24,
+          "right": 744,
+          "top": -1333,
+          "bottom": -908.625,
+          "width": 720,
+          "height": 424.375
+        },
+        "education": {
+          "left": 24,
+          "right": 435.65625,
+          "top": -888.625,
+          "bottom": -579.390625,
+          "width": 411.65625,
+          "height": 309.234375
+        },
+        "medals": {
+          "left": 24,
+          "right": 744,
+          "top": 828,
+          "bottom": 1086.953125,
+          "width": 720,
+          "height": 258.953125
+        },
+        "activities": {
+          "left": 24,
+          "right": 744,
+          "top": 251.890625,
+          "bottom": 1086.953125,
+          "width": 720,
+          "height": 835.0625
+        },
+        "images": [
+          {
+            "src": "/assets/images/portrait-480.webp",
+            "box": {
+              "left": 535,
+              "right": 715,
+              "top": -1304,
+              "bottom": -1079,
+              "width": 180,
+              "height": 225
+            },
+            "card": {
+              "left": 24,
+              "right": 744,
+              "top": -1333,
+              "bottom": -908.625,
+              "width": 720,
+              "height": 424.375
+            },
+            "fit": "cover",
+            "alt": "Portrait of Nikolay Ishutin in a dark suit"
+          },
+          {
+            "src": "/assets/images/graduation-480.webp",
+            "box": {
+              "left": 310.65625,
+              "right": 406.65625,
+              "top": -856.609375,
+              "bottom": -703.421875,
+              "width": 96,
+              "height": 153.1875
+            },
+            "card": {
+              "left": 24,
+              "right": 435.65625,
+              "top": -888.625,
+              "bottom": -579.390625,
+              "width": 411.65625,
+              "height": 309.234375
+            },
+            "fit": "contain",
+            "alt": "Student holding a closed school certificate at grade-11 graduation"
+          },
+          {
+            "src": "/assets/images/guitar-480.webp",
+            "box": {
+              "left": 611,
+              "right": 715,
+              "top": 331.390625,
+              "bottom": 470.046875,
+              "width": 104,
+              "height": 138.65625
+            },
+            "card": {
+              "left": 24,
+              "right": 744,
+              "top": 302.390625,
+              "bottom": 565.046875,
+              "width": 720,
+              "height": 262.65625
+            },
+            "fit": "fill",
+            "alt": "Acoustic guitar beside a soft toy"
+          },
+          {
+            "src": "/assets/images/medals-480.webp",
+            "box": {
+              "left": 53,
+              "right": 233,
+              "top": 864.96875,
+              "bottom": 999.96875,
+              "width": 180,
+              "height": 135
+            },
+            "card": {
+              "left": 24,
+              "right": 744,
+              "top": 828,
+              "bottom": 1086.953125,
+              "width": 720,
+              "height": 258.953125
+            },
+            "fit": "contain",
+            "alt": "Collection of sporting medals arranged on a carpet"
+          }
+        ],
+        "stats": [
+          {
+            "left": 253,
+            "right": 356.5,
+            "top": 900,
+            "bottom": 960.78125,
+            "width": 103.5,
+            "height": 60.78125
+          },
+          {
+            "left": 372.5,
+            "right": 476,
+            "top": 900,
+            "bottom": 960.78125,
+            "width": 103.5,
+            "height": 60.78125
+          },
+          {
+            "left": 492,
+            "right": 595.5,
+            "top": 900,
+            "bottom": 960.78125,
+            "width": 103.5,
+            "height": 60.78125
+          },
+          {
+            "left": 611.5,
+            "right": 715,
+            "top": 900,
+            "bottom": 960.78125,
+            "width": 103.5,
+            "height": 60.78125
+          }
+        ],
+        "corner": "none",
+        "profile": "I am 19, was born in Kazakhstan and live in Kaskelen.",
+        "music": "Music is an important part of my day, often accompanying study or work. I enjoy rock and hip-hop, especially English-language music, including Twenty One Pilots and Linkin Park.",
+        "status": "Language changed to English."
+      },
+      "accordion": {
+        "collapsed": 88,
+        "opening": 345.625,
+        "expanded": 561.84375,
+        "closing": 293.296875,
+        "final": 88
+      },
+      "reducedMotion": true
+    },
+    {
+      "width": 768,
+      "locale": "ru",
+      "geometry": {
+        "viewport": 768,
+        "scrollWidth": 768,
+        "hero": {
+          "left": 24,
+          "right": 744,
+          "top": -1432,
+          "bottom": -1007.625,
+          "width": 720,
+          "height": 424.375
+        },
+        "education": {
+          "left": 24,
+          "right": 435.65625,
+          "top": -987.625,
+          "bottom": -625.609375,
+          "width": 411.65625,
+          "height": 362.015625
+        },
+        "medals": {
+          "left": 24,
+          "right": 744,
+          "top": 827.78125,
+          "bottom": 1086.734375,
+          "width": 720,
+          "height": 258.953125
+        },
+        "activities": {
+          "left": 24,
+          "right": 744,
+          "top": 230.671875,
+          "bottom": 1086.734375,
+          "width": 720,
+          "height": 856.0625
+        },
+        "images": [
+          {
+            "src": "/assets/images/portrait-480.webp",
+            "box": {
+              "left": 535,
+              "right": 715,
+              "top": -1403,
+              "bottom": -1178,
+              "width": 180,
+              "height": 225
+            },
+            "card": {
+              "left": 24,
+              "right": 744,
+              "top": -1432,
+              "bottom": -1007.625,
+              "width": 720,
+              "height": 424.375
+            },
+            "fit": "cover",
+            "alt": "Портрет Николая Ишутина в тёмном костюме"
+          },
+          {
+            "src": "/assets/images/graduation-480.webp",
+            "box": {
+              "left": 310.65625,
+              "right": 406.65625,
+              "top": -929.21875,
+              "bottom": -776.03125,
+              "width": 96,
+              "height": 153.1875
+            },
+            "card": {
+              "left": 24,
+              "right": 435.65625,
+              "top": -987.625,
+              "bottom": -625.609375,
+              "width": 411.65625,
+              "height": 362.015625
+            },
+            "fit": "contain",
+            "alt": "Ученик с закрытым школьным аттестатом на выпускном 11-го класса"
+          },
+          {
+            "src": "/assets/images/guitar-480.webp",
+            "box": {
+              "left": 611,
+              "right": 715,
+              "top": 310.171875,
+              "bottom": 448.828125,
+              "width": 104,
+              "height": 138.65625
+            },
+            "card": {
+              "left": 24,
+              "right": 744,
+              "top": 281.171875,
+              "bottom": 564.828125,
+              "width": 720,
+              "height": 283.65625
+            },
+            "fit": "fill",
+            "alt": "Акустическая гитара рядом с мягкой игрушкой"
+          },
+          {
+            "src": "/assets/images/medals-480.webp",
+            "box": {
+              "left": 53,
+              "right": 233,
+              "top": 864.75,
+              "bottom": 999.75,
+              "width": 180,
+              "height": 135
+            },
+            "card": {
+              "left": 24,
+              "right": 744,
+              "top": 827.78125,
+              "bottom": 1086.734375,
+              "width": 720,
+              "height": 258.953125
+            },
+            "fit": "contain",
+            "alt": "Коллекция спортивных медалей, разложенных на ковре"
+          }
+        ],
+        "stats": [
+          {
+            "left": 253,
+            "right": 356.5,
+            "top": 899.78125,
+            "bottom": 960.5625,
+            "width": 103.5,
+            "height": 60.78125
+          },
+          {
+            "left": 372.5,
+            "right": 476,
+            "top": 899.78125,
+            "bottom": 960.5625,
+            "width": 103.5,
+            "height": 60.78125
+          },
+          {
+            "left": 492,
+            "right": 595.5,
+            "top": 899.78125,
+            "bottom": 960.5625,
+            "width": 103.5,
+            "height": 60.78125
+          },
+          {
+            "left": 611.5,
+            "right": 715,
+            "top": 899.78125,
+            "bottom": 960.5625,
+            "width": 103.5,
+            "height": 60.78125
+          }
+        ],
+        "corner": "none",
+        "profile": "Мне 19 лет. Я родился в Казахстане и живу в Каскелене.",
+        "music": "Музыка — важное увлечение: я часто слушаю её во время учёбы или работы. Предпочитаю рок и хип-хоп, особенно англоязычную музыку, в том числе Twenty One Pilots и Linkin Park.",
+        "status": "Язык изменён на русский."
+      },
+      "accordion": {
+        "collapsed": 113,
+        "opening": 473.15625,
+        "expanded": 666.015625,
+        "closing": 305.5,
+        "final": 113
+      },
+      "reducedMotion": true
+    },
+    {
+      "width": 768,
+      "locale": "kk",
+      "geometry": {
+        "viewport": 768,
+        "scrollWidth": 768,
+        "hero": {
+          "left": 24,
+          "right": 744,
+          "top": -1440,
+          "bottom": -1015.625,
+          "width": 720,
+          "height": 424.375
+        },
+        "education": {
+          "left": 24,
+          "right": 435.65625,
+          "top": -995.625,
+          "bottom": -660,
+          "width": 411.65625,
+          "height": 335.625
+        },
+        "medals": {
+          "left": 24,
+          "right": 744,
+          "top": 828.484375,
+          "bottom": 1087.4375,
+          "width": 720,
+          "height": 258.953125
+        },
+        "activities": {
+          "left": 24,
+          "right": 744,
+          "top": 231.375,
+          "bottom": 1087.4375,
+          "width": 720,
+          "height": 856.0625
+        },
+        "images": [
+          {
+            "src": "/assets/images/portrait-480.webp",
+            "box": {
+              "left": 535,
+              "right": 715,
+              "top": -1411,
+              "bottom": -1186,
+              "width": 180,
+              "height": 225
+            },
+            "card": {
+              "left": 24,
+              "right": 744,
+              "top": -1440,
+              "bottom": -1015.625,
+              "width": 720,
+              "height": 424.375
+            },
+            "fit": "cover",
+            "alt": "Қара костюмдегі Николай Ишутиннің портреті"
+          },
+          {
+            "src": "/assets/images/graduation-480.webp",
+            "box": {
+              "left": 310.65625,
+              "right": 406.65625,
+              "top": -950.40625,
+              "bottom": -797.21875,
+              "width": 96,
+              "height": 153.1875
+            },
+            "card": {
+              "left": 24,
+              "right": 435.65625,
+              "top": -995.625,
+              "bottom": -660,
+              "width": 411.65625,
+              "height": 335.625
+            },
+            "fit": "contain",
+            "alt": "11-сынып бітіру кешінде жабық мектеп аттестатын ұстап тұрған оқушы"
+          },
+          {
+            "src": "/assets/images/guitar-480.webp",
+            "box": {
+              "left": 611,
+              "right": 715,
+              "top": 310.875,
+              "bottom": 449.53125,
+              "width": 104,
+              "height": 138.65625
+            },
+            "card": {
+              "left": 24,
+              "right": 744,
+              "top": 281.875,
+              "bottom": 565.53125,
+              "width": 720,
+              "height": 283.65625
+            },
+            "fit": "fill",
+            "alt": "Жұмсақ ойыншықтың жанындағы акустикалық гитара"
+          },
+          {
+            "src": "/assets/images/medals-480.webp",
+            "box": {
+              "left": 53,
+              "right": 233,
+              "top": 865.453125,
+              "bottom": 1000.453125,
+              "width": 180,
+              "height": 135
+            },
+            "card": {
+              "left": 24,
+              "right": 744,
+              "top": 828.484375,
+              "bottom": 1087.4375,
+              "width": 720,
+              "height": 258.953125
+            },
+            "fit": "contain",
+            "alt": "Кілемге жайылған спорттық медальдар жинағы"
+          }
+        ],
+        "stats": [
+          {
+            "left": 253,
+            "right": 356.5,
+            "top": 900.484375,
+            "bottom": 961.265625,
+            "width": 103.5,
+            "height": 60.78125
+          },
+          {
+            "left": 372.5,
+            "right": 476,
+            "top": 900.484375,
+            "bottom": 961.265625,
+            "width": 103.5,
+            "height": 60.78125
+          },
+          {
+            "left": 492,
+            "right": 595.5,
+            "top": 900.484375,
+            "bottom": 961.265625,
+            "width": 103.5,
+            "height": 60.78125
+          },
+          {
+            "left": 611.5,
+            "right": 715,
+            "top": 900.484375,
+            "bottom": 961.265625,
+            "width": 103.5,
+            "height": 60.78125
+          }
+        ],
+        "corner": "none",
+        "profile": "Мен 19 жастамын. Қазақстанда дүниеге келдім, Қаскелеңде тұрамын.",
+        "music": "Музыка — маңызды әуестігім: оқу немесе жұмыс кезінде жиі музыка тыңдаймын. Рок пен хип-хопты, әсіресе ағылшын тіліндегі музыканы, соның ішінде Twenty One Pilots пен Linkin Park әндерін ұнатамын.",
+        "status": "Тіл қазақшаға ауыстырылды."
+      },
+      "accordion": {
+        "collapsed": 113,
+        "opening": 458.203125,
+        "expanded": 688.515625,
+        "closing": 376.03125,
+        "final": 113
+      },
+      "reducedMotion": true
+    },
+    {
+      "width": 375,
+      "locale": "en",
+      "geometry": {
+        "viewport": 375,
+        "scrollWidth": 375,
+        "hero": {
+          "left": 16,
+          "right": 359,
+          "top": -2504,
+          "bottom": -1910.109375,
+          "width": 343,
+          "height": 593.890625
+        },
+        "education": {
+          "left": 16,
+          "right": 359,
+          "top": -1894.109375,
+          "bottom": -1540.09375,
+          "width": 343,
+          "height": 354.015625
+        },
+        "medals": {
+          "left": 16,
+          "right": 359,
+          "top": 389.40625,
+          "bottom": 773.84375,
+          "width": 343,
+          "height": 384.4375
+        },
+        "activities": {
+          "left": 16,
+          "right": 359,
+          "top": -434.734375,
+          "bottom": 773.84375,
+          "width": 343,
+          "height": 1208.578125
+        },
+        "images": [
+          {
+            "src": "/assets/images/portrait-480.webp",
+            "box": {
+              "left": 41,
+              "right": 145,
+              "top": -2096.609375,
+              "bottom": -1966.609375,
+              "width": 104,
+              "height": 130
+            },
+            "card": {
+              "left": 16,
+              "right": 359,
+              "top": -2504,
+              "bottom": -1910.109375,
+              "width": 343,
+              "height": 593.890625
+            },
+            "fit": "cover",
+            "alt": "Portrait of Nikolay Ishutin in a dark suit"
+          },
+          {
+            "src": "/assets/images/graduation-480.webp",
+            "box": {
+              "left": 246,
+              "right": 334,
+              "top": -1833.3125,
+              "bottom": -1692.890625,
+              "width": 88,
+              "height": 140.421875
+            },
+            "card": {
+              "left": 16,
+              "right": 359,
+              "top": -1894.109375,
+              "bottom": -1540.09375,
+              "width": 343,
+              "height": 354.015625
+            },
+            "fit": "contain",
+            "alt": "Student holding a closed school certificate at grade-11 graduation"
+          },
+          {
+            "src": "/assets/images/guitar-480.webp",
+            "box": {
+              "left": 250,
+              "right": 334,
+              "top": -363.234375,
+              "bottom": -251.234375,
+              "width": 84,
+              "height": 112
+            },
+            "card": {
+              "left": 16,
+              "right": 359,
+              "top": -388.234375,
+              "bottom": -30.71875,
+              "width": 343,
+              "height": 357.515625
+            },
+            "fit": "fill",
+            "alt": "Acoustic guitar beside a soft toy"
+          },
+          {
+            "src": "/assets/images/medals-480.webp",
+            "box": {
+              "left": 41,
+              "right": 137,
+              "top": 414.40625,
+              "bottom": 486.40625,
+              "width": 96,
+              "height": 72
+            },
+            "card": {
+              "left": 16,
+              "right": 359,
+              "top": 389.40625,
+              "bottom": 773.84375,
+              "width": 343,
+              "height": 384.4375
+            },
+            "fit": "contain",
+            "alt": "Collection of sporting medals arranged on a carpet"
+          }
+        ],
+        "stats": [
+          {
+            "left": 41,
+            "right": 106.75,
+            "top": 544.90625,
+            "bottom": 625.28125,
+            "width": 65.75,
+            "height": 80.375
+          },
+          {
+            "left": 116.75,
+            "right": 182.5,
+            "top": 544.90625,
+            "bottom": 625.28125,
+            "width": 65.75,
+            "height": 80.375
+          },
+          {
+            "left": 192.5,
+            "right": 258.25,
+            "top": 544.90625,
+            "bottom": 625.28125,
+            "width": 65.75,
+            "height": 80.375
+          },
+          {
+            "left": 268.25,
+            "right": 334,
+            "top": 544.90625,
+            "bottom": 625.28125,
+            "width": 65.75,
+            "height": 80.375
+          }
+        ],
+        "corner": "none",
+        "profile": "I am 19, was born in Kazakhstan and live in Kaskelen.",
+        "music": "Music is an important part of my day, often accompanying study or work. I enjoy rock and hip-hop, especially English-language music, including Twenty One Pilots and Linkin Park.",
+        "status": "Language changed to English."
+      },
+      "accordion": {
+        "collapsed": 108,
+        "opening": 709.96875,
+        "expanded": 1032.578125,
+        "closing": 477.4375,
+        "final": 108
+      },
+      "reducedMotion": true
+    },
+    {
+      "width": 375,
+      "locale": "ru",
+      "geometry": {
+        "viewport": 375,
+        "scrollWidth": 375,
+        "hero": {
+          "left": 16,
+          "right": 359,
+          "top": -2725,
+          "bottom": -2055.78125,
+          "width": 343,
+          "height": 669.21875
+        },
+        "education": {
+          "left": 16,
+          "right": 359,
+          "top": -2039.78125,
+          "bottom": -1659.375,
+          "width": 343,
+          "height": 380.40625
+        },
+        "medals": {
+          "left": 16,
+          "right": 359,
+          "top": 388.90625,
+          "bottom": 799.734375,
+          "width": 343,
+          "height": 410.828125
+        },
+        "activities": {
+          "left": 16,
+          "right": 359,
+          "top": -488.015625,
+          "bottom": 799.734375,
+          "width": 343,
+          "height": 1287.75
+        },
+        "images": [
+          {
+            "src": "/assets/images/portrait-480.webp",
+            "box": {
+              "left": 41,
+              "right": 145,
+              "top": -2242.28125,
+              "bottom": -2112.28125,
+              "width": 104,
+              "height": 130
+            },
+            "card": {
+              "left": 16,
+              "right": 359,
+              "top": -2725,
+              "bottom": -2055.78125,
+              "width": 343,
+              "height": 669.21875
+            },
+            "fit": "cover",
+            "alt": "Портрет Николая Ишутина в тёмном костюме"
+          },
+          {
+            "src": "/assets/images/graduation-480.webp",
+            "box": {
+              "left": 246,
+              "right": 334,
+              "top": -1965.796875,
+              "bottom": -1825.375,
+              "width": 88,
+              "height": 140.421875
+            },
+            "card": {
+              "left": 16,
+              "right": 359,
+              "top": -2039.78125,
+              "bottom": -1659.375,
+              "width": 343,
+              "height": 380.40625
+            },
+            "fit": "contain",
+            "alt": "Ученик с закрытым школьным аттестатом на выпускном 11-го класса"
+          },
+          {
+            "src": "/assets/images/guitar-480.webp",
+            "box": {
+              "left": 250,
+              "right": 334,
+              "top": -416.515625,
+              "bottom": -304.515625,
+              "width": 84,
+              "height": 112
+            },
+            "card": {
+              "left": 16,
+              "right": 359,
+              "top": -441.515625,
+              "bottom": -57.609375,
+              "width": 343,
+              "height": 383.90625
+            },
+            "fit": "fill",
+            "alt": "Акустическая гитара рядом с мягкой игрушкой"
+          },
+          {
+            "src": "/assets/images/medals-480.webp",
+            "box": {
+              "left": 41,
+              "right": 137,
+              "top": 413.90625,
+              "bottom": 485.90625,
+              "width": 96,
+              "height": 72
+            },
+            "card": {
+              "left": 16,
+              "right": 359,
+              "top": 388.90625,
+              "bottom": 799.734375,
+              "width": 343,
+              "height": 410.828125
+            },
+            "fit": "contain",
+            "alt": "Коллекция спортивных медалей, разложенных на ковре"
+          }
+        ],
+        "stats": [
+          {
+            "left": 41,
+            "right": 106.75,
+            "top": 544.40625,
+            "bottom": 624.78125,
+            "width": 65.75,
+            "height": 80.375
+          },
+          {
+            "left": 116.75,
+            "right": 182.5,
+            "top": 544.40625,
+            "bottom": 624.78125,
+            "width": 65.75,
+            "height": 80.375
+          },
+          {
+            "left": 192.5,
+            "right": 258.25,
+            "top": 544.40625,
+            "bottom": 624.78125,
+            "width": 65.75,
+            "height": 80.375
+          },
+          {
+            "left": 268.25,
+            "right": 334,
+            "top": 544.40625,
+            "bottom": 624.78125,
+            "width": 65.75,
+            "height": 80.375
+          }
+        ],
+        "corner": "none",
+        "profile": "Мне 19 лет. Я родился в Казахстане и живу в Каскелене.",
+        "music": "Музыка — важное увлечение: я часто слушаю её во время учёбы или работы. Предпочитаю рок и хип-хоп, особенно англоязычную музыку, в том числе Twenty One Pilots и Linkin Park.",
+        "status": "Язык изменён на русский."
+      },
+      "accordion": {
+        "collapsed": 130.5,
+        "opening": 848.59375,
+        "expanded": 1160.640625,
+        "closing": 399.875,
+        "final": 130.5
+      },
+      "reducedMotion": true
+    },
+    {
+      "width": 375,
+      "locale": "kk",
+      "geometry": {
+        "viewport": 375,
+        "scrollWidth": 375,
+        "hero": {
+          "left": 16,
+          "right": 359,
+          "top": -2745,
+          "bottom": -2075.78125,
+          "width": 343,
+          "height": 669.21875
+        },
+        "education": {
+          "left": 16,
+          "right": 359,
+          "top": -2059.78125,
+          "bottom": -1679.375,
+          "width": 343,
+          "height": 380.40625
+        },
+        "medals": {
+          "left": 16,
+          "right": 359,
+          "top": 389.015625,
+          "bottom": 799.84375,
+          "width": 343,
+          "height": 410.828125
+        },
+        "activities": {
+          "left": 16,
+          "right": 359,
+          "top": -461.515625,
+          "bottom": 799.84375,
+          "width": 343,
+          "height": 1261.359375
+        },
+        "images": [
+          {
+            "src": "/assets/images/portrait-480.webp",
+            "box": {
+              "left": 41,
+              "right": 145,
+              "top": -2262.28125,
+              "bottom": -2132.28125,
+              "width": 104,
+              "height": 130
+            },
+            "card": {
+              "left": 16,
+              "right": 359,
+              "top": -2745,
+              "bottom": -2075.78125,
+              "width": 343,
+              "height": 669.21875
+            },
+            "fit": "cover",
+            "alt": "Қара костюмдегі Николай Ишутиннің портреті"
+          },
+          {
+            "src": "/assets/images/graduation-480.webp",
+            "box": {
+              "left": 246,
+              "right": 334,
+              "top": -1985.796875,
+              "bottom": -1845.375,
+              "width": 88,
+              "height": 140.421875
+            },
+            "card": {
+              "left": 16,
+              "right": 359,
+              "top": -2059.78125,
+              "bottom": -1679.375,
+              "width": 343,
+              "height": 380.40625
+            },
+            "fit": "contain",
+            "alt": "11-сынып бітіру кешінде жабық мектеп аттестатын ұстап тұрған оқушы"
+          },
+          {
+            "src": "/assets/images/guitar-480.webp",
+            "box": {
+              "left": 250,
+              "right": 334,
+              "top": -390.015625,
+              "bottom": -278.015625,
+              "width": 84,
+              "height": 112
+            },
+            "card": {
+              "left": 16,
+              "right": 359,
+              "top": -415.015625,
+              "bottom": -31.109375,
+              "width": 343,
+              "height": 383.90625
+            },
+            "fit": "fill",
+            "alt": "Жұмсақ ойыншықтың жанындағы акустикалық гитара"
+          },
+          {
+            "src": "/assets/images/medals-480.webp",
+            "box": {
+              "left": 41,
+              "right": 137,
+              "top": 414.015625,
+              "bottom": 486.015625,
+              "width": 96,
+              "height": 72
+            },
+            "card": {
+              "left": 16,
+              "right": 359,
+              "top": 389.015625,
+              "bottom": 799.84375,
+              "width": 343,
+              "height": 410.828125
+            },
+            "fit": "contain",
+            "alt": "Кілемге жайылған спорттық медальдар жинағы"
+          }
+        ],
+        "stats": [
+          {
+            "left": 41,
+            "right": 106.75,
+            "top": 544.515625,
+            "bottom": 624.890625,
+            "width": 65.75,
+            "height": 80.375
+          },
+          {
+            "left": 116.75,
+            "right": 182.5,
+            "top": 544.515625,
+            "bottom": 624.890625,
+            "width": 65.75,
+            "height": 80.375
+          },
+          {
+            "left": 192.5,
+            "right": 258.25,
+            "top": 544.515625,
+            "bottom": 624.890625,
+            "width": 65.75,
+            "height": 80.375
+          },
+          {
+            "left": 268.25,
+            "right": 334,
+            "top": 544.515625,
+            "bottom": 624.890625,
+            "width": 65.75,
+            "height": 80.375
+          }
+        ],
+        "corner": "none",
+        "profile": "Мен 19 жастамын. Қазақстанда дүниеге келдім, Қаскелеңде тұрамын.",
+        "music": "Музыка — маңызды әуестігім: оқу немесе жұмыс кезінде жиі музыка тыңдаймын. Рок пен хип-хопты, әсіресе ағылшын тіліндегі музыканы, соның ішінде Twenty One Pilots пен Linkin Park әндерін ұнатамын.",
+        "status": "Тіл қазақшаға ауыстырылды."
+      },
+      "accordion": {
+        "collapsed": 153,
+        "opening": 801.375,
+        "expanded": 1232.03125,
+        "closing": 528.96875,
+        "final": 153
+      },
+      "reducedMotion": true
+    }
+  ],
+  "failures": [],
+  "coherentAssetURLs": {
+    "oldRoutesHit": 0,
+    "versionedResources": [
+      "/assets/styles.css?v=t5-20261207",
+      "/assets/main.js?v=t5-20261207",
+      "/assets/navigation.js?v=t5-20261207",
+      "/assets/localization.js?v=t5-20261207",
+      "/content/translations.js?v=t5-20261207"
+    ]
+  },
+  "result": "PASS"
+}

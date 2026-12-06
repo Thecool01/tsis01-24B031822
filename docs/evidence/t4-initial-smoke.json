@@ -1,0 +1,57 @@
+{
+  "createdAt": "2026-12-04T16:53:02.705Z",
+  "browser": "158.0.8127.89",
+  "playwright": "1.62.1",
+  "views": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "httpStatus": 200,
+      "errors": [],
+      "metrics": {
+        "lang": "en",
+        "sections": [
+          "intro",
+          "education",
+          "subjects",
+          "activities",
+          "projects",
+          "plans",
+          "contact",
+          "privacy"
+        ],
+        "courses": 20,
+        "skills": 10,
+        "foundations": 10,
+        "viewport": 1440,
+        "scrollWidth": 1440
+      }
+    },
+    {
+      "name": "mobile",
+      "width": 375,
+      "height": 900,
+      "httpStatus": 200,
+      "errors": [],
+      "metrics": {
+        "lang": "en",
+        "sections": [
+          "intro",
+          "education",
+          "subjects",
+          "activities",
+          "projects",
+          "plans",
+          "contact",
+          "privacy"
+        ],
+        "courses": 20,
+        "skills": 10,
+        "foundations": 10,
+        "viewport": 375,
+        "scrollWidth": 375
+      }
+    }
+  ]
+}

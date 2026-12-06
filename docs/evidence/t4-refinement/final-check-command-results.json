@@ -1,0 +1,26 @@
+[
+  {
+    "check": "refinement source check",
+    "chunk_id": "8a5fef",
+    "wall_time_seconds": 0.6010979,
+    "exit_code": 0,
+    "original_token_count": 491,
+    "output": "PASS: six UTF-8 files, 90458 authored bytes; 3 matching locale schemas; 20 exact course IDs/titles/summaries per locale; 10 skills + 10 foundations; every public-copy row preserved.\r\nPASS: balanced generated HTML, one leading h1, 8 stable sections, required controls, unique IDs, complete default-English text/metadata, local asset paths, approved links, limited privacy/dependency pattern review; immutable first-output hashes match.\r\nLIMITS: structural/pattern smoke checks, not HTML certification, comprehensive security, fluent translation review or formal acceptance.\r\n{\r\n  \"result\": \"PASS\",\r\n  \"python\": \"3.12.16\",\r\n  \"native_categories\": 6,\r\n  \"course_counts\": [\r\n    6,\r\n    1,\r\n    4,\r\n    4,\r\n    3,\r\n    2\r\n  ],\r\n  \"all20_records_and_both10_item_lists_preserved\": true,\r\n  \"localized_new_labels\": true,\r\n  \"photo_ignore_check_exit\": 0,\r\n  \"public_image_not_ignored_exit\": 1,\r\n  \"opaque_text_pairs\": [\r\n    {\r\n      \"foreground\": \"#f1f0f5\",\r\n      \"background\": \"#0c0c14\",\r\n      \"ratio\": 17.18\r\n    },\r\n    {\r\n      \"foreground\": \"#f1f0f5\",\r\n      \"background\": \"#1c192b\",\r\n      \"ratio\": 15.14\r\n    },\r\n    {\r\n      \"foreground\": \"#b7aec9\",\r\n      \"background\": \"#1c192b\",\r\n      \"ratio\": 8.1\r\n    },\r\n    {\r\n      \"foreground\": \"#c084fc\",\r\n      \"background\": \"#1c192b\",\r\n      \"ratio\": 6.5\r\n    },\r\n    {\r\n      \"foreground\": \"#c084fc\",\r\n      \"background\": \"#0c0c14\",\r\n      \"ratio\": 7.37\r\n    },\r\n    {\r\n      \"foreground\": \"#0c0c14\",\r\n      \"background\": \"#c084fc\",\r\n      \"ratio\": 7.37\r\n    },\r\n    {\r\n      \"foreground\": \"#f1f0f5\",\r\n      \"background\": \"#362747\",\r\n      \"ratio\": 12.04\r\n    },\r\n    {\r\n      \"foreground\": \"#b7aec9\",\r\n      \"background\": \"#191126\",\r\n      \"ratio\": 8.62\r\n    }\r\n  ],\r\n  \"wireframes\": {\r\n    \"desktop\": [\r\n      1440,\r\n      2940\r\n    ],\r\n    \"mobile\": [\r\n      1650,\r\n      2210\r\n    ]\r\n  },\r\n  \"limits\": \"Intended opaque pairs only; browser/native/screen-reader and comprehensive acceptance are distinct.\"\r\n}\r\n"
+  },
+  {
+    "check": "saved wireframe text bounds",
+    "chunk_id": "23387f",
+    "wall_time_seconds": 1.8266091,
+    "exit_code": 0,
+    "original_token_count": 59,
+    "output": "[\n  {\n    \"name\": \"desktop\",\n    \"bounds\": [\n      1440,\n      2940\n    ],\n    \"outside\": [],\n    \"overlaps\": []\n  },\n  {\n    \"name\": \"mobile\",\n    \"bounds\": [\n      1650,\n      2210\n    ],\n    \"outside\": [],\n    \"overlaps\": []\n  }\n]\n"
+  },
+  {
+    "check": "Git and ignore checks",
+    "chunk_id": "0a3e37",
+    "wall_time_seconds": 0.5863629,
+    "exit_code": 0,
+    "original_token_count": 174,
+    "output": "[\r\n  {\r\n    \"command\": \"git diff --check\",\r\n    \"exit_code\": 0,\r\n    \"stdout\": \"\",\r\n    \"stderr\": \"\"\r\n  },\r\n  {\r\n    \"command\": \"git check-ignore --no-index personal-photos/not-created.jpg\",\r\n    \"exit_code\": 0,\r\n    \"stdout\": \"personal-photos/not-created.jpg\\n\",\r\n    \"stderr\": \"\"\r\n  },\r\n  {\r\n    \"command\": \"git check-ignore --no-index src/assets/images/future-approved.jpg\",\r\n    \"exit_code\": 1,\r\n    \"stdout\": \"\",\r\n    \"stderr\": \"\"\r\n  },\r\n  {\r\n    \"command\": \"git diff --cached --exit-code\",\r\n    \"exit_code\": 0,\r\n    \"stdout\": \"\",\r\n    \"stderr\": \"\"\r\n  },\r\n  {\r\n    \"command\": \"git --version\",\r\n    \"exit_code\": 0,\r\n    \"stdout\": \"git version 2.54.0.windows.1\\n\",\r\n    \"stderr\": \"\"\r\n  }\r\n]\r\n"
+  }
+]

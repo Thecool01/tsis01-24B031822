@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-04T16:57:49.080Z",
+  "node": "v24.22.3",
+  "playwright": "1.62.1",
+  "browser": "158.0.8127.89",
+  "base": "http://127.0.0.1:8000/",
+  "scope": "Task #04 implementation smoke only; no formal Task #05/#06 acceptance or deployment",
+  "views": [],
+  "failures": [
+    "ReferenceError: innerHeight is not defined\n    at [PRIVACY REDACTION: local repository root]\\docs\\evidence\\t4-smoke.cjs:45:107"
+  ],
+  "result": "FAIL",
+  "redactions": "Local repository root in validation-harness stack only."
+}

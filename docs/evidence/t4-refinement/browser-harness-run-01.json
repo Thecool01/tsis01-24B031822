@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-04T18:21:16.795Z",
+  "node": "v24.22.3",
+  "playwright": "1.62.1",
+  "browser": "158.0.8127.89",
+  "scope": "Task #04 refinement implementation smoke, not formal Task #05/#06 acceptance",
+  "views": [],
+  "noScript": [],
+  "failures": [
+    "AssertionError [ERR_ASSERTION]: The input did not match the regular expression /\\[expanded\\]/. Input:\n\n'- heading \"Programming, software and discrete foundations 6 subjects\" [level=3]'\n\n    at [PRIVACY REDACTION: local user directory]\\AppData\\Local\\Temp\\codex-tsis04-refinement\\browser-smoke.cjs:33:13"
+  ],
+  "result": "FAIL",
+  "privacy_redactions": [
+    "Local user directory in the genuine stack trace; no behavioral result changed."
+  ]
+}

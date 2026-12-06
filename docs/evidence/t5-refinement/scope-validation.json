@@ -1,0 +1,76 @@
+{
+  "result": "PASS",
+  "changedFiles": [
+    "AGENTS.md",
+    "README.md",
+    "docs/03_design.md",
+    "src/index.html",
+    "src/assets/localization.js",
+    "src/assets/main.js",
+    "src/assets/styles.css",
+    "src/content/translations.js"
+  ],
+  "newFiles": [
+    "docs/evidence/t5-refinement/VALIDATION.md",
+    "docs/evidence/t5-refinement/before-browser.json",
+    "docs/evidence/t5-refinement/browser-check.cjs",
+    "docs/evidence/t5-refinement/browser-results.json",
+    "docs/evidence/t5-refinement/browser-run-01.json",
+    "docs/evidence/t5-refinement/browser-run-02.json",
+    "docs/evidence/t5-refinement/browser-run-03.json",
+    "docs/evidence/t5-refinement/browser-run-04.json",
+    "docs/evidence/t5-refinement/browser-run-05.json",
+    "docs/evidence/t5-refinement/commands.json",
+    "docs/evidence/t5-refinement/desktop-full.png",
+    "docs/evidence/t5-refinement/desktop-hero.png",
+    "docs/evidence/t5-refinement/desktop-interests-sport.png",
+    "docs/evidence/t5-refinement/mobile-first-viewport.png",
+    "docs/evidence/t5-refinement/motion-check.cjs",
+    "docs/evidence/t5-refinement/motion-results.json",
+    "docs/evidence/t5-refinement/scope-validation.json",
+    "docs/evidence/t5-refinement/source-check.py",
+    "docs/evidence/t5-refinement/source-results.json",
+    "docs/evidence/t5-refinement/visual-check.cjs",
+    "docs/evidence/t5-refinement/visual-results.json",
+    "docs/evidence/t5-refinement/visual-run-01.json",
+    "docs/evidence/t5-refinement/visual-run-02.json"
+  ],
+  "protectedFilesByteExact": 129,
+  "newScreenshots": [
+    {
+      "file": "desktop-full.png",
+      "dimensions": [
+        1440,
+        3594
+      ],
+      "bytes": 708502
+    },
+    {
+      "file": "desktop-hero.png",
+      "dimensions": [
+        1280,
+        483
+      ],
+      "bytes": 112792
+    },
+    {
+      "file": "desktop-interests-sport.png",
+      "dimensions": [
+        1280,
+        688
+      ],
+      "bytes": 214392
+    },
+    {
+      "file": "mobile-first-viewport.png",
+      "dimensions": [
+        375,
+        900
+      ],
+      "bytes": 96779
+    }
+  ],
+  "noDeletions": true,
+  "gitDiffCheckExitCode": 0,
+  "basis": "Pre-refinement local file snapshot; pre-existing staged/unstaged work preserved."
+}

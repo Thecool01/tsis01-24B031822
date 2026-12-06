@@ -27,3 +27,5 @@ Thumbs.db
 
 # Local raw AI conversation transcripts
 /ai-transcripts/
+# Private original student photographs
+/personal-photos/

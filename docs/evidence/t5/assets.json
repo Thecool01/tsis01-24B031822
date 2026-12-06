@@ -1,0 +1,111 @@
+{
+  "sharp": "0.35.5",
+  "assets": [
+    {
+      "original": "personal-photo.JPG",
+      "derivative": "src/assets/images/portrait-480.webp",
+      "width": 480,
+      "height": 640,
+      "bytes": 11514,
+      "exif": false,
+      "xmp": false,
+      "iptc": false,
+      "crop": null,
+      "permission": "Student confirmed ownership or publication permission, 2026-12-06; no other-person consent asserted."
+    },
+    {
+      "original": "personal-photo.JPG",
+      "derivative": "src/assets/images/portrait-960.webp",
+      "width": 960,
+      "height": 1280,
+      "bytes": 29590,
+      "exif": false,
+      "xmp": false,
+      "iptc": false,
+      "crop": null,
+      "permission": "Student confirmed ownership or publication permission, 2026-12-06; no other-person consent asserted."
+    },
+    {
+      "original": "standing-with-a-certificate..jpg",
+      "derivative": "src/assets/images/graduation-480.webp",
+      "width": 480,
+      "height": 766,
+      "bytes": 25894,
+      "exif": false,
+      "xmp": false,
+      "iptc": false,
+      "crop": {
+        "left": 2375,
+        "top": 1704,
+        "width": 1237,
+        "height": 1974
+      },
+      "permission": "Student confirmed ownership or publication permission, 2026-12-06; no other-person consent asserted."
+    },
+    {
+      "original": "standing-with-a-certificate..jpg",
+      "derivative": "src/assets/images/graduation-960.webp",
+      "width": 960,
+      "height": 1532,
+      "bytes": 71860,
+      "exif": false,
+      "xmp": false,
+      "iptc": false,
+      "crop": {
+        "left": 2375,
+        "top": 1704,
+        "width": 1237,
+        "height": 1974
+      },
+      "permission": "Student confirmed ownership or publication permission, 2026-12-06; no other-person consent asserted."
+    },
+    {
+      "original": "22-medals.jpg",
+      "derivative": "src/assets/images/medals-480.webp",
+      "width": 480,
+      "height": 360,
+      "bytes": 38562,
+      "exif": false,
+      "xmp": false,
+      "iptc": false,
+      "crop": null,
+      "permission": "Student confirmed ownership or publication permission, 2026-12-06; no other-person consent asserted."
+    },
+    {
+      "original": "22-medals.jpg",
+      "derivative": "src/assets/images/medals-960.webp",
+      "width": 960,
+      "height": 720,
+      "bytes": 145214,
+      "exif": false,
+      "xmp": false,
+      "iptc": false,
+      "crop": null,
+      "permission": "Student confirmed ownership or publication permission, 2026-12-06; no other-person consent asserted."
+    },
+    {
+      "original": "gittar.jpg",
+      "derivative": "src/assets/images/guitar-480.webp",
+      "width": 480,
+      "height": 640,
+      "bytes": 38540,
+      "exif": false,
+      "xmp": false,
+      "iptc": false,
+      "crop": null,
+      "permission": "Student confirmed ownership or publication permission, 2026-12-06; no other-person consent asserted."
+    },
+    {
+      "original": "gittar.jpg",
+      "derivative": "src/assets/images/guitar-960.webp",
+      "width": 960,
+      "height": 1280,
+      "bytes": 108930,
+      "exif": false,
+      "xmp": false,
+      "iptc": false,
+      "crop": null,
+      "permission": "Student confirmed ownership or publication permission, 2026-12-06; no other-person consent asserted."
+    }
+  ]
+}
