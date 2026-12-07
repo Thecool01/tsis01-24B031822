@@ -1,0 +1,17 @@
+{
+  "id": "T-90",
+  "result": "PASS",
+  "sixAuthoredFiles": true,
+  "oldModulesAbsent": true,
+  "onlyImportAndEntryReferencesChangedSinceBeforeState": true,
+  "localeKeyParity": true,
+  "privacyAndFallbackMatch": true,
+  "syntaxChecked": [
+    "src\\assets\\localization-t8.js",
+    "src\\assets\\main-t8.js",
+    "src\\assets\\navigation.js",
+    "src\\content\\translations-t8.js",
+    "C:\\Users\\ishni\\OneDrive - \u0410\u041e \u041a\u0430\u0437\u0430\u0445\u0441\u0442\u0430\u043d\u0441\u043a\u043e-\u0411\u0440\u0438\u0442\u0430\u043d\u0441\u043a\u0438\u0439 \u0422\u0435\u0445\u043d\u0438\u0447\u0435\u0441\u043a\u0438\u0439 \u0423\u043d\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\Course 3\\Software Engineering\\TSIS1\\tsis01-24B031822\\docs\\evidence\\t8\\module-filenames\\local-check.cjs"
+  ],
+  "historicalEvidencePreserved": true
+}

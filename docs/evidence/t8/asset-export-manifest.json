@@ -1,0 +1,101 @@
+{
+  "assets": [
+    {
+      "contentType": "",
+      "id": "d5acf14bd488ae3a",
+      "kind": "stylesheet",
+      "name": "styles.css",
+      "url": "https://nikolay-ishutin.infy.click/assets/styles.css?v=t7-20261207",
+      "exportedBasename": "d5acf14bd488ae3a.css"
+    },
+    {
+      "contentType": "image/webp",
+      "id": "2691d3e60e8ea92d",
+      "kind": "image",
+      "name": "portrait-480.webp",
+      "url": "https://nikolay-ishutin.infy.click/assets/images/portrait-480.webp",
+      "exportedBasename": "2691d3e60e8ea92d.webp"
+    },
+    {
+      "contentType": "image/webp",
+      "id": "3b746a638107f4cd",
+      "kind": "image",
+      "name": "graduation-480.webp",
+      "url": "https://nikolay-ishutin.infy.click/assets/images/graduation-480.webp",
+      "exportedBasename": "3b746a638107f4cd.webp"
+    },
+    {
+      "contentType": "image/webp",
+      "id": "546ce1df1f0e1d76",
+      "kind": "image",
+      "name": "guitar-480.webp",
+      "url": "https://nikolay-ishutin.infy.click/assets/images/guitar-480.webp",
+      "exportedBasename": "546ce1df1f0e1d76.webp"
+    },
+    {
+      "contentType": "image/webp",
+      "id": "5bc5f58cd33e2a54",
+      "kind": "image",
+      "name": "medals-480.webp",
+      "url": "https://nikolay-ishutin.infy.click/assets/images/medals-480.webp",
+      "exportedBasename": "5bc5f58cd33e2a54.webp"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "acb7f2a495b7482d",
+      "kind": "image",
+      "name": "svg-1",
+      "path": "C:\\Users\\ishni\\AppData\\Local\\Temp/browser-use/assets/880d95a8-0e20-4287-ba25-089b7c7718f7/acb7f2a495b7482d.svg",
+      "url": "inline-svg:acb7f2a495b7482d"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "4c457681248edc16",
+      "kind": "image",
+      "name": "svg-2",
+      "path": "C:\\Users\\ishni\\AppData\\Local\\Temp/browser-use/assets/880d95a8-0e20-4287-ba25-089b7c7718f7/4c457681248edc16.svg",
+      "url": "inline-svg:4c457681248edc16"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "2a2ce5ba7c7743f7",
+      "kind": "image",
+      "name": "svg-3",
+      "path": "C:\\Users\\ishni\\AppData\\Local\\Temp/browser-use/assets/880d95a8-0e20-4287-ba25-089b7c7718f7/2a2ce5ba7c7743f7.svg",
+      "url": "inline-svg:2a2ce5ba7c7743f7"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "e157c5f594e82165",
+      "kind": "image",
+      "name": "svg-4",
+      "path": "C:\\Users\\ishni\\AppData\\Local\\Temp/browser-use/assets/880d95a8-0e20-4287-ba25-089b7c7718f7/e157c5f594e82165.svg",
+      "url": "inline-svg:e157c5f594e82165"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "2bacb3008330934a",
+      "kind": "image",
+      "name": "svg-5",
+      "path": "C:\\Users\\ishni\\AppData\\Local\\Temp/browser-use/assets/880d95a8-0e20-4287-ba25-089b7c7718f7/2bacb3008330934a.svg",
+      "url": "inline-svg:2bacb3008330934a"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "266348828e9aa87a",
+      "kind": "image",
+      "name": "svg-6",
+      "path": "C:\\Users\\ishni\\AppData\\Local\\Temp/browser-use/assets/880d95a8-0e20-4287-ba25-089b7c7718f7/266348828e9aa87a.svg",
+      "url": "inline-svg:266348828e9aa87a"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "50b8f31801c86007",
+      "kind": "image",
+      "name": "svg-7",
+      "path": "C:\\Users\\ishni\\AppData\\Local\\Temp/browser-use/assets/880d95a8-0e20-4287-ba25-089b7c7718f7/50b8f31801c86007.svg",
+      "url": "inline-svg:50b8f31801c86007"
+    }
+  ],
+  "failures": []
+}

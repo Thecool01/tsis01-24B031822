@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-07",
+  "checks": [
+    {
+      "path": "src/index.html",
+      "equalsOld127ec10AfterLFNormalization": true,
+      "equalsCurrentWorkingAfterLFNormalization": false
+    },
+    {
+      "path": "src/content/translations.js",
+      "equalsOld127ec10AfterLFNormalization": true,
+      "equalsCurrentWorkingAfterLFNormalization": false
+    }
+  ],
+  "freshness": "Fresh sessions,no-store/no-cache and unique benign query still served all eight mismatching files;HTTP200responses include datedheaders/imagesmax-age0. Local browser cache alone is not a sufficient explanation. Upstream caching/wrong document root/wrong selected upload copy cannot be distinguished without FileManager downloads.",
+  "conclusion": "Public HTML/translations still equal127ec10 old version;not corrected working candidate. Four raw image hashes remain previous mismatches. Do not claim successful reupload or binary equality.",
+  "AC18": "PENDING",
+  "releaseReady": false,
+  "nextAction": "Compare actual FileManager Download bytes from active domain htdocs against corrections/redeploy-manifest.json. Select the working files in this repository,not old127ec10 source/GitHub snapshot. No original asset modification or automatic deployment."
+}

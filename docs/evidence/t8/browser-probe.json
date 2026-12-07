@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-07T07:01:35.253Z",
+  "timezone": "Asia/Qyzylorda",
+  "browser": "158.0.8127.108",
+  "method": "Normal existing headless Chrome; default TLS validation; no bypass flags, cookie injection, challenge modification or spoofing",
+  "error": "page.goto: net::ERR_NETWORK_ACCESS_DENIED at https://nikolay-ishutin.infy.click/\nCall log:\n\u001b[2m  - navigating to \"https://nikolay-ishutin.infy.click/\", waiting until \"networkidle\"\u001b[22m\n",
+  "response": null,
+  "finalURL": "about:blank",
+  "title": "",
+  "sections": 0,
+  "bodyPreview": "Доступ в Интернет закрыт\n\nВозможно, подключение заблокировано брандмауэром или антивирусным ПО.\n\nПопробуйте сделать следующее:\n\nПроверьте подключение к интернету.\nПроверьте настройки брандмауэра и антивирусного ПО.\nВыполните диагностику сети в Windows\nERR_NETWORK_ACCESS_DENIED\nСведения",
+  "requests": [
+    {
+      "url": "https://nikolay-ishutin.infy.click/",
+      "type": "document"
+    }
+  ],
+  "errors": [],
+  "cookies": []
+}

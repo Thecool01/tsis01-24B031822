@@ -1,0 +1,152 @@
+{
+  "id": "T-83",
+  "date": "2026-12-07T08:01:09.985Z",
+  "method": "Fresh standard browser session,same-origin no-store fetch,no-cache request directive and benign unique query. No cookie injection or protection alteration.",
+  "files": [
+    {
+      "path": "index.html",
+      "url": "https://nikolay-ishutin.infy.click/?v=t8-20261207&verify=1796630466678",
+      "status": 200,
+      "headers": {
+        "cache-control": "max-age=2592000, public, proxy-revalidate",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Mon, 07 Dec 2026 08:01:05 GMT",
+        "etag": "W/\"68fe-66205bdfab678\"",
+        "expires": "Wed, 06 Jan 2027 08:01:05 GMT",
+        "last-modified": "Mon, 07 Dec 2026 06:57:41 GMT",
+        "server": "openresty"
+      },
+      "bytes": 26878,
+      "responseSHA256": "8d7a43e0213c4f166627b1850516a69c3e98603526142cd0c285cf78619fae2c",
+      "workingSHA256": "c07c4befbf5f88e8965326979e12e161f517158baefa890c60f8443e00df5ea6",
+      "matchesWorking": false
+    },
+    {
+      "path": "assets/main.js",
+      "url": "https://nikolay-ishutin.infy.click/assets/main.js?v=t8-20261207&verify=1796630466678",
+      "status": 200,
+      "headers": {
+        "cache-control": "max-age=2592000, public, proxy-revalidate, must-revalidate",
+        "content-type": "application/javascript",
+        "date": "Mon, 07 Dec 2026 08:01:05 GMT",
+        "etag": "W/\"6f8-66205bc780a30\"",
+        "expires": "Wed, 06 Jan 2027 08:01:05 GMT",
+        "last-modified": "Mon, 07 Dec 2026 06:57:16 GMT",
+        "server": "openresty"
+      },
+      "bytes": 1784,
+      "responseSHA256": "a77a230dd6df9a79ad1d6c0ac59dd952d2e22deded6dcfff9a968d1729d027fc",
+      "workingSHA256": "0c5face504a3bd78cbfbd7d1339715483782b8e2a8e6ed1c7afec9181c7a6246",
+      "matchesWorking": false
+    },
+    {
+      "path": "assets/localization.js",
+      "url": "https://nikolay-ishutin.infy.click/assets/localization.js?v=t8-20261207&verify=1796630466678",
+      "status": 200,
+      "headers": {
+        "cache-control": "max-age=2592000, public, proxy-revalidate, must-revalidate",
+        "content-type": "application/javascript",
+        "date": "Mon, 07 Dec 2026 08:01:06 GMT",
+        "etag": "W/\"107e-66205bc742230\"",
+        "expires": "Wed, 06 Jan 2027 08:01:06 GMT",
+        "last-modified": "Mon, 07 Dec 2026 06:57:16 GMT",
+        "server": "openresty"
+      },
+      "bytes": 4222,
+      "responseSHA256": "03fd0ba852f2995fa35298a54485c296f2ca906199874b11e787d79ff0a45921",
+      "workingSHA256": "de8a98b57cd4de8639db387271e91f7344195872c63d82a1fdd6e5280fe33c3f",
+      "matchesWorking": false
+    },
+    {
+      "path": "content/translations.js",
+      "url": "https://nikolay-ishutin.infy.click/content/translations.js?v=t8-20261207&verify=1796630466678",
+      "status": 200,
+      "headers": {
+        "cache-control": "max-age=2592000, public, proxy-revalidate, must-revalidate",
+        "content-type": "application/javascript",
+        "date": "Mon, 07 Dec 2026 08:01:06 GMT",
+        "etag": "W/\"b3fa-66205bd3d4278\"",
+        "expires": "Wed, 06 Jan 2027 08:01:06 GMT",
+        "last-modified": "Mon, 07 Dec 2026 06:57:29 GMT",
+        "server": "openresty"
+      },
+      "bytes": 46074,
+      "responseSHA256": "6d6c05c127e703bfa4e4f6415cbbbc109865d9fc9a62526325dca6c53ac26137",
+      "workingSHA256": "3450d03a64d3413f1d9b4d8a512ab8ebe18f3b3c04cf2033582aad0ec844ebb7",
+      "matchesWorking": false
+    },
+    {
+      "path": "assets/images/portrait-480.webp",
+      "url": "https://nikolay-ishutin.infy.click/assets/images/portrait-480.webp?v=t8-20261207&verify=1796630466678",
+      "status": 200,
+      "headers": {
+        "cache-control": "max-age=0",
+        "content-type": "image/webp",
+        "date": "Mon, 07 Dec 2026 08:01:06 GMT",
+        "etag": "\"3208-66205bc706910\"",
+        "expires": "Mon, 07 Dec 2026 08:01:06 GMT",
+        "last-modified": "Mon, 07 Dec 2026 06:57:16 GMT",
+        "server": "openresty"
+      },
+      "bytes": 12808,
+      "responseSHA256": "b2240b72a4e921cf221bbab6e0400b2e065bec4eb5ae1ff132f518be29fb9418",
+      "workingSHA256": "87f7531130660d2ddbe711ad8ed559f15a07a36f9092c1c2b01bbbb138af56d1",
+      "matchesWorking": false
+    },
+    {
+      "path": "assets/images/graduation-480.webp",
+      "url": "https://nikolay-ishutin.infy.click/assets/images/graduation-480.webp?v=t8-20261207&verify=1796630466678",
+      "status": 200,
+      "headers": {
+        "cache-control": "max-age=0",
+        "content-type": "image/webp",
+        "date": "Mon, 07 Dec 2026 08:01:07 GMT",
+        "etag": "\"7646-66205bc1e8c08\"",
+        "expires": "Mon, 07 Dec 2026 08:01:07 GMT",
+        "last-modified": "Mon, 07 Dec 2026 06:57:10 GMT",
+        "server": "openresty"
+      },
+      "bytes": 30278,
+      "responseSHA256": "da3e9ef660ba1b97173189bc55840ace7e9b70e6236ecd39c3eece00b0674bcb",
+      "workingSHA256": "4ed3eab3761ee759c1aab85cff142333827fe7e538cbaf7355f9dfea817e50d7",
+      "matchesWorking": false
+    },
+    {
+      "path": "assets/images/guitar-480.webp",
+      "url": "https://nikolay-ishutin.infy.click/assets/images/guitar-480.webp?v=t8-20261207&verify=1796630466678",
+      "status": 200,
+      "headers": {
+        "cache-control": "max-age=0",
+        "content-type": "image/webp",
+        "date": "Mon, 07 Dec 2026 08:01:07 GMT",
+        "etag": "\"af10-66205bc3298d8\"",
+        "expires": "Mon, 07 Dec 2026 08:01:07 GMT",
+        "last-modified": "Mon, 07 Dec 2026 06:57:12 GMT",
+        "server": "openresty"
+      },
+      "bytes": 44816,
+      "responseSHA256": "dad4e493fc3612aa940955add8d11ecb899cd6a36d82c9a98b71675162e2521c",
+      "workingSHA256": "4383eeaef58b55524df57e42fdded8601492792ad65488c29a6e35a92f627c38",
+      "matchesWorking": false
+    },
+    {
+      "path": "assets/images/medals-480.webp",
+      "url": "https://nikolay-ishutin.infy.click/assets/images/medals-480.webp?v=t8-20261207&verify=1796630466678",
+      "status": 200,
+      "headers": {
+        "cache-control": "max-age=0",
+        "content-type": "image/webp",
+        "date": "Mon, 07 Dec 2026 08:01:08 GMT",
+        "etag": "\"ae80-66205bc51c550\"",
+        "expires": "Mon, 07 Dec 2026 08:01:08 GMT",
+        "last-modified": "Mon, 07 Dec 2026 06:57:14 GMT",
+        "server": "openresty"
+      },
+      "bytes": 44672,
+      "responseSHA256": "12dfed495ea7f1bbbbfc59f159733529cc83fbe1a4760768762c2ce8a0871cd7",
+      "workingSHA256": "47c1d4e5a9fc29343f5693df1d20e198348dead56df829b2645651f1a0c04baa",
+      "matchesWorking": false
+    }
+  ],
+  "result": "FAIL"
+}

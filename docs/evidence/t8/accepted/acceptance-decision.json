@@ -1,0 +1,23 @@
+{
+  "id": "T-98",
+  "date": "2026-12-07",
+  "result": "PASS",
+  "ac": "AC-18",
+  "decision": "Engineering hosted acceptance satisfied; proceed to separately authorized final documentation/reflection. Final packaging and release actions not performed.",
+  "evidenceByCondition": {
+    "HTTPS": "accepted/hosted-results.json connection; student-manual-results.json certificate; browser-observations.json HTTP entry; server redirect mechanism not proven",
+    "navigationAndLanguages": "T-50 through T-57; T-69 through T-71 reused; current T-94/T-95 confirms graph, privacy and affected navigation/layout",
+    "essentialLinks": "T-72 GitHub200 plus student confirmation; T-84 authenticated LinkedIn destination PASS; unauthenticated platform sign-in and historical automated999 separate",
+    "assetsRuntimeAndMixedContent": "T-94 six matching text bodies and MIME types; T-96 all image decodes, statuses200, no failed requests/errors/insecure entries",
+    "safeRenderingAndSecrets": "release-security.json; T6 security/source inspection; T-74 privacy-only content changes; T-90 reference-only changes; current hosted body equality"
+  },
+  "limitations": [
+    "Image binary inequality retained; no mandatory SHA-equality condition; physical storage versus response processing unresolved",
+    "Provider mandatory JavaScript/cookie preflight; fresh no-JS hosted access not guaranteed; authored English fallback verified separately",
+    "Provider __test flags Secure=false/HttpOnly=false previously recorded; no authored cookies/storage",
+    "LinkedIn requires sign-in for unauthenticated visitors; prior automated HTTP999 cause not independently established",
+    "Measured contexts only; no full accessibility certification, fluent translation certification or universal browser guarantee",
+    "Deployed candidate is baseline127ec10 plus uncommitted privacy/versioned-filename corrections; no final submission commit or v1.0 tag selected"
+  ],
+  "noNewImageInvestigation": true
+}

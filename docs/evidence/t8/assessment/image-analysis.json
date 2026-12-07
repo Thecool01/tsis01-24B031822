@@ -1,0 +1,97 @@
+{
+  "images": [
+    {
+      "name": "portrait-480.webp",
+      "hostedDimensions": [
+        480,
+        640
+      ],
+      "sourceDimensions": [
+        480,
+        640
+      ],
+      "format": "WEBP",
+      "metadataKeys": [
+        "loop",
+        "background",
+        "timestamp",
+        "duration"
+      ],
+      "EXIFabsent": true,
+      "XMPabsent": true,
+      "IPTCabsent": true,
+      "meanAbsoluteRGBDifference": 0.9113335503472223,
+      "PSNRdB": 44.941987917001285
+    },
+    {
+      "name": "graduation-480.webp",
+      "hostedDimensions": [
+        480,
+        766
+      ],
+      "sourceDimensions": [
+        480,
+        766
+      ],
+      "format": "WEBP",
+      "metadataKeys": [
+        "loop",
+        "background",
+        "timestamp",
+        "duration"
+      ],
+      "EXIFabsent": true,
+      "XMPabsent": true,
+      "IPTCabsent": true,
+      "meanAbsoluteRGBDifference": 1.098874927473165,
+      "PSNRdB": 42.54572593020926
+    },
+    {
+      "name": "guitar-480.webp",
+      "hostedDimensions": [
+        480,
+        640
+      ],
+      "sourceDimensions": [
+        480,
+        640
+      ],
+      "format": "WEBP",
+      "metadataKeys": [
+        "loop",
+        "background",
+        "timestamp",
+        "duration"
+      ],
+      "EXIFabsent": true,
+      "XMPabsent": true,
+      "IPTCabsent": true,
+      "meanAbsoluteRGBDifference": 1.6334733072916665,
+      "PSNRdB": 40.50170633817711
+    },
+    {
+      "name": "medals-480.webp",
+      "hostedDimensions": [
+        480,
+        360
+      ],
+      "sourceDimensions": [
+        480,
+        360
+      ],
+      "format": "WEBP",
+      "metadataKeys": [
+        "loop",
+        "background",
+        "timestamp",
+        "duration"
+      ],
+      "EXIFabsent": true,
+      "XMPabsent": true,
+      "IPTCabsent": true,
+      "meanAbsoluteRGBDifference": 2.141298225308642,
+      "PSNRdB": 38.48297559981756
+    }
+  ],
+  "visualReview": "Viewed all four saved original HTTP bodies:student-only portrait,closed-certificate graduation crop,guitar/toy and medal collection;intended subjects/crops preserved,no additional person or readable private document observed. Pixel differences remain;no binary equality or server-processing cause inferred."
+}

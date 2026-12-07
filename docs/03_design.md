@@ -326,3 +326,7 @@ Actual regression, geometric and motion verification plus four screenshots are i
 ## Task #06 minor motion/content consistency (7 December 2026)
 
 The accepted architecture, wireframes, sitemap, palette and section order are unchanged. Current runtime supersedes the historical Task #05 motion parameters above: one-time reveals use 760 ms, 28 px movement and 65 ms stagger capped at 195 ms; hover elevation is 3 px with restrained glow. Content stays immediately readable, reduced motion skips/cancels effects, native details fallback remains. User anchors request native smooth while locale restoration stays instant; default headless native smoothing is disabled in the tested environment and a flag-enabled diagnostic is scoped evidence, not a fixed platform or student acceptance. Coherent CSS/JS version is `t6-20261207`; corrected public copy is synchronized in the content inventory. Actual tests and pending human/HTTPS acceptance are recorded in `04_testing.md`.
+
+## Final documentation reconciliation — 7 December 2026
+
+Current deployment architecture (Task8): the six roles remain unchanged. Current paths are index.html, assets/styles.css, assets/main-t8.js, assets/navigation.js, assets/localization-t8.js and content/translations-t8.js. Filename versioning replaced query-only versioning for three modules; earlier diagrams and design decisions remain historical. Hosted text/import/privacy checks T-94–96 pass; AC-18 PASS. No redesign or source change is part of final documentation.

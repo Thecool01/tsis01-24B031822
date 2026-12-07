@@ -1,2 +1,6 @@
-Repository: https://github.com/
-Vibe platform project: https://
+Repository: https://github.com/Thecool01/tsis01-24B031822
+AI development platform: OpenAI Codex
+Model used where verified: GPT-6.1 Sol (gpt-6.1-sol)
+Vibe-coded project URL: Not available; no genuine shareable project URL has been supplied.
+No project URL is invented. Confirm the accepted unavailable-link representation with the instructor before final submission.
+Release: v1.0 planned, not created or published by this preparation step.

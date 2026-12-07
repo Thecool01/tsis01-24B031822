@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-07",
+  "webReader": "Public URL inaccessible via web reader; internal access error, no site response or status evidence",
+  "headlessChrome": "browser-probe.json: ERR_NETWORK_ACCESS_DENIED before a response; environment limitation, not a proven website outage",
+  "curlHEAD": {
+    "command": "curl.exe --head --max-time 20 https://nikolay-ishutin.infy.click/",
+    "execution": "read-only escalated network attempt authorized by task",
+    "exit": 56,
+    "message": "schannel: server closed abruptly (missing close_notify)",
+    "responseHeadersReceived": false
+  },
+  "fallback": "Normal in-app browser successfully rendered the live portfolio; no protection or TLS bypass, cookie injection or challenge manipulation"
+}

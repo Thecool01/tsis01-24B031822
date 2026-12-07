@@ -1,0 +1,38 @@
+{
+  "id": "T-74",
+  "result": "PASS",
+  "changedLocaleKeys": [
+    "sections.privacy.copy"
+  ],
+  "EnglishFallbackAndInventoryMatch": true,
+  "versionReferences": 5,
+  "syntax": [
+    {
+      "file": "src/assets/main.js",
+      "exit": 0
+    },
+    {
+      "file": "src/assets/navigation.js",
+      "exit": 0
+    },
+    {
+      "file": "src/assets/localization.js",
+      "exit": 0
+    },
+    {
+      "file": "src/content/translations.js",
+      "exit": 0
+    },
+    {
+      "file": "docs/evidence/t8/corrections/hosted-focused.cjs",
+      "exit": 0
+    },
+    {
+      "file": "docs/evidence/t8/corrections/local-privacy-check.cjs",
+      "exit": 0
+    }
+  ],
+  "oldT8EvidencePreserved": true,
+  "uploadFiles": 8,
+  "limitations": "New working revision only; not uploaded or accepted on public host."
+}

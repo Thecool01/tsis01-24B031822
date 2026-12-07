@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-07T07:42:13.115Z",
+  "timezone": "Asia/Qyzylorda",
+  "browser": "158.0.8127.108",
+  "node": "v24.22.3",
+  "playwright": "1.62.1",
+  "scope": "Unuploaded D-01 working revision; focused local checks only",
+  "results": [
+    {
+      "id": "T-75",
+      "title": "Corrected privacy copy/metadata and wrapping at nine width/locale cases",
+      "result": "FAIL",
+      "actual": "Expected values to be strictly equal:\n+ actual - expected\n\n+ 'Privacy'\n- 'In this portfolio, I share only selected information about myself intended for public viewing. For professional contact, use the GitHub and LinkedIn links. These external platforms apply their own privacy policies. The authored website does not implement analytics, tracking, data collection forms, its own cookies or browser storage. InfinityFree may use technical cookies for security and automated traffic protection.'\n"
+    },
+    {
+      "id": "T-76",
+      "title": "Corrected English fallback without JS and with locale module unavailable",
+      "result": "PASS",
+      "actual": [
+        {
+          "mode": "no-JS",
+          "correctedEnglishCopy": true,
+          "sections": 8,
+          "hostScope": "Local fallback only; provider may gate a fresh hosted no-JS visit."
+        },
+        {
+          "mode": "locale-module-abort",
+          "correctedEnglishCopy": true,
+          "sections": 8,
+          "hostScope": "Local fallback only; provider may gate a fresh hosted no-JS visit."
+        }
+      ]
+    },
+    {
+      "id": "T-77",
+      "title": "Updated-copy local authored budgets and resource versions",
+      "result": "PASS",
+      "actual": [
+        {
+          "width": 375,
+          "dpr": 1,
+          "requests": 10,
+          "decodedBytes": 219610,
+          "resources": [
+            "/",
+            "/assets/styles.css?v=t8-20261207",
+            "/assets/main.js?v=t8-20261207",
+            "/assets/images/portrait-480.webp",
+            "/assets/navigation.js?v=t8-20261207",
+            "/assets/images/graduation-480.webp",
+            "/assets/localization.js?v=t8-20261207",
+            "/assets/images/guitar-480.webp",
+            "/content/translations.js?v=t8-20261207",
+            "/assets/images/medals-480.webp"
+          ],
+          "errors": [],
+          "failed": []
+        },
+        {
+          "width": 768,
+          "dpr": 1,
+          "requests": 10,
+          "decodedBytes": 219610,
+          "resources": [
+            "/",
+            "/assets/styles.css?v=t8-20261207",
+            "/assets/main.js?v=t8-20261207",
+            "/assets/images/portrait-480.webp",
+            "/assets/images/graduation-480.webp",
+            "/assets/images/guitar-480.webp",
+            "/assets/navigation.js?v=t8-20261207",
+            "/assets/localization.js?v=t8-20261207",
+            "/content/translations.js?v=t8-20261207",
+            "/assets/images/medals-480.webp"
+          ],
+          "errors": [],
+          "failed": []
+        },
+        {
+          "width": 1440,
+          "dpr": 1,
+          "requests": 10,
+          "decodedBytes": 219610,
+          "resources": [
+            "/",
+            "/assets/styles.css?v=t8-20261207",
+            "/assets/main.js?v=t8-20261207",
+            "/assets/images/portrait-480.webp",
+            "/assets/navigation.js?v=t8-20261207",
+            "/assets/images/graduation-480.webp",
+            "/assets/images/guitar-480.webp",
+            "/assets/images/medals-480.webp",
+            "/assets/localization.js?v=t8-20261207",
+            "/content/translations.js?v=t8-20261207"
+          ],
+          "errors": [],
+          "failed": []
+        }
+      ]
+    }
+  ],
+  "passed": 2,
+  "failed": 1
+}

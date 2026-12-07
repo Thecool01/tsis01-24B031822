@@ -1,0 +1,617 @@
+{
+  "date": "2026-12-07T08:37:02.735Z",
+  "timezone": "Asia/Qyzylorda",
+  "browser": "158.0.8127.108",
+  "node": "v24.22.3",
+  "playwright": "1.62.1",
+  "deployedRevision": "Student-reuploaded t8-20261207 working candidate; original base127ec10, no new commit/tag created",
+  "method": "Normal Chrome outside restricted execution sandbox; defaultTLS and ordinary provider JS/cookies. No spoofing, manual cookie injection, challenge manipulation, canvas exports, source edits, uploads or external LinkedIn requests.",
+  "results": [
+    {
+      "id": "T-85",
+      "title": "Hosted text bodies, version graph and static English privacy fallback",
+      "result": "FAIL",
+      "actual": {
+        "message": "Hosted authored text differs from current working candidate",
+        "details": {
+          "files": [
+            {
+              "path": "index.html",
+              "status": 200,
+              "contentType": "text/html; charset=UTF-8",
+              "normalizedEqual": true,
+              "responseUTF8SHA256": "c07c4befbf5f88e8965326979e12e161f517158baefa890c60f8443e00df5ea6",
+              "workingSHA256": "c07c4befbf5f88e8965326979e12e161f517158baefa890c60f8443e00df5ea6"
+            },
+            {
+              "path": "assets/styles.css",
+              "status": 200,
+              "contentType": "text/css",
+              "normalizedEqual": true,
+              "responseUTF8SHA256": "ccff197ecf2ef8be53b527f143f8db2f977b3424d9b0b91b683c931fade2eaae",
+              "workingSHA256": "ccff197ecf2ef8be53b527f143f8db2f977b3424d9b0b91b683c931fade2eaae"
+            },
+            {
+              "path": "assets/main.js",
+              "status": 200,
+              "contentType": "application/javascript",
+              "normalizedEqual": false,
+              "responseUTF8SHA256": "a77a230dd6df9a79ad1d6c0ac59dd952d2e22deded6dcfff9a968d1729d027fc",
+              "workingSHA256": "0c5face504a3bd78cbfbd7d1339715483782b8e2a8e6ed1c7afec9181c7a6246"
+            },
+            {
+              "path": "assets/navigation.js",
+              "status": 200,
+              "contentType": "application/javascript",
+              "normalizedEqual": true,
+              "responseUTF8SHA256": "921009336cf6574b1bc5c89d10e5ef71a76848373df333d639f30b1a08681334",
+              "workingSHA256": "921009336cf6574b1bc5c89d10e5ef71a76848373df333d639f30b1a08681334"
+            },
+            {
+              "path": "assets/localization.js",
+              "status": 200,
+              "contentType": "application/javascript",
+              "normalizedEqual": false,
+              "responseUTF8SHA256": "03fd0ba852f2995fa35298a54485c296f2ca906199874b11e787d79ff0a45921",
+              "workingSHA256": "de8a98b57cd4de8639db387271e91f7344195872c63d82a1fdd6e5280fe33c3f"
+            },
+            {
+              "path": "content/translations.js",
+              "status": 200,
+              "contentType": "application/javascript",
+              "normalizedEqual": false,
+              "responseUTF8SHA256": "6d6c05c127e703bfa4e4f6415cbbbc109865d9fc9a62526325dca6c53ac26137",
+              "workingSHA256": "3450d03a64d3413f1d9b4d8a512ab8ebe18f3b3c04cf2033582aad0ec844ebb7"
+            }
+          ],
+          "urls": [
+            "https://nikolay-ishutin.infy.click/assets/styles.css?v=t8-20261207",
+            "https://nikolay-ishutin.infy.click/assets/main.js?v=t8-20261207"
+          ]
+        }
+      }
+    },
+    {
+      "id": "T-86",
+      "title": "Original image response SHA-256 equality after reupload",
+      "result": "FAIL",
+      "actual": {
+        "message": "Reuploaded images still differ from committed originals",
+        "details": [
+          {
+            "name": "portrait-480.webp",
+            "status": 200,
+            "contentType": "image/webp",
+            "url": "https://nikolay-ishutin.infy.click/assets/images/portrait-480.webp",
+            "bytes": 12808,
+            "responseSHA256": "b2240b72a4e921cf221bbab6e0400b2e065bec4eb5ae1ff132f518be29fb9418",
+            "committedSHA256": "87f7531130660d2ddbe711ad8ed559f15a07a36f9092c1c2b01bbbb138af56d1",
+            "binaryEqual": false
+          },
+          {
+            "name": "graduation-480.webp",
+            "status": 200,
+            "contentType": "image/webp",
+            "url": "https://nikolay-ishutin.infy.click/assets/images/graduation-480.webp",
+            "bytes": 30278,
+            "responseSHA256": "da3e9ef660ba1b97173189bc55840ace7e9b70e6236ecd39c3eece00b0674bcb",
+            "committedSHA256": "4ed3eab3761ee759c1aab85cff142333827fe7e538cbaf7355f9dfea817e50d7",
+            "binaryEqual": false
+          },
+          {
+            "name": "guitar-480.webp",
+            "status": 200,
+            "contentType": "image/webp",
+            "url": "https://nikolay-ishutin.infy.click/assets/images/guitar-480.webp",
+            "bytes": 44816,
+            "responseSHA256": "dad4e493fc3612aa940955add8d11ecb899cd6a36d82c9a98b71675162e2521c",
+            "committedSHA256": "4383eeaef58b55524df57e42fdded8601492792ad65488c29a6e35a92f627c38",
+            "binaryEqual": false
+          },
+          {
+            "name": "medals-480.webp",
+            "status": 200,
+            "contentType": "image/webp",
+            "url": "https://nikolay-ishutin.infy.click/assets/images/medals-480.webp",
+            "bytes": 44672,
+            "responseSHA256": "12dfed495ea7f1bbbbfc59f159733529cc83fbe1a4760768762c2ce8a0871cd7",
+            "committedSHA256": "47c1d4e5a9fc29343f5693df1d20e198348dead56df829b2645651f1a0c04baa",
+            "binaryEqual": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "T-87",
+      "title": "Affected hosted privacy/localization/layout and navigation",
+      "result": "FAIL",
+      "actual": {
+        "message": "Privacy copy/localization/layout mismatch",
+        "details": {
+          "width": 375,
+          "locale": "en",
+          "lang": "en",
+          "title": "Nikolay Ishutin — Student Portfolio",
+          "copy": "In this portfolio, I share only selected information about myself intended for public viewing. For professional contact, use the GitHub and LinkedIn links. These external platforms apply their own privacy policies. This site uses no collection forms, analytics, tracking, cookies or browser storage.",
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "clipped": false,
+          "focus": "privacy-heading",
+          "hash": "#privacy"
+        }
+      }
+    },
+    {
+      "id": "T-88",
+      "title": "Final hosted authored performance/resources/mixed content",
+      "result": "PASS",
+      "actual": {
+        "cases": [
+          {
+            "dpr": 1,
+            "viewport": [
+              1440,
+              1000
+            ],
+            "count": 10,
+            "decodedBytes": 237927,
+            "entries": [
+              {
+                "url": "https://nikolay-ishutin.infy.click/?i=1",
+                "bytes": 26758
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/assets/styles.css?v=t8-20261207",
+                "bytes": 22315
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/assets/main.js?v=t8-20261207",
+                "bytes": 1784
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/assets/images/portrait-480.webp",
+                "bytes": 12808
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/assets/images/graduation-480.webp",
+                "bytes": 30278
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/assets/images/guitar-480.webp",
+                "bytes": 44816
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/assets/images/medals-480.webp",
+                "bytes": 44672
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/assets/navigation.js?v=t7-20261207",
+                "bytes": 4200
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/assets/localization.js?v=t7-20261207",
+                "bytes": 4222
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/content/translations.js?v=t7-20261207",
+                "bytes": 46074
+              }
+            ],
+            "images": [
+              {
+                "url": "https://nikolay-ishutin.infy.click/assets/images/portrait-480.webp",
+                "complete": true,
+                "naturalWidth": 400
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/assets/images/graduation-480.webp",
+                "complete": true,
+                "naturalWidth": 480
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/assets/images/guitar-480.webp",
+                "complete": true,
+                "naturalWidth": 116
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/assets/images/medals-480.webp",
+                "complete": true,
+                "naturalWidth": 480
+              }
+            ],
+            "network": [
+              {
+                "url": "https://nikolay-ishutin.infy.click/",
+                "status": 200,
+                "type": "text/html"
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/aes.js",
+                "status": 200,
+                "type": "application/javascript"
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/?i=1",
+                "status": 200,
+                "type": "text/html; charset=UTF-8"
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/assets/styles.css?v=t8-20261207",
+                "status": 200,
+                "type": "text/css"
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/assets/main.js?v=t8-20261207",
+                "status": 200,
+                "type": "application/javascript"
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/assets/images/portrait-480.webp",
+                "status": 200,
+                "type": "image/webp"
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/assets/images/graduation-480.webp",
+                "status": 200,
+                "type": "image/webp"
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/assets/images/guitar-480.webp",
+                "status": 200,
+                "type": "image/webp"
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/assets/navigation.js?v=t7-20261207",
+                "status": 200,
+                "type": "application/javascript"
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/assets/images/medals-480.webp",
+                "status": 200,
+                "type": "image/webp"
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/assets/localization.js?v=t7-20261207",
+                "status": 200,
+                "type": "application/javascript"
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/content/translations.js?v=t7-20261207",
+                "status": 200,
+                "type": "application/javascript"
+              }
+            ],
+            "failed": [],
+            "errors": []
+          },
+          {
+            "dpr": 2,
+            "viewport": [
+              1440,
+              1000
+            ],
+            "count": 10,
+            "decodedBytes": 433125,
+            "entries": [
+              {
+                "url": "https://nikolay-ishutin.infy.click/?i=1",
+                "bytes": 26758
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/assets/styles.css?v=t8-20261207",
+                "bytes": 22315
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/assets/main.js?v=t8-20261207",
+                "bytes": 1784
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/assets/images/portrait-960.webp",
+                "bytes": 33780
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/assets/images/graduation-960.webp",
+                "bytes": 81658
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/assets/images/guitar-480.webp",
+                "bytes": 44816
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/assets/images/medals-960.webp",
+                "bytes": 167518
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/assets/navigation.js?v=t7-20261207",
+                "bytes": 4200
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/assets/localization.js?v=t7-20261207",
+                "bytes": 4222
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/content/translations.js?v=t7-20261207",
+                "bytes": 46074
+              }
+            ],
+            "images": [
+              {
+                "url": "https://nikolay-ishutin.infy.click/assets/images/portrait-960.webp",
+                "complete": true,
+                "naturalWidth": 400
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/assets/images/graduation-960.webp",
+                "complete": true,
+                "naturalWidth": 480
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/assets/images/guitar-480.webp",
+                "complete": true,
+                "naturalWidth": 116
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/assets/images/medals-960.webp",
+                "complete": true,
+                "naturalWidth": 480
+              }
+            ],
+            "network": [
+              {
+                "url": "https://nikolay-ishutin.infy.click/",
+                "status": 200,
+                "type": "text/html"
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/aes.js",
+                "status": 200,
+                "type": "application/javascript"
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/?i=1",
+                "status": 200,
+                "type": "text/html; charset=UTF-8"
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/assets/styles.css?v=t8-20261207",
+                "status": 200,
+                "type": "text/css"
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/assets/main.js?v=t8-20261207",
+                "status": 200,
+                "type": "application/javascript"
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/assets/images/portrait-960.webp",
+                "status": 200,
+                "type": "image/webp"
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/assets/images/graduation-960.webp",
+                "status": 200,
+                "type": "image/webp"
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/assets/images/guitar-480.webp",
+                "status": 200,
+                "type": "image/webp"
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/assets/images/medals-960.webp",
+                "status": 200,
+                "type": "image/webp"
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/assets/navigation.js?v=t7-20261207",
+                "status": 200,
+                "type": "application/javascript"
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/assets/localization.js?v=t7-20261207",
+                "status": 200,
+                "type": "application/javascript"
+              },
+              {
+                "url": "https://nikolay-ishutin.infy.click/content/translations.js?v=t7-20261207",
+                "status": 200,
+                "type": "application/javascript"
+              }
+            ],
+            "failed": [],
+            "errors": []
+          }
+        ],
+        "providerSeparation": "Performance entries belong to final document;network also records provider challenge document and aes.js separately. Deliberate verification Fetches excluded."
+      }
+    }
+  ],
+  "connection": {
+    "url": "https://nikolay-ishutin.infy.click/?i=1",
+    "status": 200,
+    "security": {
+      "issuer": "ZeroSSL ECC DV SSL CA 2",
+      "protocol": "TLS 1.3",
+      "subjectName": "infy.click",
+      "validFrom": 1793750400,
+      "validTo": 1801612799
+    }
+  },
+  "initialNetwork": {
+    "requests": [
+      {
+        "url": "https://nikolay-ishutin.infy.click/",
+        "type": "document"
+      },
+      {
+        "url": "https://nikolay-ishutin.infy.click/aes.js",
+        "type": "script"
+      },
+      {
+        "url": "https://nikolay-ishutin.infy.click/?i=1",
+        "type": "document"
+      },
+      {
+        "url": "https://nikolay-ishutin.infy.click/assets/styles.css?v=t8-20261207",
+        "type": "stylesheet"
+      },
+      {
+        "url": "https://nikolay-ishutin.infy.click/assets/main.js?v=t8-20261207",
+        "type": "script"
+      },
+      {
+        "url": "https://nikolay-ishutin.infy.click/assets/images/portrait-480.webp",
+        "type": "image"
+      },
+      {
+        "url": "https://nikolay-ishutin.infy.click/assets/images/graduation-480.webp",
+        "type": "image"
+      },
+      {
+        "url": "https://nikolay-ishutin.infy.click/assets/images/guitar-480.webp",
+        "type": "image"
+      },
+      {
+        "url": "https://nikolay-ishutin.infy.click/assets/images/medals-480.webp",
+        "type": "image"
+      },
+      {
+        "url": "https://nikolay-ishutin.infy.click/assets/navigation.js?v=t7-20261207",
+        "type": "script"
+      },
+      {
+        "url": "https://nikolay-ishutin.infy.click/assets/localization.js?v=t7-20261207",
+        "type": "script"
+      },
+      {
+        "url": "https://nikolay-ishutin.infy.click/content/translations.js?v=t7-20261207",
+        "type": "script"
+      }
+    ],
+    "responses": [
+      {
+        "url": "https://nikolay-ishutin.infy.click/",
+        "status": 200,
+        "contentType": "text/html"
+      },
+      {
+        "url": "https://nikolay-ishutin.infy.click/aes.js",
+        "status": 200,
+        "contentType": "application/javascript"
+      },
+      {
+        "url": "https://nikolay-ishutin.infy.click/?i=1",
+        "status": 200,
+        "contentType": "text/html; charset=UTF-8"
+      },
+      {
+        "url": "https://nikolay-ishutin.infy.click/assets/styles.css?v=t8-20261207",
+        "status": 200,
+        "contentType": "text/css"
+      },
+      {
+        "url": "https://nikolay-ishutin.infy.click/assets/main.js?v=t8-20261207",
+        "status": 200,
+        "contentType": "application/javascript"
+      },
+      {
+        "url": "https://nikolay-ishutin.infy.click/assets/images/portrait-480.webp",
+        "status": 200,
+        "contentType": "image/webp"
+      },
+      {
+        "url": "https://nikolay-ishutin.infy.click/assets/images/graduation-480.webp",
+        "status": 200,
+        "contentType": "image/webp"
+      },
+      {
+        "url": "https://nikolay-ishutin.infy.click/assets/images/guitar-480.webp",
+        "status": 200,
+        "contentType": "image/webp"
+      },
+      {
+        "url": "https://nikolay-ishutin.infy.click/assets/navigation.js?v=t7-20261207",
+        "status": 200,
+        "contentType": "application/javascript"
+      },
+      {
+        "url": "https://nikolay-ishutin.infy.click/assets/images/medals-480.webp",
+        "status": 200,
+        "contentType": "image/webp"
+      },
+      {
+        "url": "https://nikolay-ishutin.infy.click/assets/localization.js?v=t7-20261207",
+        "status": 200,
+        "contentType": "application/javascript"
+      },
+      {
+        "url": "https://nikolay-ishutin.infy.click/content/translations.js?v=t7-20261207",
+        "status": 200,
+        "contentType": "application/javascript"
+      }
+    ],
+    "failed": [],
+    "errors": [],
+    "performance": {
+      "viewport": [
+        1440,
+        1000
+      ],
+      "dpr": 1,
+      "entries": [
+        {
+          "url": "https://nikolay-ishutin.infy.click/?i=1",
+          "decodedBytes": 26758,
+          "transferBytes": 5896
+        },
+        {
+          "url": "https://nikolay-ishutin.infy.click/assets/styles.css?v=t8-20261207",
+          "decodedBytes": 22315,
+          "transferBytes": 5232
+        },
+        {
+          "url": "https://nikolay-ishutin.infy.click/assets/main.js?v=t8-20261207",
+          "decodedBytes": 1784,
+          "transferBytes": 1057
+        },
+        {
+          "url": "https://nikolay-ishutin.infy.click/assets/images/portrait-480.webp",
+          "decodedBytes": 12808,
+          "transferBytes": 13108
+        },
+        {
+          "url": "https://nikolay-ishutin.infy.click/assets/images/graduation-480.webp",
+          "decodedBytes": 30278,
+          "transferBytes": 30578
+        },
+        {
+          "url": "https://nikolay-ishutin.infy.click/assets/images/guitar-480.webp",
+          "decodedBytes": 44816,
+          "transferBytes": 45116
+        },
+        {
+          "url": "https://nikolay-ishutin.infy.click/assets/images/medals-480.webp",
+          "decodedBytes": 44672,
+          "transferBytes": 44972
+        },
+        {
+          "url": "https://nikolay-ishutin.infy.click/assets/navigation.js?v=t7-20261207",
+          "decodedBytes": 4200,
+          "transferBytes": 1647
+        },
+        {
+          "url": "https://nikolay-ishutin.infy.click/assets/localization.js?v=t7-20261207",
+          "decodedBytes": 4222,
+          "transferBytes": 1535
+        },
+        {
+          "url": "https://nikolay-ishutin.infy.click/content/translations.js?v=t7-20261207",
+          "decodedBytes": 46074,
+          "transferBytes": 10191
+        }
+      ]
+    }
+  },
+  "passed": 1,
+  "failed": 3
+}

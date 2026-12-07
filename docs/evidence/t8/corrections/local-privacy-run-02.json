@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-07T07:46:28.002Z",
+  "timezone": "Asia/Qyzylorda",
+  "browser": "158.0.8127.108",
+  "node": "v24.22.3",
+  "playwright": "1.62.1",
+  "scope": "Unuploaded D-01 working revision; focused local checks only",
+  "results": [
+    {
+      "id": "T-75",
+      "title": "Corrected privacy copy/metadata and wrapping at nine width/locale cases",
+      "result": "PASS",
+      "actual": [
+        {
+          "locale": "en",
+          "copy": "In this portfolio, I share only selected information about myself intended for public viewing. For professional contact, use the GitHub and LinkedIn links. These external platforms apply their own privacy policies. The authored website does not implement analytics, tracking, data collection forms, its own cookies or browser storage. InfinityFree may use technical cookies for security and automated traffic protection.",
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "textWidth": 293,
+          "textHeight": 230.9375,
+          "clipped": false,
+          "focus": "en"
+        },
+        {
+          "locale": "ru",
+          "copy": "В этом портфолио я делюсь только выбранной информацией о себе, предназначенной для открытой публикации. Для профессионального общения используйте ссылки на GitHub и LinkedIn. На этих внешних платформах действуют собственные правила конфиденциальности. Авторский код сайта не использует аналитику, отслеживание, формы сбора данных, собственные файлы cookie или хранилища браузера. InfinityFree может использовать технические файлы cookie для обеспечения безопасности и защиты от автоматизированного трафика.",
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "textWidth": 293,
+          "textHeight": 323.3125,
+          "clipped": false,
+          "focus": "ru"
+        },
+        {
+          "locale": "kk",
+          "copy": "Бұл портфолиода өзім туралы жалпыға жариялауға арналған таңдаулы ақпаратпен ғана бөлісемін. Кәсіби байланыс үшін GitHub және LinkedIn сілтемелерін пайдаланыңыз. Бұл сыртқы платформалардың өз құпиялық ережелері бар. Сайттың авторлық коды аналитиканы, бақылауды, дерек жинау нысандарын, өз cookie файлдарын немесе браузерде дерек сақтауды қолданбайды. InfinityFree қауіпсіздікті қамтамасыз ету және автоматтандырылған трафиктен қорғау үшін техникалық cookie файлдарын қолдануы мүмкін.",
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "textWidth": 293,
+          "textHeight": 300.21875,
+          "clipped": false,
+          "focus": "kk"
+        },
+        {
+          "locale": "en",
+          "copy": "In this portfolio, I share only selected information about myself intended for public viewing. For professional contact, use the GitHub and LinkedIn links. These external platforms apply their own privacy policies. The authored website does not implement analytics, tracking, data collection forms, its own cookies or browser storage. InfinityFree may use technical cookies for security and automated traffic protection.",
+          "width": 768,
+          "scrollWidth": 768,
+          "clientWidth": 768,
+          "textWidth": 662,
+          "textHeight": 115.46875,
+          "clipped": false,
+          "focus": "en"
+        },
+        {
+          "locale": "ru",
+          "copy": "В этом портфолио я делюсь только выбранной информацией о себе, предназначенной для открытой публикации. Для профессионального общения используйте ссылки на GitHub и LinkedIn. На этих внешних платформах действуют собственные правила конфиденциальности. Авторский код сайта не использует аналитику, отслеживание, формы сбора данных, собственные файлы cookie или хранилища браузера. InfinityFree может использовать технические файлы cookie для обеспечения безопасности и защиты от автоматизированного трафика.",
+          "width": 768,
+          "scrollWidth": 768,
+          "clientWidth": 768,
+          "textWidth": 662,
+          "textHeight": 138.5625,
+          "clipped": false,
+          "focus": "ru"
+        },
+        {
+          "locale": "kk",
+          "copy": "Бұл портфолиода өзім туралы жалпыға жариялауға арналған таңдаулы ақпаратпен ғана бөлісемін. Кәсіби байланыс үшін GitHub және LinkedIn сілтемелерін пайдаланыңыз. Бұл сыртқы платформалардың өз құпиялық ережелері бар. Сайттың авторлық коды аналитиканы, бақылауды, дерек жинау нысандарын, өз cookie файлдарын немесе браузерде дерек сақтауды қолданбайды. InfinityFree қауіпсіздікті қамтамасыз ету және автоматтандырылған трафиктен қорғау үшін техникалық cookie файлдарын қолдануы мүмкін.",
+          "width": 768,
+          "scrollWidth": 768,
+          "clientWidth": 768,
+          "textWidth": 662,
+          "textHeight": 138.5625,
+          "clipped": false,
+          "focus": "kk"
+        },
+        {
+          "locale": "en",
+          "copy": "In this portfolio, I share only selected information about myself intended for public viewing. For professional contact, use the GitHub and LinkedIn links. These external platforms apply their own privacy policies. The authored website does not implement analytics, tracking, data collection forms, its own cookies or browser storage. InfinityFree may use technical cookies for security and automated traffic protection.",
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "textWidth": 798.671875,
+          "textHeight": 92.375,
+          "clipped": false,
+          "focus": "en"
+        },
+        {
+          "locale": "ru",
+          "copy": "В этом портфолио я делюсь только выбранной информацией о себе, предназначенной для открытой публикации. Для профессионального общения используйте ссылки на GitHub и LinkedIn. На этих внешних платформах действуют собственные правила конфиденциальности. Авторский код сайта не использует аналитику, отслеживание, формы сбора данных, собственные файлы cookie или хранилища браузера. InfinityFree может использовать технические файлы cookie для обеспечения безопасности и защиты от автоматизированного трафика.",
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "textWidth": 798.671875,
+          "textHeight": 115.46875,
+          "clipped": false,
+          "focus": "ru"
+        },
+        {
+          "locale": "kk",
+          "copy": "Бұл портфолиода өзім туралы жалпыға жариялауға арналған таңдаулы ақпаратпен ғана бөлісемін. Кәсіби байланыс үшін GitHub және LinkedIn сілтемелерін пайдаланыңыз. Бұл сыртқы платформалардың өз құпиялық ережелері бар. Сайттың авторлық коды аналитиканы, бақылауды, дерек жинау нысандарын, өз cookie файлдарын немесе браузерде дерек сақтауды қолданбайды. InfinityFree қауіпсіздікті қамтамасыз ету және автоматтандырылған трафиктен қорғау үшін техникалық cookie файлдарын қолдануы мүмкін.",
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "textWidth": 798.671875,
+          "textHeight": 115.46875,
+          "clipped": false,
+          "focus": "kk"
+        }
+      ]
+    }
+  ],
+  "passed": 1,
+  "failed": 0
+}

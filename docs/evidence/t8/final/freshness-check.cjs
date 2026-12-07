@@ -1,0 +1,13 @@
+/* One bounded cache-freshness diagnostic; ordinary same-origin browser requests, no protection bypass. */
+const fs=require('fs'),path=require('path'),crypto=require('crypto'),{chromium}=require('playwright');
+const out=__dirname,output=path.join(out,'freshness-results.json');if(fs.existsSync(output))throw Error('Preserve evidence');
+const sha=b=>crypto.createHash('sha256').update(b).digest('hex');
+(async()=>{const b=await chromium.launch({headless:true,executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe'});try{const c=await b.newContext(),p=await c.newPage();await p.goto('https://nikolay-ishutin.infy.click/',{waitUntil:'networkidle'});await p.locator('[data-locale=en]:enabled').waitFor();const stamp=Date.now(),files=[];
+for(const rel of ['index.html','assets/main.js','assets/localization.js','content/translations.js','assets/images/portrait-480.webp','assets/images/graduation-480.webp','assets/images/guitar-480.webp','assets/images/medals-480.webp']){
+ const r=await p.evaluate(async({rel,stamp})=>{const url=new URL(rel==='index.html'?'./':'./'+rel,location.href);url.search='v=t8-20261207&verify='+stamp;const r=await fetch(url,{cache:'no-store',credentials:'same-origin',headers:{'Cache-Control':'no-cache'}});return {url:r.url,status:r.status,headers:Object.fromEntries([...r.headers].filter(([k])=>['content-type','date','last-modified','etag','cache-control','age','server','expires','via'].includes(k))),bytes:Array.from(new Uint8Array(await r.arrayBuffer()))};},{rel,stamp});
+ const body=Buffer.from(r.bytes),expected=fs.readFileSync(path.join('src',rel));const isText=!rel.endsWith('.webp');const equal=isText?body.toString().replace(/\r\n/g,'\n')===expected.toString().replace(/\r\n/g,'\n'):body.equals(expected);
+ files.push({path:rel,url:r.url,status:r.status,headers:r.headers,bytes:body.length,responseSHA256:sha(body),workingSHA256:sha(expected),matchesWorking:equal});
+ if(rel==='index.html'){fs.writeFileSync(path.join(out,'served-index-fresh.html'),body,{flag:'wx'});}
+ if(rel==='content/translations.js')fs.writeFileSync(path.join(out,'served-translations-fresh.js'),body,{flag:'wx'});
+}
+const report={id:'T-83',date:new Date().toISOString(),method:'Fresh standard browser session,same-origin no-store fetch,no-cache request directive and benign unique query. No cookie injection or protection alteration.',files,result:files.every(f=>f.matchesWorking)?'PASS':'FAIL'};fs.writeFileSync(output,JSON.stringify(report,null,2)+'\n',{flag:'wx'});console.log(JSON.stringify(report));await c.close();}finally{await b.close();}})().catch(e=>{console.error(e.message);process.exitCode=1;});

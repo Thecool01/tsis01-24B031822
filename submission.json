@@ -1,11 +1,11 @@
 {
-  "student_id": "",
-  "full_name": "",
-  "group": "",
-  "site_url": "https://",
-  "repo_url": "https://github.com/",
+  "student_id": "24B031822",
+  "full_name": "Ishutin Nikolay",
+  "group": "Thursday 14:00-17:00",
+  "site_url": "https://nikolay-ishutin.infy.click/",
+  "repo_url": "https://github.com/Thecool01/tsis01-24B031822",
   "release_tag": "v1.0",
-  "vibe_platform": "",
+  "vibe_platform": "OpenAI Codex",
   "vibe_project_url": "",
   "languages": [
     "kk",
@@ -13,5 +13,12 @@
     "en"
   ],
   "has_auth": false,
-  "known_limitations": []
+  "known_limitations": [
+    "Four hosted480pxWebP bodies differ from committed originals despite verified content, dimensions, metadata privacy and loading; storage versus response-processing cause is unknown.",
+    "InfinityFree requires provider JavaScript/technical-cookie verification; fresh no-JavaScript hosted access may be restricted. Authored code sets no cookies or browser storage.",
+    "The mixed JavaScript deployment was resolved through versioned filenames; the underlying hosting/cache mechanism remains unconfirmed.",
+    "LinkedIn correct destination and authenticated Firefox access passed manually; unauthenticated visibility requires sign-in and a historical automated request returned999 with exact cause unconfirmed.",
+    "HTTPS entry succeeds; server redirect versus browser upgrade mechanism was not established.",
+    "Testing covers recorded environments and does not establish full accessibility certification, fluent translation certification or universal browser compatibility."
+  ]
 }

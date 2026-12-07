@@ -1,0 +1,18 @@
+{
+  "result": "PASS record integrity only",
+  "sourceAndEarlierT8EvidenceHashesUnchanged": true,
+  "prior91CSVRowsBytesPreserved": true,
+  "csvRows": 97,
+  "newExecutions": 6,
+  "newPASS": 2,
+  "newFAIL": 4,
+  "overallRows": {
+    "FAIL": 20,
+    "PASS": 77
+  },
+  "AC18": "PENDING",
+  "releaseReady": false,
+  "LinkedIn": "Manual authenticatedFirefox PASS;unauthenticated sign-in restriction;historical999retained;no further requests",
+  "diffCheckExit": 0,
+  "noSourceWordAIReflectionReleaseChanges": true
+}

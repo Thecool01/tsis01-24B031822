@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-07",
+  "source": "Student final hosted-acceptance instruction/clarification;not an agent-observed Firefox session",
+  "reupload": "Student reports all eight requested files replaced through InfinityFree",
+  "profileVerification": {
+    "GitHub": "Previously manually verified correct destination and normal Firefox access;agent Chrome200 also recorded in corrections/hosted-focused-results.json",
+    "LinkedIn": {
+      "URL": "https://www.linkedin.com/in/nikolay-ishutin-0b9185296/",
+      "correctDestination": "manually verified",
+      "authenticatedFirefoxAccess": "PASS",
+      "unauthenticatedVisibility": "LinkedIn sign-in requirement",
+      "automatedRequestStatus": 999,
+      "cause": "consistent with automated-access restrictions;exact cause not independently established",
+      "newAutomatedRequests": "NONE;no further requests authorized/needed"
+    }
+  },
+  "retainedLimit": "Account ownership/contact capability not independently certified;external platform access policies are not portfolio authentication."
+}

@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-07",
+  "sources": [
+    {"title":"Browser Security System - Features and Limitations","url":"https://forum.infinityfree.com/t/browser-security-system-features-and-limitations/49353","publisher":"InfinityFree documentation, Admin","access":"Read on 7 December 2026"},
+    {"title":"What is the __test cookie?","url":"https://forum.infinityfree.com/t/what-is-the-test-cookie/49295","publisher":"InfinityFree Forum, Admin response","access":"Read on 7 December 2026"}
+  ],
+  "sourceCheck": "rg over src for document.cookie, cookieStore, __test, localStorage, sessionStorage, indexedDB and caches writes returned no matches (exit1=no matches). Defined source/history scanner separately passed.",
+  "observedHostedEvidence": "Student Firefox reports __test on exact deployed host; agent normal browser initial URL gained ?i=1.",
+  "attribution": "Supported as InfinityFree browser-verification behavior: provider documentation names __test and ?i=1, while committed authored code contains no cookie/storage API use. Exact preflight script/headers were not captured in this session.",
+  "providerBehavior": "The documented mandatory preflight needs JavaScript and cookies, can affect automated/raw HTTP clients and can precede static resources. It is distinct from authored portfolio code. Do not bypass or try to remove the verification cookie.",
+  "privacyFinding": {"id":"D-01","severity":"medium","state":"confirmed hosted privacy wording discrepancy; source correction not authorized","evidence":"Hosted privacy text says the site uses no cookies, but student observed provider __test. Author-code no-cookie assertion remains true; blanket hosted-site assertion needs qualification.","source":"src/index.html privacy paragraph and src/content/translations.js sections.privacy.copy in kk/ru/en","proposedEnglishClauseForSeparateApproval":"The portfolio code uses no collection forms, analytics, tracking or browser storage. InfinityFree's hosting security system sets a __test cookie to verify browser access.","action":"Seek separate authorization for focused KK/RU/EN privacy wording correction and reupload; do not alter source in this Task08 verification pass."},
+  "cookieFlags": "Student reports Secure=false and HttpOnly=false. This is a provider limitation; no authored authentication/session or cookie value was collected. Do not infer authentication credential exposure.",
+  "noJS": "Local English fallback remains recorded, but a fresh hosted visitor may be stopped by provider preflight without JavaScript/cookies. Hosted no-JS success must not be inferred from local tests.",
+  "limits": "General provider documentation and scoped observed evidence support attribution; headless ERR_NETWORK_ACCESS_DENIED itself is not proven to be provider-generated. No complete cookie/storage inventory or hosted security certification."
+}

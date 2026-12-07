@@ -1,4 +1,15 @@
-URL: https://
-Commit: v1.0
-Test credentials: see submission form / not required
+URL: https://nikolay-ishutin.infy.click/
+Commit: PENDING final v1.0 release identifier; no final tag or40-character SHA selected.
+Planned release tag: v1.0 (not created/published in this preparation step)
+Test credentials: not required (no authentication)
+
+Engineering hosted acceptance: AC-18 PASS on7December2026.
 Known limitations:
+- Four hosted480pxWebP responses differ from committed originals; content/dimensions/metadata privacy/loading verified; physical-storage versus response-processing cause unconfirmed.
+- InfinityFree uses provider JavaScript and technical cookies; fresh no-JavaScript hosted access may be restricted. Authored site has no analytics, forms, own cookies or storage.
+- Versioned JS filenames resolved mixed responses; exact hosting/cache mechanism unknown.
+- LinkedIn destination/authenticated Firefox access manually verified; unauthenticated users face sign-in; historical automated request999 remains separately documented.
+- HTTPS entry works; redirect mechanism unconfirmed. Evidence is scoped, not universal accessibility/translation/browser certification.
+
+Suggested demonstration: show eight sections, KK/RU/EN and HTML language/metadata, native subject disclosures,375px layout, keyboard focus below header, corrected privacy disclosure, and known limitations.
+Before actual submission: replace the pending commit line with the verified final release identifier after approved commit/tag/push.

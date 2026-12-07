@@ -1,0 +1,24 @@
+{
+  "dateReceived": "2026-12-07",
+  "provenance": "Student statement in current chat; not an agent-observed manual session; exact inspection time/browser version not supplied for this latest check",
+  "resourceChecks": [
+    "/assets/localization-t8.js",
+    "/assets/main-t8.js",
+    "/assets/navigation.js?v=t8-20261207",
+    "/content/translations-t8.js"
+  ],
+  "activatedLanguages": {
+    "kk": {
+      "infinityFreeMentioned": true
+    },
+    "ru": {
+      "infinityFreeMentioned": true
+    },
+    "en": {
+      "infinityFreeMentioned": true
+    }
+  },
+  "reportedChecks": 7,
+  "result": "PASS",
+  "studentStatement": "All seven manual checks passed. Filename-based versioning successfully resolved the observed mixed JavaScript deployment. The exact underlying hosting/cache mechanism remains unconfirmed."
+}

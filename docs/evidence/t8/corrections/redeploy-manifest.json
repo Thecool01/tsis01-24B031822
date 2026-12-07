@@ -1,0 +1,62 @@
+{
+  "version": "t8-20261207",
+  "state": "UNUPLOADED working revision, no new commit",
+  "files": [
+    {
+      "local": "src/index.html",
+      "uploadTo": "htdocs/index.html",
+      "bytes": 26758,
+      "SHA256": "c07c4befbf5f88e8965326979e12e161f517158baefa890c60f8443e00df5ea6",
+      "reason": "Corrected privacy copy or coherent import/version reference"
+    },
+    {
+      "local": "src/assets/main.js",
+      "uploadTo": "htdocs/assets/main.js",
+      "bytes": 1751,
+      "SHA256": "0c5face504a3bd78cbfbd7d1339715483782b8e2a8e6ed1c7afec9181c7a6246",
+      "reason": "Corrected privacy copy or coherent import/version reference"
+    },
+    {
+      "local": "src/assets/localization.js",
+      "uploadTo": "htdocs/assets/localization.js",
+      "bytes": 4150,
+      "SHA256": "de8a98b57cd4de8639db387271e91f7344195872c63d82a1fdd6e5280fe33c3f",
+      "reason": "Corrected privacy copy or coherent import/version reference"
+    },
+    {
+      "local": "src/content/translations.js",
+      "uploadTo": "htdocs/content/translations.js",
+      "bytes": 45926,
+      "SHA256": "3450d03a64d3413f1d9b4d8a512ab8ebe18f3b3c04cf2033582aad0ec844ebb7",
+      "reason": "Corrected privacy copy or coherent import/version reference"
+    },
+    {
+      "local": "src/assets/images/portrait-480.webp",
+      "uploadTo": "htdocs/assets/images/portrait-480.webp",
+      "bytes": 11514,
+      "SHA256": "87f7531130660d2ddbe711ad8ed559f15a07a36f9092c1c2b01bbbb138af56d1",
+      "reason": "Restore confirmed hosted response mismatch; source image unchanged"
+    },
+    {
+      "local": "src/assets/images/graduation-480.webp",
+      "uploadTo": "htdocs/assets/images/graduation-480.webp",
+      "bytes": 25894,
+      "SHA256": "4ed3eab3761ee759c1aab85cff142333827fe7e538cbaf7355f9dfea817e50d7",
+      "reason": "Restore confirmed hosted response mismatch; source image unchanged"
+    },
+    {
+      "local": "src/assets/images/guitar-480.webp",
+      "uploadTo": "htdocs/assets/images/guitar-480.webp",
+      "bytes": 38540,
+      "SHA256": "4383eeaef58b55524df57e42fdded8601492792ad65488c29a6e35a92f627c38",
+      "reason": "Restore confirmed hosted response mismatch; source image unchanged"
+    },
+    {
+      "local": "src/assets/images/medals-480.webp",
+      "uploadTo": "htdocs/assets/images/medals-480.webp",
+      "bytes": 38562,
+      "SHA256": "47c1d4e5a9fc29343f5693df1d20e198348dead56df829b2645651f1a0c04baa",
+      "reason": "Restore confirmed hosted response mismatch; source image unchanged"
+    }
+  ]
+}

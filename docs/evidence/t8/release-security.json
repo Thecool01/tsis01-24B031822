@@ -1,0 +1,203 @@
+{
+  "dateUTC": "2026-12-07T07:19:43.004185+00:00",
+  "timezone": "Asia/Qyzylorda",
+  "deployedSourceCommit": "127ec10b72a738aa5b80f8e3c7647ffbe2ad9f06",
+  "finalSubmissionCommit": "NOT SELECTED",
+  "v1.0": "NOT CREATED HERE",
+  "patternSource": "Unchanged T6 security-check.py patterns; no recovery/browser suite executed",
+  "newCommitsSincePriorScan": 2,
+  "newHistoricalTextBlobsScanned": 57,
+  "patternCategories": [
+    "private_key",
+    "github_token",
+    "aws_access_key",
+    "google_api_key",
+    "openai_like_key",
+    "credential_assignment",
+    "url_password",
+    "private_contact"
+  ],
+  "findings": [],
+  "newProhibitedHistoryPaths": [],
+  "sourceFiles": [
+    {
+      "path": "src/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "workingCheckoutMatches": true
+    },
+    {
+      "path": "src/assets/images/graduation-480.webp",
+      "bytes": 25894,
+      "sha256": "4ed3eab3761ee759c1aab85cff142333827fe7e538cbaf7355f9dfea817e50d7",
+      "workingCheckoutMatches": true
+    },
+    {
+      "path": "src/assets/images/graduation-960.webp",
+      "bytes": 71860,
+      "sha256": "c669727f0608f3ec7c5f430edc222510d1c30f38978dec4ccd1569a069d17156",
+      "workingCheckoutMatches": true
+    },
+    {
+      "path": "src/assets/images/guitar-480.webp",
+      "bytes": 38540,
+      "sha256": "4383eeaef58b55524df57e42fdded8601492792ad65488c29a6e35a92f627c38",
+      "workingCheckoutMatches": true
+    },
+    {
+      "path": "src/assets/images/guitar-960.webp",
+      "bytes": 108930,
+      "sha256": "9cf73fb4cb0be1863a9385b316ec08272d0ae3186e5b146748618a3e9a47a29b",
+      "workingCheckoutMatches": true
+    },
+    {
+      "path": "src/assets/images/medals-480.webp",
+      "bytes": 38562,
+      "sha256": "47c1d4e5a9fc29343f5693df1d20e198348dead56df829b2645651f1a0c04baa",
+      "workingCheckoutMatches": true
+    },
+    {
+      "path": "src/assets/images/medals-960.webp",
+      "bytes": 145214,
+      "sha256": "ea00954ac6527a24a59f4a3896953109db99d2e77033ed49fd9f69d9f4bd38b8",
+      "workingCheckoutMatches": true
+    },
+    {
+      "path": "src/assets/images/portrait-480.webp",
+      "bytes": 11514,
+      "sha256": "87f7531130660d2ddbe711ad8ed559f15a07a36f9092c1c2b01bbbb138af56d1",
+      "workingCheckoutMatches": true
+    },
+    {
+      "path": "src/assets/images/portrait-960.webp",
+      "bytes": 29590,
+      "sha256": "7ac40dbf08c6db2e6a159513120335094472e1e31cbc22b574c9525cc60cf08a",
+      "workingCheckoutMatches": true
+    },
+    {
+      "path": "src/assets/localization.js",
+      "bytes": 4150,
+      "sha256": "484ae298f905547e7417762236a2bdfddf1080e34d6cddd9cb0712884e5866a3",
+      "workingCheckoutMatches": true
+    },
+    {
+      "path": "src/assets/main.js",
+      "bytes": 1751,
+      "sha256": "c4cf4b3b96cc432b25479aff90b464a4b715456eea6fa453bfd1ffd37b1ed48a",
+      "workingCheckoutMatches": true
+    },
+    {
+      "path": "src/assets/navigation.js",
+      "bytes": 4121,
+      "sha256": "6a1579bbb7a8adb4a68a79aad62a2ad4e235ef4188eb16d6b51b45c92586213a",
+      "workingCheckoutMatches": true
+    },
+    {
+      "path": "src/assets/styles.css",
+      "bytes": 22016,
+      "sha256": "95389746dc0f30c28334ef0e93da8945ddaa6b8510890f98024e3f3f2b4bf8f0",
+      "workingCheckoutMatches": true
+    },
+    {
+      "path": "src/content/translations.js",
+      "bytes": 45273,
+      "sha256": "b78e17cd08ad42e0a3d429bb617f14ab8bad2f7b1b7176bd2c60bba7a0aba108",
+      "workingCheckoutMatches": true
+    },
+    {
+      "path": "src/index.html",
+      "bytes": 26637,
+      "sha256": "dd23d10fb0d1eb150b7de02c6825e04b2cc520578840becd38b4fc58ddb004e1",
+      "workingCheckoutMatches": true
+    }
+  ],
+  "imageMetadata": [
+    {
+      "path": "src/assets/images/graduation-480.webp",
+      "dimensions": [
+        480,
+        766
+      ],
+      "EXIF_XMP_IPTC_absent": true
+    },
+    {
+      "path": "src/assets/images/graduation-960.webp",
+      "dimensions": [
+        960,
+        1532
+      ],
+      "EXIF_XMP_IPTC_absent": true
+    },
+    {
+      "path": "src/assets/images/guitar-480.webp",
+      "dimensions": [
+        480,
+        640
+      ],
+      "EXIF_XMP_IPTC_absent": true
+    },
+    {
+      "path": "src/assets/images/guitar-960.webp",
+      "dimensions": [
+        960,
+        1280
+      ],
+      "EXIF_XMP_IPTC_absent": true
+    },
+    {
+      "path": "src/assets/images/medals-480.webp",
+      "dimensions": [
+        480,
+        360
+      ],
+      "EXIF_XMP_IPTC_absent": true
+    },
+    {
+      "path": "src/assets/images/medals-960.webp",
+      "dimensions": [
+        960,
+        720
+      ],
+      "EXIF_XMP_IPTC_absent": true
+    },
+    {
+      "path": "src/assets/images/portrait-480.webp",
+      "dimensions": [
+        480,
+        640
+      ],
+      "EXIF_XMP_IPTC_absent": true
+    },
+    {
+      "path": "src/assets/images/portrait-960.webp",
+      "dimensions": [
+        960,
+        1280
+      ],
+      "EXIF_XMP_IPTC_absent": true
+    }
+  ],
+  "privateOriginalsIgnored": true,
+  "studentScreenshotCopies": [
+    {
+      "path": "docs/evidence/t8/student-uploaded-files.png",
+      "dimensions": [
+        1869,
+        930
+      ],
+      "sha256": "a2b11179ccb80bb3849d292c835e445c805ca894909ec2ac2cf5663f7981f36d",
+      "provenance": "Exact student attachment copy; no agent screenshot or independent timestamp inference"
+    },
+    {
+      "path": "docs/evidence/t8/student-public-website.png",
+      "dimensions": [
+        1884,
+        1003
+      ],
+      "sha256": "533e8f59096d839f5cff4fc659cd248c9e308dc15776e2c31d65e68417f396d4",
+      "provenance": "Exact student attachment copy; no agent screenshot or independent timestamp inference"
+    }
+  ],
+  "result": "PASS",
+  "limits": "Scoped pattern/path review of current committed source and objects added since the T6 scan baseline; prior history evidence reused, not rerun. Not proof of absence of every secret, hosted file, cookie, provider behavior or remote-only history. No credential values logged."
+}

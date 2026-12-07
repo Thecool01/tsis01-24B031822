@@ -1,7 +1,7 @@
-import { initNavigation } from './navigation.js?v=t7-20261207';
+import { initNavigation } from './navigation.js?v=t8-20261207';
 const navigation = initNavigation();
 // A failed locale module must not remove the complete static English page or anchor navigation.
-import('./localization.js?v=t7-20261207').then(module => module.initLocalization(navigation)).catch(() => {
+import('./localization-t8.js').then(module => module.initLocalization(navigation)).catch(() => {
   const status = document.getElementById('language-status');
   status.classList.remove('sr-only');
   status.classList.add('noscript-note');

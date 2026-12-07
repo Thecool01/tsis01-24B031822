@@ -1,0 +1,30 @@
+{
+  "result": "PASS",
+  "original79CSVRowsBytesPreserved": true,
+  "allPreviousT8EvidenceHashesPreserved": true,
+  "csvRows": 91,
+  "followupRows": 12,
+  "outcomes": {
+    "FAIL": 16,
+    "PASS": 75
+  },
+  "sourceChangeScope": [
+    "AGENTS.md",
+    "README.md",
+    "docs/02_content_privacy.md",
+    "docs/04_testing.md",
+    "docs/06_deployment.md",
+    "docs/tests.csv",
+    "src/assets/localization.js",
+    "src/assets/main.js",
+    "src/content/translations.js",
+    "src/index.html"
+  ],
+  "originHTTPBodyHashesVerified": 4,
+  "sourceImagesNavigationCSSUnchanged": true,
+  "HEADIndexUnchanged": true,
+  "diffCheckExit": 0,
+  "AC18": "PENDING corrected upload/image restoration and LinkedIn availability",
+  "deployment": "NOT PERFORMED",
+  "limits": "Record validation,not a new website test. Existing comparison results retained;no Word,AI,PDF,reflection,commit,push or tag."
+}

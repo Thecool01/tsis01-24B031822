@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-07",
+  "deployedSourceCommit": "127ec10b72a738aa5b80f8e3c7647ffbe2ad9f06",
+  "assetChecks": [
+    {
+      "path": "src/assets/styles.css",
+      "bytes": 22315,
+      "exportSHA256": "ccff197ecf2ef8be53b527f143f8db2f977b3424d9b0b91b683c931fade2eaae",
+      "commitBlobSHA256": "95389746dc0f30c28334ef0e93da8945ddaa6b8510890f98024e3f3f2b4bf8f0",
+      "byteEqualCommit": false,
+      "LFNormalizedEqual": true
+    },
+    {
+      "path": "src/assets/images/portrait-480.webp",
+      "bytes": 12808,
+      "exportSHA256": "b2240b72a4e921cf221bbab6e0400b2e065bec4eb5ae1ff132f518be29fb9418",
+      "commitBlobSHA256": "87f7531130660d2ddbe711ad8ed559f15a07a36f9092c1c2b01bbbb138af56d1",
+      "byteEqualCommit": false,
+      "LFNormalizedEqual": false
+    },
+    {
+      "path": "src/assets/images/graduation-480.webp",
+      "bytes": 30278,
+      "exportSHA256": "da3e9ef660ba1b97173189bc55840ace7e9b70e6236ecd39c3eece00b0674bcb",
+      "commitBlobSHA256": "4ed3eab3761ee759c1aab85cff142333827fe7e538cbaf7355f9dfea817e50d7",
+      "byteEqualCommit": false,
+      "LFNormalizedEqual": false
+    },
+    {
+      "path": "src/assets/images/guitar-480.webp",
+      "bytes": 44816,
+      "exportSHA256": "dad4e493fc3612aa940955add8d11ecb899cd6a36d82c9a98b71675162e2521c",
+      "commitBlobSHA256": "4383eeaef58b55524df57e42fdded8601492792ad65488c29a6e35a92f627c38",
+      "byteEqualCommit": false,
+      "LFNormalizedEqual": false
+    },
+    {
+      "path": "src/assets/images/medals-480.webp",
+      "bytes": 44672,
+      "exportSHA256": "12dfed495ea7f1bbbbfc59f159733529cc83fbe1a4760768762c2ce8a0871cd7",
+      "commitBlobSHA256": "47c1d4e5a9fc29343f5693df1d20e198348dead56df829b2645651f1a0c04baa",
+      "byteEqualCommit": false,
+      "LFNormalizedEqual": false
+    }
+  ],
+  "localeChecks": [
+    {
+      "locale": "en",
+      "expectedSignatures": [
+        "3df723b7:dcd73f03",
+        "e5962f1c:ce7e4c38",
+        "2292377d:80e89795"
+      ],
+      "observedSignatures": [
+        "3df723b7:dcd73f03",
+        "e5962f1c:ce7e4c38",
+        "2292377d:80e89795"
+      ],
+      "match": true,
+      "metadataMatch": true
+    },
+    {
+      "locale": "ru",
+      "expectedSignatures": [
+        "2486193b:2bd00251",
+        "da0f5e32:e14f2924",
+        "5d82df2e:1e6ebc9c"
+      ],
+      "observedSignatures": [
+        "2486193b:2bd00251",
+        "da0f5e32:e14f2924",
+        "5d82df2e:1e6ebc9c"
+      ],
+      "match": true,
+      "metadataMatch": true
+    },
+    {
+      "locale": "kk",
+      "expectedSignatures": [
+        "719a34e7:476d4847",
+        "b98d4a8b:5ca84db9",
+        "fbae845b:10ee5ed5"
+      ],
+      "observedSignatures": [
+        "719a34e7:476d4847",
+        "b98d4a8b:5ca84db9",
+        "fbae845b:10ee5ed5"
+      ],
+      "match": true,
+      "metadataMatch": true
+    }
+  ],
+  "allFiveExportsMatch": false,
+  "allLocaleSignaturesMatch": true,
+  "limits": "CSS/images exported from observed public page; source modules/HTML not byte-exportable through this interface. Signatures are noncryptographic semantic DOM checks, not full release equality. Four unused960px variants not fetched.",
+  "imageDecodedChecks": [
+    {
+      "name": "portrait-480.webp",
+      "exportFormat": "WEBP",
+      "exportDimensions": [
+        480,
+        640
+      ],
+      "commitFormat": "WEBP",
+      "commitDimensions": [
+        480,
+        640
+      ],
+      "decodedRGBPixelsEqual": false,
+      "exportRGBSHA256": "0cb6e0436c889aac6ec72108d2226068ac24584f7816220e9fdbe2ed94477ca9",
+      "commitRGBSHA256": "a1e4e59f7c4da68332ac26054579f1f370dc80f1117e8d8d9108917c703251b2"
+    },
+    {
+      "name": "graduation-480.webp",
+      "exportFormat": "WEBP",
+      "exportDimensions": [
+        480,
+        766
+      ],
+      "commitFormat": "WEBP",
+      "commitDimensions": [
+        480,
+        766
+      ],
+      "decodedRGBPixelsEqual": false,
+      "exportRGBSHA256": "f7673224b35be2452f3b4a323e0d5c10db87c970728d4ec8d31a53485d76c4d7",
+      "commitRGBSHA256": "50aa8ca93028649055f228f243f5c2911d6d32125f6326f2a1960ea518dce8cb"
+    },
+    {
+      "name": "guitar-480.webp",
+      "exportFormat": "WEBP",
+      "exportDimensions": [
+        480,
+        640
+      ],
+      "commitFormat": "WEBP",
+      "commitDimensions": [
+        480,
+        640
+      ],
+      "decodedRGBPixelsEqual": false,
+      "exportRGBSHA256": "fc1a9971a0b4f561c34fab56665ee04eaa239e9e38c016fc5ba5b4162928c230",
+      "commitRGBSHA256": "1aa65014a65081bc993370bee0d6cb514854b0cd9ff229b68a1002f8fc77edfd"
+    },
+    {
+      "name": "medals-480.webp",
+      "exportFormat": "WEBP",
+      "exportDimensions": [
+        480,
+        360
+      ],
+      "commitFormat": "WEBP",
+      "commitDimensions": [
+        480,
+        360
+      ],
+      "decodedRGBPixelsEqual": false,
+      "exportRGBSHA256": "65715595566db7cf2f30527cd93ea2de6c153f73c7f3eae15faf829606ba2562",
+      "commitRGBSHA256": "dfbada94285c5b61718d6bde11bdcad88e52ba2d71dfc08b2762b4e02bcd530b"
+    }
+  ],
+  "exportCaveat": "Exported files are valid WebP with the same dimensions, but both container and decoded-pixel hashes differ. The interface does not establish whether raw origin data or export processing caused this; do not claim full hosted source equality or infer an unauthorized source change.",
+  "decodedImagesMatch": false
+}

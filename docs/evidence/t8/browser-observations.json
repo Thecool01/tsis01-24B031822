@@ -1,0 +1,51 @@
+{
+  "observedAtUTC": "2026-12-07T07:13:48.518Z",
+  "timezone": "Asia/Qyzylorda",
+  "method": "Normal in-app browser navigation and documented CUA DOM/locator APIs; this is a transcribed summary of actual tool readouts, not a HAR or raw HTTP trace.",
+  "requestedURL": "https://nikolay-ishutin.infy.click/",
+  "initialFinalURL": "https://nikolay-ishutin.infy.click/?i=1",
+  "availability": "Public portfolio rendered and all three language controls worked. No challenge was solved, edited or bypassed.",
+  "httpEntry": {"requested":"http://nikolay-ishutin.infy.click/","finalURL":"https://nikolay-ishutin.infy.click/","title":"Nikolay Ishutin — Student Portfolio","limitation":"Final HTTPS observed; status/chain and browser upgrade versus server redirect not exposed."},
+  "matrix": [
+    {"width":375,"height":900,"clientWidth":360,"locale":"en","scrollWidth":360,"anchorsPassed":8,"categoriesPassed":6,"openAfterExpandAll":6,"exposedSubjects":20},
+    {"width":375,"height":900,"clientWidth":360,"locale":"ru","scrollWidth":360,"anchorsPassed":8,"categoriesPassed":6,"openAfterExpandAll":6,"exposedSubjects":20},
+    {"width":375,"height":900,"clientWidth":360,"locale":"kk","scrollWidth":360,"anchorsPassed":8,"categoriesPassed":6,"openAfterExpandAll":6,"exposedSubjects":20},
+    {"width":768,"height":1000,"clientWidth":753,"locale":"en","scrollWidth":753,"anchorsPassed":8,"categoriesPassed":6,"openAfterExpandAll":6,"exposedSubjects":20},
+    {"width":768,"height":1000,"clientWidth":753,"locale":"ru","scrollWidth":753,"anchorsPassed":8,"categoriesPassed":6,"openAfterExpandAll":6,"exposedSubjects":20},
+    {"width":768,"height":1000,"clientWidth":753,"locale":"kk","scrollWidth":753,"anchorsPassed":8,"categoriesPassed":6,"openAfterExpandAll":6,"exposedSubjects":20},
+    {"width":1440,"height":1000,"clientWidth":1425,"locale":"en","scrollWidth":1425,"anchorsPassed":8,"categoriesPassed":6,"openAfterExpandAll":6,"exposedSubjects":20},
+    {"width":1440,"height":1000,"clientWidth":1425,"locale":"ru","scrollWidth":1425,"anchorsPassed":8,"categoriesPassed":6,"openAfterExpandAll":6,"exposedSubjects":20},
+    {"width":1440,"height":1000,"clientWidth":1425,"locale":"kk","scrollWidth":1425,"anchorsPassed":8,"categoriesPassed":6,"openAfterExpandAll":6,"exposedSubjects":20}
+  ],
+  "viewportNote": "Requested viewport widths include the in-app browser's 15px vertical scrollbar; actual client/scroll widths are recorded, not relabeled as 375/768/1440 client widths. Overrides reset afterwards.",
+  "perCaseChecks": "Eight actual navigation clicks matched URL fragment and focused destination heading; each native category opened with Enter and closed with Space; Expand all exposed 20 complete descriptions. These are observations within nine cases, not 72 or 924 independent tests.",
+  "localeObservations": {
+    "en": {"lang":"en","charset":"UTF-8","title":"Nikolay Ishutin — Student Portfolio","description":"Education, interests and future plans of Nikolay Ishutin, a third-year Information Systems student at KBTU.","signatures":["3df723b7:dcd73f03","e5962f1c:ce7e4c38","2292377d:80e89795"]},
+    "ru": {"lang":"ru","charset":"UTF-8","title":"Ишутин Николай — студенческое портфолио","description":"Образование, интересы и планы Ишутина Николая, студента третьего курса специальности «Информационные системы» в KBTU.","signatures":["2486193b:2bd00251","da0f5e32:e14f2924","5d82df2e:1e6ebc9c"]},
+    "kk": {"lang":"kk","charset":"UTF-8","title":"Николай Ишутин — студенттік портфолио","description":"KBTU университетінің «Ақпараттық жүйелер» мамандығының 3-курс студенті Николай Ишутиннің білімі, қызығушылықтары мен болашақ жоспарлары.","signatures":["719a34e7:476d4847","b98d4a8b:5ca84db9","fbae845b:10ee5ed5"]}
+  },
+  "localeCounts": {"textTargets":137,"labelTargets":6,"altTargets":4,"eachWidthSameLocaleSignatures":true,"emptyTargets":false,"replacementGlyphFound":false},
+  "signatureMethod": "For each ordered [key,value] array (textContent, aria-label, alt), JSON.stringify then FNV-1a32 plus DJB2-XOR32 per UTF-16 code unit. Noncryptographic DOM consistency signatures, not source-file hashes or linguistic certification.",
+  "courseIds": ["CSCI1102","CSCI2105","CSCI2106","CSCI1103","CSCI1204","INFT2205","CSCI2104","CSE1204","INFT1101","CSCI3115","INFT2102","МАТ 1246","МАТН1203","МАТ1245","STAT2201","LAN1115","LAN1175","LAN1197","HUM1101","HUM1141"],
+  "focus": {"procedure":"375x900 EN normal motion; Menu -> Contact; Tab twice to LinkedIn; Shift+Tab seven times","category":"g2","clientWidth":360,"controlTop":329.65625,"controlBottom":413.15625,"headerTop":8,"headerBottom":78,"labelTop":347.65625,"labelBottom":370.15625,"centerHitVisible":true,"outline":"solid","outlineWidth":"3px","limitation":"In-app normal-motion case; not the original headless reduced-motion environment and not the 924-observation local regression."},
+  "menuEscape": {"expanded":"false","focus":"menu"},
+  "localeRetention": {"section":"education","beforeTop":93.890625,"afterTop":602.609375,"afterBottom":1158.515625,"headerBottom":78,"visible":true,"lang":"kk","focus":"kk","assessment":"Section still visible but offset shifted 508.71875px during tool-driven normal-motion switch. Cause unconfirmed; request manual verification rather than changing source."},
+  "renderedImagesAtInitialDesktop": [{"name":"portrait-480.webp","width":220,"complete":true},{"name":"graduation-480.webp","width":128,"complete":true},{"name":"guitar-480.webp","width":116,"complete":true},{"name":"medals-480.webp","width":260,"complete":true}],
+  "assets": [
+    {"kind":"stylesheet","path":"/assets/styles.css?v=t7-20261207"},
+    {"kind":"script","path":"/assets/main.js?v=t7-20261207"},
+    {"kind":"script","path":"/assets/navigation.js?v=t7-20261207"},
+    {"kind":"script","path":"/assets/localization.js?v=t7-20261207"},
+    {"kind":"script","path":"/content/translations.js?v=t7-20261207"},
+    {"kind":"image","path":"/assets/images/portrait-480.webp"},
+    {"kind":"image","path":"/assets/images/graduation-480.webp"},
+    {"kind":"image","path":"/assets/images/guitar-480.webp"},
+    {"kind":"image","path":"/assets/images/medals-480.webp"}
+  ],
+  "assetInventoryNote": "Nine observed current-page assets plus the document are not a measured cold-load request budget. The earlier navigation/provider resources may be outside this inventory.",
+  "approvedLinkHrefs": ["https://github.com/Thecool01","https://www.linkedin.com/in/nikolay-ishutin-0b9185296/"],
+  "consoleWarningsAndErrors": [],
+  "privacyDOM": {"formsInputsTextareas":0,"embeds":0,"externalDOMResourceURLs":[],"cookieNames":null,"cookieNote":"Not exposed; null must not be interpreted as no cookies."},
+  "limitations": ["TLS issuer, validity dates and full chain unavailable in this interface.","Redirect status/chain and HTTP upgrade mechanism unavailable.","Performance API unavailable; no current hosted decoded-byte/request-budget measurement.","No cookie jar/HttpOnly/storage inspection, reduced-motion/DPR emulation, no-JS switch or failure injection exposed.","Actual external profile availability/ownership unverified; no profile content collected.","BigInt and Performance API attempts failed within the constrained inspection scope; these are tool limitations, not website defects."],
+  "AC18": "PENDING"
+}

@@ -1,10 +1,19 @@
-# Reflection (400-600 words)
+# Reflection — draft for student review
 
-## From first prompt to launch
+My portfolio evolved from an initial project prompt into a published website in Kazakh, Russian and English. Translating my preferences into instructions was harder than requesting a functional page. The conventional portfolio proposal did not express the Dark Bento Grid I wanted. Clearer prompts, visual references and explicit constraints helped preserve an original design while retaining a simple static architecture.
 
-## What I verified
+Iteration improved typography, navigation, whitespace and photograph placement. Early layouts had inconsistent text sizes, stretched cards and excessive empty space. Feedback led to more balanced proportions, clearer navigation and responsive photographs. I accepted separate responsibilities for navigation, localization and content, together with centralized translations and an English fallback. These choices supported maintainability without adding runtime dependencies.
 
-## Remaining limitations
+OpenAI Codex (GPT-6.1 Sol) supported requirements analysis, implementation, testing, documentation and engineering review. It helped connect acceptance criteria to evidence and identify inconsistencies across documents. However, generated layouts and initial corrective proposals still needed scrutiny. One attempted accessibility correction disrupted language-position restoration and was replaced. Useful assistance therefore depended on precise scope, preserved failures and human decisions, rather than accepting every plausible recommendation.
 
-## Next improvement
+My observations and automated verification sometimes differed. I initially found animations insufficiently noticeable; the Windows reduced-motion setting explained the apparent problem without requiring another source correction. I also observed no sticky-header overlap during my manual keyboard check. The agent nevertheless reproduced obscured keyboard focus under its recorded Chrome conditions. A minimal correction then passed focused regression checks covering 924 focus observations, rather than 924 separate tests. This taught me to investigate environmental differences instead of treating either observation as universally conclusive.
 
+Deployment exposed assumptions that local testing could not settle. InfinityFree's technical cookie made the original blanket no-cookies statement inaccurate, although the authored website implemented no tracking or storage. The disclosure was corrected in all three languages. Mixed JavaScript responses then restored outdated privacy text despite updated HTML and repeated replacement. Filename-based module versioning resolved the observed inconsistency: I confirmed the expected resources and corrected disclosures manually, while the agent verified hosted bodies, imports and affected regressions. The underlying hosting or cache mechanism remains unconfirmed.
+
+The image SHA-256 differences remain documented. Existing checks supported their content, dimensions, metadata privacy and functionality, but did not establish binary equality or explain whether stored files or HTTP processing caused the differences. I learned to distinguish this reproducibility limitation from a mandatory release blocker. Provider cookies and JavaScript requirements remain hosting constraints, and LinkedIn restricts unauthenticated visibility despite successful authenticated access.
+
+During the final week, presentations, assignments and test preparation competed for my time. On December 6, I worked remotely from my workplace until the connection failed, although my VPN appeared functional. Returning home around 10 p.m., I found the internet unavailable, checked physical connections and suspected a provider issue; the cause was unconfirmed. I missed the deadline I had expected to meet. These circumstances do not remove my responsibility: I should have started earlier and allowed contingency time for external dependencies.
+
+I learned that AI-assisted engineering requires clear requirements, effective prompts, human oversight and independent verification. Reusing evidence and running focused checks also conserved AI resources while prioritizing meaningful risks. My concrete improvement would be to schedule a complete hosted rehearsal several days before submission, with explicit contingency time for deployment failures and final documentation. That would make my estimates more realistic and reduce dependence on a successful final evening.
+
+Word count (reflection body): 556.

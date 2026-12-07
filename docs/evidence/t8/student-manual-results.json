@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-07",
+  "provenance": "Student replies supplied during Task08; agent did not observe the Firefox inspection. Cookie values intentionally excluded.",
+  "deploymentTimezone": "UTC+5 Almaty; student confirmed timezone of screenshot context; exact upload event timestamp not independently confirmed",
+  "browser": "Firefox 161.0.1",
+  "viewport": {
+    "width": 1870,
+    "height": 499,
+    "dpr": 1
+  },
+  "certificate": {
+    "subject": "infy.click",
+    "issuerOrganization": "ZeroSSL GmbH",
+    "issuerCommonName": "ZeroSSL ECC DV SSL CA 2",
+    "root": "Sectigo Public Server Authentication Root E46",
+    "validFromGMT": "2026-11-04 00:00:00",
+    "expiresGMT": "2027-02-02 23:59:59",
+    "SAN": [
+      "infy.click",
+      "*.infy.click"
+    ],
+    "type": "Domain Validation",
+    "publicKey": "Elliptic Curve, 256 bits",
+    "signature": "ECDSA with SHA-256",
+    "studentAssessment": "Valid on inspection date and covers deployed subdomain"
+  },
+  "network": {
+    "cacheDisabled": true,
+    "networkPanelEntries": 9,
+    "HTTPSRequests": 8,
+    "dataURIEntries": 1,
+    "allDisplayedStatus": 200,
+    "failedRequests": 0,
+    "insecureHTTPEntries": 0,
+    "mixedContentObserved": false,
+    "consoleErrorsObserved": false,
+    "assetVersion": "t7-20261207"
+  },
+  "performance": {
+    "networkResourceSizeKB": 148.56,
+    "transferredKB": 69.84,
+    "networkCompletionSeconds": 1.28,
+    "DOMContentLoadedMS": 199,
+    "pageLoadSeconds": 1.54,
+    "performanceAPIEntries": 8,
+    "decodedBodyBytes": 148559,
+    "insecureResources": 0,
+    "zeroSizeEntries": 0,
+    "initialBudgetPass": true,
+    "limit": "Only reported1870x499,DPR1 initial load; no all-lazy-image, other viewport or DPR extrapolation"
+  },
+  "cookie": {
+    "name": "__test",
+    "domain": "nikolay-ishutin.infy.click",
+    "httpOnly": false,
+    "secure": false,
+    "value": "[INTENTIONALLY NOT COLLECTED]"
+  },
+  "storage": {
+    "localStorage": "UNCONFIRMED",
+    "sessionStorage": "UNCONFIRMED",
+    "IndexedDB": "UNCONFIRMED",
+    "CacheStorage": "UNCONFIRMED"
+  },
+  "localeAndMotion": {
+    "educationSwitchStudentReply": "All good, the site works normal",
+    "normalMotionStudentReply": "All animations work good, i disabled the reduced-motion setting",
+    "assessment": "Student reports normal Education switching and animations with reduced motion disabled. Does not establish reduced-motion enabled behavior or exact2px offset preservation."
+  }
+}

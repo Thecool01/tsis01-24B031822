@@ -1,0 +1,21 @@
+{
+  "previousEvidenceHashes": {
+    "docs/evidence/t8/access-limitations.json": "0ebdf33cb0c4b6fb267c328e10404ce00f5249e99e18907179e5794577585af1",
+    "docs/evidence/t8/asset-export-manifest.json": "21235cedc54726b6ddfc4c00039463fcd5c01b8b322cbadaa972f5a5fe63442c",
+    "docs/evidence/t8/browser-observations.json": "c6a8b5cc79e0f61db7077b812fb6206b32b701b9426ecf74d01a4436e5a004af",
+    "docs/evidence/t8/browser-probe.json": "6a52c134389688015de8afa52ae37ea82d311c89af4136697f91747ca54eeec1",
+    "docs/evidence/t8/integrity.json": "77ae3281c6b21f622e0150724debc034a99d1012a2bc2fb488dcf9507efeab82",
+    "docs/evidence/t8/provider-attribution.json": "bff65165eae255ef0226a163ba489d210047aa9396bdc7af42de1f2547019e42",
+    "docs/evidence/t8/release-check.py": "13f6ae5b9af3c476fe7cc04da327e43df95d01a6f38ab3b175541c873ff52805",
+    "docs/evidence/t8/release-security.json": "4c43c0abd8a2dcc4a7032d4b3c54654740936e2f4dfb5c981b67e3046259e404",
+    "docs/evidence/t8/source-consistency.json": "9a15c0c1f625a0a7255658cd098c0d9c51a8c322d03be34e93d60b2d81564f0e",
+    "docs/evidence/t8/student-manual-results.json": "4956dfbd8c025b8832effc174c59d19d7e3ccb492487c6bbee78d4a8d02d9dcd",
+    "docs/evidence/t8/student-public-website.png": "533e8f59096d839f5cff4fc659cd248c9e308dc15776e2c31d65e68417f396d4",
+    "docs/evidence/t8/student-uploaded-files.png": "a2b11179ccb80bb3849d292c835e445c805ca894909ec2ac2cf5663f7981f36d",
+    "docs/evidence/t8/test-summary.json": "7b91e92bf407ef357e8e9bb392416d10b03a72141f3b0b1cba31658bd073d10b",
+    "docs/evidence/t8/validate-records.py": "e8dee5c9fdaa89dbed8eb3fce2e3fb92a669a1c48e21f98bda3ca5562666eb52",
+    "docs/evidence/t8/VALIDATION.md": "bf5c127a04cd2a15ebc2aaf9d322b367db0dc5e1e8006d97f30e1b1f3400de1c"
+  },
+  "oldCSVBytes": 32095,
+  "oldCSVSHA256": "398ca6d1fa5b5bebc712928f8103ba28d35258b1f6b0ba4b4b0bd4a64ed05ab0"
+}

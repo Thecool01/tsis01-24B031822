@@ -1,0 +1,14 @@
+{
+  "recordCheck": "PASS",
+  "newRows": 5,
+  "hostedChecks": {
+    "PASS": 1,
+    "FAIL": 3
+  },
+  "imageSuitability": "PASS scopedvisual/dimensions/metadata/functionality;notbinaryequality",
+  "AC18": "PENDING mixedJS/activatedprivacy",
+  "releaseReady": false,
+  "binaryEqualityMandatory": "No explicit requirement;preserve diagnosticFAIL and reproducibilityvariance",
+  "diffCheckExit": 0,
+  "sourceModifiedThisAssessment": false
+}

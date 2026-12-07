@@ -1,0 +1,33 @@
+{
+  "state": "Local working revision; NOT deployed or committed",
+  "files": [
+    {
+      "order": 1,
+      "local": "src/content/translations-t8.js",
+      "uploadTo": "htdocs/content/translations-t8.js",
+      "bytes": 45926,
+      "sha256": "3450d03a64d3413f1d9b4d8a512ab8ebe18f3b3c04cf2033582aad0ec844ebb7"
+    },
+    {
+      "order": 2,
+      "local": "src/assets/localization-t8.js",
+      "uploadTo": "htdocs/assets/localization-t8.js",
+      "bytes": 4139,
+      "sha256": "d0298df511b2bd8c0247b3528b8847d01178c3ea21f81a82032329d4c0c5cb48"
+    },
+    {
+      "order": 3,
+      "local": "src/assets/main-t8.js",
+      "uploadTo": "htdocs/assets/main-t8.js",
+      "bytes": 1740,
+      "sha256": "3afc051b068cce781495714639fc620fdb5e61c3c5472234c38af4d79ea0e99c"
+    },
+    {
+      "order": 4,
+      "local": "src/index.html",
+      "uploadTo": "htdocs/index.html",
+      "bytes": 26747,
+      "sha256": "b1b2e453291155dadd853d21263fbdba821ffd77deeb8a2eab9d8c3ebf3692fa"
+    }
+  ]
+}
