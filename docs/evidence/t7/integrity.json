@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-07T06:29:31.385419+00:00",
+  "timezone": "Asia/Qyzylorda",
+  "result": "PASS",
+  "baseline": "2033909da76e27c00f2de7e02cbbf6ac7b22ba44",
+  "headAndIndexUnchanged": true,
+  "trackedChangedPaths": [
+    "AGENTS.md",
+    "README.md",
+    "docs/04_testing.md",
+    "docs/05_ai_review.md",
+    "docs/tests.csv",
+    "src/assets/localization.js",
+    "src/assets/main.js",
+    "src/assets/styles.css",
+    "src/index.html"
+  ],
+  "newPaths": [
+    "docs/evidence/t7/VALIDATION.md",
+    "docs/evidence/t7/affected-t6-check.cjs",
+    "docs/evidence/t7/after-run-01.json",
+    "docs/evidence/t7/after-run-02.json",
+    "docs/evidence/t7/after-run-03.json",
+    "docs/evidence/t7/before.json",
+    "docs/evidence/t7/focused-check.cjs",
+    "docs/evidence/t7/reused-t6/affected-results.json",
+    "docs/evidence/t7/validate-records.py"
+  ],
+  "earlierCSVTextAnd45RowsPreserved": true,
+  "csvRows": 58,
+  "distinctTests": 45,
+  "passRows": 49,
+  "retainedFailRows": 9,
+  "latestPass": 45,
+  "all20ACReferenced": true,
+  "hostedAC18": "PENDING",
+  "beforeMatchesBaselineWithRecognizedCheckoutLineEndings": {
+    "index.html": [
+      "CRLF checkout"
+    ],
+    "assets/styles.css": [
+      "CRLF checkout"
+    ],
+    "assets/main.js": [
+      "CRLF checkout"
+    ],
+    "assets/navigation.js": [
+      "CRLF checkout"
+    ],
+    "assets/localization.js": [
+      "CRLF checkout"
+    ],
+    "content/translations.js": [
+      "CRLF checkout"
+    ]
+  },
+  "finalSourceMatchesExecutedResults": true,
+  "allEightImageHashesUnchanged": true,
+  "AIExchangesAndHistoricalEvidenceUnchangedInGit": true,
+  "runtimeVersionReferences": 5,
+  "minimalSourceDiffVerified": true,
+  "keyboardCases": 18,
+  "directionalTraversals": 36,
+  "focusedControlObservations": 924,
+  "syntaxChecks": [
+    {
+      "file": "src/assets/main.js",
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "file": "src/assets/navigation.js",
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "file": "src/assets/localization.js",
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "file": "src/content/translations.js",
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "file": "docs/evidence/t7/focused-check.cjs",
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "file": "docs/evidence/t7/affected-t6-check.cjs",
+      "exit": 0,
+      "output": ""
+    }
+  ],
+  "diffCheckExit": 0,
+  "limits": "Focused local Chrome checks only; no student retest of correction, screenshots, hosted verification, full-suite run, Word/AI exchange edit or release action."
+}

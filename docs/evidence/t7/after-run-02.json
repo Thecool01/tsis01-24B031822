@@ -1,0 +1,636 @@
+{
+  "date": "2026-12-07T06:21:14.280Z",
+  "timezone": "Asia/Qyzylorda",
+  "phase": "after",
+  "baseline": "2033909da76e27c00f2de7e02cbbf6ac7b22ba44",
+  "browser": "158.0.8127.108",
+  "node": "v24.22.3",
+  "playwright": "1.62.1",
+  "headless": true,
+  "originalReproduction": "Synthetic origin route serving current local source, matching original review; other checks use a loopback no-store HTTP server.",
+  "sourceHashes": {
+    "index.html": "8d7a43e0213c4f166627b1850516a69c3e98603526142cd0c285cf78619fae2c",
+    "assets/styles.css": "ccff197ecf2ef8be53b527f143f8db2f977b3424d9b0b91b683c931fade2eaae",
+    "assets/main.js": "a77a230dd6df9a79ad1d6c0ac59dd952d2e22deded6dcfff9a968d1729d027fc",
+    "assets/navigation.js": "921009336cf6574b1bc5c89d10e5ef71a76848373df333d639f30b1a08681334",
+    "assets/localization.js": "03fd0ba852f2995fa35298a54485c296f2ca906199874b11e787d79ff0a45921",
+    "content/translations.js": "6d6c05c127e703bfa4e4f6415cbbbc109865d9fc9a62526325dca6c53ac26137"
+  },
+  "imageHashes": {
+    "graduation-480.webp": "4ed3eab3761ee759c1aab85cff142333827fe7e538cbaf7355f9dfea817e50d7",
+    "graduation-960.webp": "c669727f0608f3ec7c5f430edc222510d1c30f38978dec4ccd1569a069d17156",
+    "guitar-480.webp": "4383eeaef58b55524df57e42fdded8601492792ad65488c29a6e35a92f627c38",
+    "guitar-960.webp": "9cf73fb4cb0be1863a9385b316ec08272d0ae3186e5b146748618a3e9a47a29b",
+    "medals-480.webp": "47c1d4e5a9fc29343f5693df1d20e198348dead56df829b2645651f1a0c04baa",
+    "medals-960.webp": "ea00954ac6527a24a59f4a3896953109db99d2e77033ed49fd9f69d9f4bd38b8",
+    "portrait-480.webp": "87f7531130660d2ddbe711ad8ed559f15a07a36f9092c1c2b01bbbb138af56d1",
+    "portrait-960.webp": "7ac40dbf08c6db2e6a159513120335094472e1e31cbc22b574c9525cc60cf08a"
+  },
+  "results": [
+    {
+      "test_id": "T-41",
+      "ac_id": "AC-16",
+      "title": "Original F-01 reverse-keyboard reproduction",
+      "result": "PASS",
+      "actual": {
+        "procedure": "375x900 EN reduced motion; Menu -> Contact; Tab twice to LinkedIn; Shift+Tab seven times",
+        "state": {
+          "tag": "SUMMARY",
+          "id": "",
+          "category": "g2",
+          "text": "Databases1 subject",
+          "rect": {
+            "top": 94.265625,
+            "bottom": 177.765625,
+            "left": 17,
+            "right": 358
+          },
+          "header": {
+            "top": 8,
+            "bottom": 78,
+            "left": 16,
+            "right": 359
+          },
+          "inViewport": true,
+          "headerIntersects": false,
+          "behindHeader": false,
+          "hitTests": [
+            true,
+            true,
+            true
+          ],
+          "outline": "solid",
+          "outlineWidth": 3,
+          "key": "SUMMARY|<summary aria-controls=\"courses-g2\"><h3 class=\"category-heading\">\n<span class=\"category-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 32 32\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"16\" cy=\"8\" rx=\"10\" ry=\"4\"></ellipse><path d=\"M6 8v16c0 5 20 5 20 0V8M6 16c0 5 20 5 20 0\"></path></svg></span><span class=\"category-caption\"><span class=\"category-title\" data-i18n=\"sections.subjects.groups.g2.title\">Databases</span><span class=\"category-count\" data-i18n=\"controls.categoryCounts.g2\">1 subject</span></span><span class=\"category-indicator\" aria-hidden=\"true\"></span>\n</h3></summary>",
+          "scrollY": 1548
+        },
+        "label": {
+          "top": 112.265625,
+          "bottom": 134.765625,
+          "hitHeader": false
+        }
+      }
+    },
+    {
+      "test_id": "T-42",
+      "ac_id": "AC-16",
+      "title": "Forward/reverse keyboard visibility including sticky-header hit tests",
+      "result": "PASS",
+      "actual": [
+        {
+          "width": 375,
+          "locale": "en",
+          "expanded": false,
+          "menuOpen": true,
+          "directions": [
+            {
+              "direction": "Tab",
+              "expected": 26,
+              "traversed": 26,
+              "inspected": 26,
+              "failures": []
+            },
+            {
+              "direction": "Shift+Tab",
+              "expected": 26,
+              "traversed": 26,
+              "inspected": 26,
+              "failures": []
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "locale": "en",
+          "expanded": true,
+          "menuOpen": true,
+          "directions": [
+            {
+              "direction": "Tab",
+              "expected": 26,
+              "traversed": 26,
+              "inspected": 26,
+              "failures": []
+            },
+            {
+              "direction": "Shift+Tab",
+              "expected": 26,
+              "traversed": 26,
+              "inspected": 26,
+              "failures": []
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "locale": "ru",
+          "expanded": false,
+          "menuOpen": true,
+          "directions": [
+            {
+              "direction": "Tab",
+              "expected": 26,
+              "traversed": 26,
+              "inspected": 26,
+              "failures": []
+            },
+            {
+              "direction": "Shift+Tab",
+              "expected": 26,
+              "traversed": 26,
+              "inspected": 26,
+              "failures": []
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "locale": "ru",
+          "expanded": true,
+          "menuOpen": true,
+          "directions": [
+            {
+              "direction": "Tab",
+              "expected": 26,
+              "traversed": 26,
+              "inspected": 26,
+              "failures": []
+            },
+            {
+              "direction": "Shift+Tab",
+              "expected": 26,
+              "traversed": 26,
+              "inspected": 26,
+              "failures": []
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "locale": "kk",
+          "expanded": false,
+          "menuOpen": true,
+          "directions": [
+            {
+              "direction": "Tab",
+              "expected": 26,
+              "traversed": 26,
+              "inspected": 26,
+              "failures": []
+            },
+            {
+              "direction": "Shift+Tab",
+              "expected": 26,
+              "traversed": 26,
+              "inspected": 26,
+              "failures": []
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "locale": "kk",
+          "expanded": true,
+          "menuOpen": true,
+          "directions": [
+            {
+              "direction": "Tab",
+              "expected": 26,
+              "traversed": 26,
+              "inspected": 26,
+              "failures": []
+            },
+            {
+              "direction": "Shift+Tab",
+              "expected": 26,
+              "traversed": 26,
+              "inspected": 26,
+              "failures": []
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "locale": "en",
+          "expanded": false,
+          "menuOpen": true,
+          "directions": [
+            {
+              "direction": "Tab",
+              "expected": 26,
+              "traversed": 26,
+              "inspected": 26,
+              "failures": []
+            },
+            {
+              "direction": "Shift+Tab",
+              "expected": 26,
+              "traversed": 26,
+              "inspected": 26,
+              "failures": []
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "locale": "en",
+          "expanded": true,
+          "menuOpen": true,
+          "directions": [
+            {
+              "direction": "Tab",
+              "expected": 26,
+              "traversed": 26,
+              "inspected": 26,
+              "failures": []
+            },
+            {
+              "direction": "Shift+Tab",
+              "expected": 26,
+              "traversed": 26,
+              "inspected": 26,
+              "failures": []
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "locale": "ru",
+          "expanded": false,
+          "menuOpen": true,
+          "directions": [
+            {
+              "direction": "Tab",
+              "expected": 26,
+              "traversed": 26,
+              "inspected": 26,
+              "failures": []
+            },
+            {
+              "direction": "Shift+Tab",
+              "expected": 26,
+              "traversed": 26,
+              "inspected": 26,
+              "failures": []
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "locale": "ru",
+          "expanded": true,
+          "menuOpen": true,
+          "directions": [
+            {
+              "direction": "Tab",
+              "expected": 26,
+              "traversed": 26,
+              "inspected": 26,
+              "failures": []
+            },
+            {
+              "direction": "Shift+Tab",
+              "expected": 26,
+              "traversed": 26,
+              "inspected": 26,
+              "failures": []
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "locale": "kk",
+          "expanded": false,
+          "menuOpen": true,
+          "directions": [
+            {
+              "direction": "Tab",
+              "expected": 26,
+              "traversed": 26,
+              "inspected": 26,
+              "failures": []
+            },
+            {
+              "direction": "Shift+Tab",
+              "expected": 26,
+              "traversed": 26,
+              "inspected": 26,
+              "failures": []
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "locale": "kk",
+          "expanded": true,
+          "menuOpen": true,
+          "directions": [
+            {
+              "direction": "Tab",
+              "expected": 26,
+              "traversed": 26,
+              "inspected": 26,
+              "failures": []
+            },
+            {
+              "direction": "Shift+Tab",
+              "expected": 26,
+              "traversed": 26,
+              "inspected": 26,
+              "failures": []
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "locale": "en",
+          "expanded": false,
+          "menuOpen": false,
+          "directions": [
+            {
+              "direction": "Tab",
+              "expected": 25,
+              "traversed": 25,
+              "inspected": 25,
+              "failures": []
+            },
+            {
+              "direction": "Shift+Tab",
+              "expected": 25,
+              "traversed": 25,
+              "inspected": 25,
+              "failures": []
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "locale": "en",
+          "expanded": true,
+          "menuOpen": false,
+          "directions": [
+            {
+              "direction": "Tab",
+              "expected": 25,
+              "traversed": 25,
+              "inspected": 25,
+              "failures": []
+            },
+            {
+              "direction": "Shift+Tab",
+              "expected": 25,
+              "traversed": 25,
+              "inspected": 25,
+              "failures": []
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "locale": "ru",
+          "expanded": false,
+          "menuOpen": false,
+          "directions": [
+            {
+              "direction": "Tab",
+              "expected": 25,
+              "traversed": 25,
+              "inspected": 25,
+              "failures": []
+            },
+            {
+              "direction": "Shift+Tab",
+              "expected": 25,
+              "traversed": 25,
+              "inspected": 25,
+              "failures": []
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "locale": "ru",
+          "expanded": true,
+          "menuOpen": false,
+          "directions": [
+            {
+              "direction": "Tab",
+              "expected": 25,
+              "traversed": 25,
+              "inspected": 25,
+              "failures": []
+            },
+            {
+              "direction": "Shift+Tab",
+              "expected": 25,
+              "traversed": 25,
+              "inspected": 25,
+              "failures": []
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "locale": "kk",
+          "expanded": false,
+          "menuOpen": false,
+          "directions": [
+            {
+              "direction": "Tab",
+              "expected": 25,
+              "traversed": 25,
+              "inspected": 25,
+              "failures": []
+            },
+            {
+              "direction": "Shift+Tab",
+              "expected": 25,
+              "traversed": 25,
+              "inspected": 25,
+              "failures": []
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "locale": "kk",
+          "expanded": true,
+          "menuOpen": false,
+          "directions": [
+            {
+              "direction": "Tab",
+              "expected": 25,
+              "traversed": 25,
+              "inspected": 25,
+              "failures": []
+            },
+            {
+              "direction": "Shift+Tab",
+              "expected": 25,
+              "traversed": 25,
+              "inspected": 25,
+              "failures": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "test_id": "T-43",
+      "ac_id": "AC-09",
+      "title": "Affected anchor alignment, locale/focus restoration, menu and history",
+      "result": "PASS",
+      "actual": [
+        {
+          "width": 375,
+          "anchors": [
+            {
+              "id": "intro",
+              "top": 168.09375,
+              "headerBottom": 78
+            },
+            {
+              "id": "education",
+              "top": 118.890625,
+              "headerBottom": 78
+            },
+            {
+              "id": "subjects",
+              "top": 94.40625,
+              "headerBottom": 78
+            },
+            {
+              "id": "activities",
+              "top": 94.265625,
+              "headerBottom": 78
+            },
+            {
+              "id": "projects",
+              "top": 94.234375,
+              "headerBottom": 78
+            },
+            {
+              "id": "plans",
+              "top": 119.171875,
+              "headerBottom": 78
+            },
+            {
+              "id": "contact",
+              "top": 299.515625,
+              "headerBottom": 78
+            },
+            {
+              "id": "privacy",
+              "top": 589.578125,
+              "headerBottom": 78
+            }
+          ],
+          "localeSectionAndFocus": true,
+          "openState": true,
+          "escapeFocus": true,
+          "backForwardFragments": true
+        },
+        {
+          "width": 768,
+          "anchors": [
+            {
+              "id": "intro",
+              "top": 218.859375,
+              "headerBottom": 88
+            },
+            {
+              "id": "education",
+              "top": 129.375,
+              "headerBottom": 88
+            },
+            {
+              "id": "subjects",
+              "top": 99.609375,
+              "headerBottom": 88
+            },
+            {
+              "id": "activities",
+              "top": 99.890625,
+              "headerBottom": 88
+            },
+            {
+              "id": "projects",
+              "top": 99.953125,
+              "headerBottom": 88
+            },
+            {
+              "id": "plans",
+              "top": 413.53125,
+              "headerBottom": 88
+            },
+            {
+              "id": "contact",
+              "top": 413.53125,
+              "headerBottom": 88
+            },
+            {
+              "id": "privacy",
+              "top": 772.125,
+              "headerBottom": 88
+            }
+          ],
+          "localeSectionAndFocus": true,
+          "openState": true,
+          "escapeFocus": true,
+          "backForwardFragments": true
+        },
+        {
+          "width": 1440,
+          "anchors": [
+            {
+              "id": "intro",
+              "top": 291.59375,
+              "headerBottom": 139.296875
+            },
+            {
+              "id": "education",
+              "top": 242.71875,
+              "headerBottom": 139.296875
+            },
+            {
+              "id": "subjects",
+              "top": 151.9375,
+              "headerBottom": 139.296875
+            },
+            {
+              "id": "activities",
+              "top": 151.703125,
+              "headerBottom": 139.296875
+            },
+            {
+              "id": "projects",
+              "top": 152.25,
+              "headerBottom": 139.296875
+            },
+            {
+              "id": "plans",
+              "top": 523.1875,
+              "headerBottom": 139.296875
+            },
+            {
+              "id": "contact",
+              "top": 523.1875,
+              "headerBottom": 139.296875
+            },
+            {
+              "id": "privacy",
+              "top": 826.734375,
+              "headerBottom": 139.296875
+            }
+          ],
+          "localeSectionAndFocus": true,
+          "openState": true,
+          "escapeFocus": true,
+          "backForwardFragments": true
+        }
+      ]
+    }
+  ],
+  "passed": 3,
+  "failed": 0
+}

@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-07T06:23:54.951Z",
+  "timezone": "Asia/Qyzylorda",
+  "nativeSmoothScrollingExplicitlyEnabled": true,
+  "browser": "158.0.8127.108",
+  "node": "v24.22.3",
+  "playwright": "1.62.1",
+  "results": [
+    {
+      "test_id": "T-23",
+      "ac_id": "",
+      "title": "Smooth user navigation, focus, locale retention and history",
+      "result": "PASS",
+      "actual": {
+        "start": 11,
+        "during": 85,
+        "end": 2406,
+        "focusAndSectionPreserved": true,
+        "backForwardFragmentsPreserved": true
+      }
+    },
+    {
+      "test_id": "T-24",
+      "ac_id": "",
+      "title": "Reduced-motion load/live change and progressive fallback",
+      "result": "PASS",
+      "actual": "Reduced motion skips and cancels reveals, disables transitions and uses immediate focus/anchor navigation. Missing animation APIs retain immediately readable content and language controls."
+    }
+  ],
+  "passed": 2,
+  "failed": 0
+}

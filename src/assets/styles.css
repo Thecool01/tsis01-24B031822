@@ -39,6 +39,8 @@ p { color: var(--muted); }
 svg { display: block; max-width: 100%; }
 section, article, div, details { min-width: 0; }
 section, main { scroll-margin-top: var(--header-offset); }
+/* Keep native keyboard focus clear of the measured sticky header; anchors retain one inset. */
+main :is(a, button, summary) { scroll-margin-top: var(--header-offset); scroll-margin-bottom: 12px; }
 .site-header, .portfolio-grid, .site-footer, .noscript-note { width: min(1280px, calc(100% - 64px)); margin-inline: auto; }
 
 /* A complete rounded frame prevents the old square background edge.

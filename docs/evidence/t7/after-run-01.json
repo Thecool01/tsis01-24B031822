@@ -1,0 +1,839 @@
+{
+  "date": "2026-12-07T06:19:19.736Z",
+  "timezone": "Asia/Qyzylorda",
+  "phase": "after",
+  "baseline": "2033909da76e27c00f2de7e02cbbf6ac7b22ba44",
+  "browser": "158.0.8127.108",
+  "node": "v24.22.3",
+  "playwright": "1.62.1",
+  "headless": true,
+  "originalReproduction": "Synthetic origin route serving current local source, matching original review; other checks use a loopback no-store HTTP server.",
+  "sourceHashes": {
+    "index.html": "8d7a43e0213c4f166627b1850516a69c3e98603526142cd0c285cf78619fae2c",
+    "assets/styles.css": "d99e64f8788f1aa1beab54e983e02da07ef1f0066370455273765ca4b1ab59fd",
+    "assets/main.js": "a77a230dd6df9a79ad1d6c0ac59dd952d2e22deded6dcfff9a968d1729d027fc",
+    "assets/navigation.js": "921009336cf6574b1bc5c89d10e5ef71a76848373df333d639f30b1a08681334",
+    "assets/localization.js": "03fd0ba852f2995fa35298a54485c296f2ca906199874b11e787d79ff0a45921",
+    "content/translations.js": "6d6c05c127e703bfa4e4f6415cbbbc109865d9fc9a62526325dca6c53ac26137"
+  },
+  "imageHashes": {
+    "graduation-480.webp": "4ed3eab3761ee759c1aab85cff142333827fe7e538cbaf7355f9dfea817e50d7",
+    "graduation-960.webp": "c669727f0608f3ec7c5f430edc222510d1c30f38978dec4ccd1569a069d17156",
+    "guitar-480.webp": "4383eeaef58b55524df57e42fdded8601492792ad65488c29a6e35a92f627c38",
+    "guitar-960.webp": "9cf73fb4cb0be1863a9385b316ec08272d0ae3186e5b146748618a3e9a47a29b",
+    "medals-480.webp": "47c1d4e5a9fc29343f5693df1d20e198348dead56df829b2645651f1a0c04baa",
+    "medals-960.webp": "ea00954ac6527a24a59f4a3896953109db99d2e77033ed49fd9f69d9f4bd38b8",
+    "portrait-480.webp": "87f7531130660d2ddbe711ad8ed559f15a07a36f9092c1c2b01bbbb138af56d1",
+    "portrait-960.webp": "7ac40dbf08c6db2e6a159513120335094472e1e31cbc22b574c9525cc60cf08a"
+  },
+  "results": [
+    {
+      "test_id": "T-41",
+      "ac_id": "AC-16",
+      "title": "Original F-01 reverse-keyboard reproduction",
+      "result": "PASS",
+      "actual": {
+        "procedure": "375x900 EN reduced motion; Menu -> Contact; Tab twice to LinkedIn; Shift+Tab seven times",
+        "state": {
+          "tag": "SUMMARY",
+          "id": "",
+          "category": "g2",
+          "text": "Databases1 subject",
+          "rect": {
+            "top": 94.265625,
+            "bottom": 177.765625,
+            "left": 17,
+            "right": 358
+          },
+          "header": {
+            "top": 8,
+            "bottom": 78,
+            "left": 16,
+            "right": 359
+          },
+          "inViewport": true,
+          "behindHeader": false,
+          "hitTests": [
+            true,
+            true,
+            true
+          ],
+          "outline": "solid",
+          "outlineWidth": 3,
+          "key": "SUMMARY|<summary aria-controls=\"courses-g2\"><h3 class=\"category-heading\">\n<span class=\"category-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 32 32\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"16\" cy=\"8\" rx=\"10\" ry=\"4\"></ellipse><path d=\"M6 8v16c0 5 20 5 20 0V8M6 16c0 5 20 5 20 0\"></path></svg></span><span class=\"category-caption\"><span class=\"category-title\" data-i18n=\"sections.subjects.groups.g2.title\">Databases</span><span class=\"category-count\" data-i18n=\"controls.categoryCounts.g2\">1 subject</span></span><span class=\"category-indicator\" aria-hidden=\"true\"></span>\n</h3></summary>",
+          "scrollY": 1548
+        },
+        "label": {
+          "top": 112.265625,
+          "bottom": 134.765625,
+          "hitHeader": false
+        }
+      }
+    },
+    {
+      "test_id": "T-45",
+      "ac_id": "AC-19",
+      "title": "Guitar sizes/source selection and physical pixel sufficiency",
+      "result": "PASS",
+      "actual": [
+        {
+          "width": 375,
+          "dpr": 1,
+          "renderedWidth": 84,
+          "sizes": "(max-width: 767px) 84px, (max-width: 1199px) 104px, 116px",
+          "source": "/assets/images/guitar-480.webp",
+          "fit": "fill",
+          "complete": true,
+          "expectedSlot": 84,
+          "bytes": 38540,
+          "physicalPixels": 480,
+          "pass": true
+        },
+        {
+          "width": 375,
+          "dpr": 2,
+          "renderedWidth": 84,
+          "sizes": "(max-width: 767px) 84px, (max-width: 1199px) 104px, 116px",
+          "source": "/assets/images/guitar-480.webp",
+          "fit": "fill",
+          "complete": true,
+          "expectedSlot": 84,
+          "bytes": 38540,
+          "physicalPixels": 480,
+          "pass": true
+        },
+        {
+          "width": 768,
+          "dpr": 1,
+          "renderedWidth": 104,
+          "sizes": "(max-width: 767px) 84px, (max-width: 1199px) 104px, 116px",
+          "source": "/assets/images/guitar-480.webp",
+          "fit": "fill",
+          "complete": true,
+          "expectedSlot": 104,
+          "bytes": 38540,
+          "physicalPixels": 480,
+          "pass": true
+        },
+        {
+          "width": 768,
+          "dpr": 2,
+          "renderedWidth": 104,
+          "sizes": "(max-width: 767px) 84px, (max-width: 1199px) 104px, 116px",
+          "source": "/assets/images/guitar-480.webp",
+          "fit": "fill",
+          "complete": true,
+          "expectedSlot": 104,
+          "bytes": 38540,
+          "physicalPixels": 480,
+          "pass": true
+        },
+        {
+          "width": 1440,
+          "dpr": 1,
+          "renderedWidth": 116,
+          "sizes": "(max-width: 767px) 84px, (max-width: 1199px) 104px, 116px",
+          "source": "/assets/images/guitar-480.webp",
+          "fit": "fill",
+          "complete": true,
+          "expectedSlot": 116,
+          "bytes": 38540,
+          "physicalPixels": 480,
+          "pass": true
+        },
+        {
+          "width": 1440,
+          "dpr": 2,
+          "renderedWidth": 116,
+          "sizes": "(max-width: 767px) 84px, (max-width: 1199px) 104px, 116px",
+          "source": "/assets/images/guitar-480.webp",
+          "fit": "fill",
+          "complete": true,
+          "expectedSlot": 116,
+          "bytes": 38540,
+          "physicalPixels": 480,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "test_id": "T-42",
+      "ac_id": "AC-16",
+      "title": "Forward/reverse keyboard visibility including sticky-header hit tests",
+      "result": "FAIL",
+      "actual": {
+        "message": "Every focused control must be in viewport, hit-test visible and clear of header",
+        "details": {
+          "width": 375,
+          "locale": "en",
+          "expanded": false,
+          "menuOpen": true,
+          "directions": [
+            {
+              "direction": "Tab",
+              "expected": 26,
+              "traversed": 26,
+              "inspected": 26,
+              "failures": [
+                {
+                  "tag": "A",
+                  "id": "",
+                  "category": null,
+                  "text": "Skip to content",
+                  "rect": {
+                    "top": 8,
+                    "bottom": 58.390625,
+                    "left": 8,
+                    "right": 139.390625
+                  },
+                  "header": {
+                    "top": 8,
+                    "bottom": 260.1875,
+                    "left": 16,
+                    "right": 359
+                  },
+                  "inViewport": true,
+                  "behindHeader": true,
+                  "hitTests": [
+                    true,
+                    true,
+                    true
+                  ],
+                  "outline": "solid",
+                  "outlineWidth": 3,
+                  "scrollY": 4846
+                }
+              ]
+            },
+            {
+              "direction": "Shift+Tab",
+              "expected": 26,
+              "traversed": 26,
+              "inspected": 26,
+              "failures": [
+                {
+                  "tag": "A",
+                  "id": "",
+                  "category": null,
+                  "text": "Skip to content",
+                  "rect": {
+                    "top": 8,
+                    "bottom": 58.390625,
+                    "left": 8,
+                    "right": 139.390625
+                  },
+                  "header": {
+                    "top": 8,
+                    "bottom": 260.1875,
+                    "left": 16,
+                    "right": 359
+                  },
+                  "inViewport": true,
+                  "behindHeader": true,
+                  "hitTests": [
+                    true,
+                    true,
+                    true
+                  ],
+                  "outline": "solid",
+                  "outlineWidth": 3,
+                  "scrollY": 0
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "test_id": "T-43",
+      "ac_id": "AC-09",
+      "title": "Affected anchor alignment, locale/focus restoration, menu and history",
+      "result": "FAIL",
+      "actual": {
+        "message": "{\"width\":375,\"locale\":\"ru\",\"before\":94.40625,\"after\":596.125}",
+        "details": null
+      }
+    },
+    {
+      "test_id": "T-46",
+      "ac_id": "AC-19",
+      "title": "Empty-cache DPR1/DPR2 authored performance and runtime checks",
+      "result": "PASS",
+      "actual": [
+        {
+          "width": 375,
+          "dpr": 1,
+          "initial": {
+            "requests": 8,
+            "decodedBytes": 142759,
+            "resources": [
+              {
+                "path": "/",
+                "bytes": 26878
+              },
+              {
+                "path": "/assets/styles.css",
+                "bytes": 22193
+              },
+              {
+                "path": "/assets/main.js",
+                "bytes": 1784
+              },
+              {
+                "path": "/assets/images/portrait-480.webp",
+                "bytes": 11514
+              },
+              {
+                "path": "/assets/images/graduation-480.webp",
+                "bytes": 25894
+              },
+              {
+                "path": "/assets/navigation.js",
+                "bytes": 4200
+              },
+              {
+                "path": "/assets/localization.js",
+                "bytes": 4222
+              },
+              {
+                "path": "/content/translations.js",
+                "bytes": 46074
+              }
+            ]
+          },
+          "allSections": {
+            "requests": 10,
+            "decodedBytes": 219861,
+            "resources": [
+              {
+                "path": "/",
+                "bytes": 26878
+              },
+              {
+                "path": "/assets/styles.css",
+                "bytes": 22193
+              },
+              {
+                "path": "/assets/main.js",
+                "bytes": 1784
+              },
+              {
+                "path": "/assets/images/portrait-480.webp",
+                "bytes": 11514
+              },
+              {
+                "path": "/assets/images/graduation-480.webp",
+                "bytes": 25894
+              },
+              {
+                "path": "/assets/navigation.js",
+                "bytes": 4200
+              },
+              {
+                "path": "/assets/localization.js",
+                "bytes": 4222
+              },
+              {
+                "path": "/content/translations.js",
+                "bytes": 46074
+              },
+              {
+                "path": "/assets/images/guitar-480.webp",
+                "bytes": 38540
+              },
+              {
+                "path": "/assets/images/medals-480.webp",
+                "bytes": 38562
+              }
+            ]
+          },
+          "errors": [],
+          "failed": [],
+          "overflow": false
+        },
+        {
+          "width": 375,
+          "dpr": 2,
+          "initial": {
+            "requests": 8,
+            "decodedBytes": 206801,
+            "resources": [
+              {
+                "path": "/",
+                "bytes": 26878
+              },
+              {
+                "path": "/assets/styles.css",
+                "bytes": 22193
+              },
+              {
+                "path": "/assets/main.js",
+                "bytes": 1784
+              },
+              {
+                "path": "/assets/images/portrait-960.webp",
+                "bytes": 29590
+              },
+              {
+                "path": "/assets/images/graduation-960.webp",
+                "bytes": 71860
+              },
+              {
+                "path": "/assets/navigation.js",
+                "bytes": 4200
+              },
+              {
+                "path": "/assets/localization.js",
+                "bytes": 4222
+              },
+              {
+                "path": "/content/translations.js",
+                "bytes": 46074
+              }
+            ]
+          },
+          "allSections": {
+            "requests": 10,
+            "decodedBytes": 390555,
+            "resources": [
+              {
+                "path": "/",
+                "bytes": 26878
+              },
+              {
+                "path": "/assets/styles.css",
+                "bytes": 22193
+              },
+              {
+                "path": "/assets/main.js",
+                "bytes": 1784
+              },
+              {
+                "path": "/assets/images/portrait-960.webp",
+                "bytes": 29590
+              },
+              {
+                "path": "/assets/images/graduation-960.webp",
+                "bytes": 71860
+              },
+              {
+                "path": "/assets/navigation.js",
+                "bytes": 4200
+              },
+              {
+                "path": "/assets/localization.js",
+                "bytes": 4222
+              },
+              {
+                "path": "/content/translations.js",
+                "bytes": 46074
+              },
+              {
+                "path": "/assets/images/guitar-480.webp",
+                "bytes": 38540
+              },
+              {
+                "path": "/assets/images/medals-960.webp",
+                "bytes": 145214
+              }
+            ]
+          },
+          "errors": [],
+          "failed": [],
+          "overflow": false
+        },
+        {
+          "width": 768,
+          "dpr": 1,
+          "initial": {
+            "requests": 9,
+            "decodedBytes": 181299,
+            "resources": [
+              {
+                "path": "/",
+                "bytes": 26878
+              },
+              {
+                "path": "/assets/styles.css",
+                "bytes": 22193
+              },
+              {
+                "path": "/assets/main.js",
+                "bytes": 1784
+              },
+              {
+                "path": "/assets/images/portrait-480.webp",
+                "bytes": 11514
+              },
+              {
+                "path": "/assets/images/graduation-480.webp",
+                "bytes": 25894
+              },
+              {
+                "path": "/assets/images/guitar-480.webp",
+                "bytes": 38540
+              },
+              {
+                "path": "/assets/navigation.js",
+                "bytes": 4200
+              },
+              {
+                "path": "/assets/localization.js",
+                "bytes": 4222
+              },
+              {
+                "path": "/content/translations.js",
+                "bytes": 46074
+              }
+            ]
+          },
+          "allSections": {
+            "requests": 10,
+            "decodedBytes": 219861,
+            "resources": [
+              {
+                "path": "/",
+                "bytes": 26878
+              },
+              {
+                "path": "/assets/styles.css",
+                "bytes": 22193
+              },
+              {
+                "path": "/assets/main.js",
+                "bytes": 1784
+              },
+              {
+                "path": "/assets/images/portrait-480.webp",
+                "bytes": 11514
+              },
+              {
+                "path": "/assets/images/graduation-480.webp",
+                "bytes": 25894
+              },
+              {
+                "path": "/assets/images/guitar-480.webp",
+                "bytes": 38540
+              },
+              {
+                "path": "/assets/navigation.js",
+                "bytes": 4200
+              },
+              {
+                "path": "/assets/localization.js",
+                "bytes": 4222
+              },
+              {
+                "path": "/content/translations.js",
+                "bytes": 46074
+              },
+              {
+                "path": "/assets/images/medals-480.webp",
+                "bytes": 38562
+              }
+            ]
+          },
+          "errors": [],
+          "failed": [],
+          "overflow": false
+        },
+        {
+          "width": 768,
+          "dpr": 2,
+          "initial": {
+            "requests": 9,
+            "decodedBytes": 245341,
+            "resources": [
+              {
+                "path": "/",
+                "bytes": 26878
+              },
+              {
+                "path": "/assets/styles.css",
+                "bytes": 22193
+              },
+              {
+                "path": "/assets/main.js",
+                "bytes": 1784
+              },
+              {
+                "path": "/assets/images/portrait-960.webp",
+                "bytes": 29590
+              },
+              {
+                "path": "/assets/images/graduation-960.webp",
+                "bytes": 71860
+              },
+              {
+                "path": "/assets/images/guitar-480.webp",
+                "bytes": 38540
+              },
+              {
+                "path": "/assets/navigation.js",
+                "bytes": 4200
+              },
+              {
+                "path": "/assets/localization.js",
+                "bytes": 4222
+              },
+              {
+                "path": "/content/translations.js",
+                "bytes": 46074
+              }
+            ]
+          },
+          "allSections": {
+            "requests": 10,
+            "decodedBytes": 390555,
+            "resources": [
+              {
+                "path": "/",
+                "bytes": 26878
+              },
+              {
+                "path": "/assets/styles.css",
+                "bytes": 22193
+              },
+              {
+                "path": "/assets/main.js",
+                "bytes": 1784
+              },
+              {
+                "path": "/assets/images/portrait-960.webp",
+                "bytes": 29590
+              },
+              {
+                "path": "/assets/images/graduation-960.webp",
+                "bytes": 71860
+              },
+              {
+                "path": "/assets/images/guitar-480.webp",
+                "bytes": 38540
+              },
+              {
+                "path": "/assets/navigation.js",
+                "bytes": 4200
+              },
+              {
+                "path": "/assets/localization.js",
+                "bytes": 4222
+              },
+              {
+                "path": "/content/translations.js",
+                "bytes": 46074
+              },
+              {
+                "path": "/assets/images/medals-960.webp",
+                "bytes": 145214
+              }
+            ]
+          },
+          "errors": [],
+          "failed": [],
+          "overflow": false
+        },
+        {
+          "width": 1440,
+          "dpr": 1,
+          "initial": {
+            "requests": 10,
+            "decodedBytes": 219861,
+            "resources": [
+              {
+                "path": "/",
+                "bytes": 26878
+              },
+              {
+                "path": "/assets/styles.css",
+                "bytes": 22193
+              },
+              {
+                "path": "/assets/main.js",
+                "bytes": 1784
+              },
+              {
+                "path": "/assets/images/portrait-480.webp",
+                "bytes": 11514
+              },
+              {
+                "path": "/assets/navigation.js",
+                "bytes": 4200
+              },
+              {
+                "path": "/assets/images/graduation-480.webp",
+                "bytes": 25894
+              },
+              {
+                "path": "/assets/images/guitar-480.webp",
+                "bytes": 38540
+              },
+              {
+                "path": "/assets/images/medals-480.webp",
+                "bytes": 38562
+              },
+              {
+                "path": "/assets/localization.js",
+                "bytes": 4222
+              },
+              {
+                "path": "/content/translations.js",
+                "bytes": 46074
+              }
+            ]
+          },
+          "allSections": {
+            "requests": 10,
+            "decodedBytes": 219861,
+            "resources": [
+              {
+                "path": "/",
+                "bytes": 26878
+              },
+              {
+                "path": "/assets/styles.css",
+                "bytes": 22193
+              },
+              {
+                "path": "/assets/main.js",
+                "bytes": 1784
+              },
+              {
+                "path": "/assets/images/portrait-480.webp",
+                "bytes": 11514
+              },
+              {
+                "path": "/assets/navigation.js",
+                "bytes": 4200
+              },
+              {
+                "path": "/assets/images/graduation-480.webp",
+                "bytes": 25894
+              },
+              {
+                "path": "/assets/images/guitar-480.webp",
+                "bytes": 38540
+              },
+              {
+                "path": "/assets/images/medals-480.webp",
+                "bytes": 38562
+              },
+              {
+                "path": "/assets/localization.js",
+                "bytes": 4222
+              },
+              {
+                "path": "/content/translations.js",
+                "bytes": 46074
+              }
+            ]
+          },
+          "errors": [],
+          "failed": [],
+          "overflow": false
+        },
+        {
+          "width": 1440,
+          "dpr": 2,
+          "initial": {
+            "requests": 10,
+            "decodedBytes": 390555,
+            "resources": [
+              {
+                "path": "/",
+                "bytes": 26878
+              },
+              {
+                "path": "/assets/styles.css",
+                "bytes": 22193
+              },
+              {
+                "path": "/assets/main.js",
+                "bytes": 1784
+              },
+              {
+                "path": "/assets/images/portrait-960.webp",
+                "bytes": 29590
+              },
+              {
+                "path": "/assets/images/graduation-960.webp",
+                "bytes": 71860
+              },
+              {
+                "path": "/assets/images/guitar-480.webp",
+                "bytes": 38540
+              },
+              {
+                "path": "/assets/images/medals-960.webp",
+                "bytes": 145214
+              },
+              {
+                "path": "/assets/navigation.js",
+                "bytes": 4200
+              },
+              {
+                "path": "/assets/localization.js",
+                "bytes": 4222
+              },
+              {
+                "path": "/content/translations.js",
+                "bytes": 46074
+              }
+            ]
+          },
+          "allSections": {
+            "requests": 10,
+            "decodedBytes": 390555,
+            "resources": [
+              {
+                "path": "/",
+                "bytes": 26878
+              },
+              {
+                "path": "/assets/styles.css",
+                "bytes": 22193
+              },
+              {
+                "path": "/assets/main.js",
+                "bytes": 1784
+              },
+              {
+                "path": "/assets/images/portrait-960.webp",
+                "bytes": 29590
+              },
+              {
+                "path": "/assets/images/graduation-960.webp",
+                "bytes": 71860
+              },
+              {
+                "path": "/assets/images/guitar-480.webp",
+                "bytes": 38540
+              },
+              {
+                "path": "/assets/images/medals-960.webp",
+                "bytes": 145214
+              },
+              {
+                "path": "/assets/navigation.js",
+                "bytes": 4200
+              },
+              {
+                "path": "/assets/localization.js",
+                "bytes": 4222
+              },
+              {
+                "path": "/content/translations.js",
+                "bytes": 46074
+              }
+            ]
+          },
+          "errors": [],
+          "failed": [],
+          "overflow": false
+        }
+      ]
+    }
+  ],
+  "passed": 3,
+  "failed": 2
+}

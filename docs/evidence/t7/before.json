@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-07T06:18:30.798Z",
+  "timezone": "Asia/Qyzylorda",
+  "phase": "before",
+  "baseline": "2033909da76e27c00f2de7e02cbbf6ac7b22ba44",
+  "browser": "158.0.8127.108",
+  "node": "v24.22.3",
+  "playwright": "1.62.1",
+  "headless": true,
+  "originalReproduction": "Synthetic origin route serving current local source, matching original review; other checks use a loopback no-store HTTP server.",
+  "sourceHashes": {
+    "index.html": "4552e89e1c010c75684cf02eea21237484cb6c7eb4119812a64fee1f916c68bd",
+    "assets/styles.css": "8dd94970895447792c3a6f0e69b2553a4ae5646e03e5e8dc195e9ffaf39b3eb1",
+    "assets/main.js": "78ff7f9b1892ef82cb056370943f41e2e2d9247d56917117feb5cffde32e00fc",
+    "assets/navigation.js": "921009336cf6574b1bc5c89d10e5ef71a76848373df333d639f30b1a08681334",
+    "assets/localization.js": "bedf6822f13d3a1457445b8f82c6a0bb17468994519e066d28e9762d77006fef",
+    "content/translations.js": "6d6c05c127e703bfa4e4f6415cbbbc109865d9fc9a62526325dca6c53ac26137"
+  },
+  "imageHashes": {
+    "graduation-480.webp": "4ed3eab3761ee759c1aab85cff142333827fe7e538cbaf7355f9dfea817e50d7",
+    "graduation-960.webp": "c669727f0608f3ec7c5f430edc222510d1c30f38978dec4ccd1569a069d17156",
+    "guitar-480.webp": "4383eeaef58b55524df57e42fdded8601492792ad65488c29a6e35a92f627c38",
+    "guitar-960.webp": "9cf73fb4cb0be1863a9385b316ec08272d0ae3186e5b146748618a3e9a47a29b",
+    "medals-480.webp": "47c1d4e5a9fc29343f5693df1d20e198348dead56df829b2645651f1a0c04baa",
+    "medals-960.webp": "ea00954ac6527a24a59f4a3896953109db99d2e77033ed49fd9f69d9f4bd38b8",
+    "portrait-480.webp": "87f7531130660d2ddbe711ad8ed559f15a07a36f9092c1c2b01bbbb138af56d1",
+    "portrait-960.webp": "7ac40dbf08c6db2e6a159513120335094472e1e31cbc22b574c9525cc60cf08a"
+  },
+  "results": [
+    {
+      "test_id": "T-41",
+      "ac_id": "AC-16",
+      "title": "Original F-01 reverse-keyboard reproduction",
+      "result": "FAIL",
+      "actual": {
+        "message": "Focused Databases control/label must be visible and unobscured",
+        "details": {
+          "procedure": "375x900 EN reduced motion; Menu -> Contact; Tab twice to LinkedIn; Shift+Tab seven times",
+          "state": {
+            "tag": "SUMMARY",
+            "id": "",
+            "category": "g2",
+            "text": "Databases1 subject",
+            "rect": {
+              "top": 0.265625,
+              "bottom": 83.765625,
+              "left": 17,
+              "right": 358
+            },
+            "header": {
+              "top": 8,
+              "bottom": 78,
+              "left": 16,
+              "right": 359
+            },
+            "inViewport": true,
+            "behindHeader": true,
+            "hitTests": [
+              false,
+              false,
+              false
+            ],
+            "outline": "solid",
+            "outlineWidth": 3,
+            "key": "SUMMARY|<summary aria-controls=\"courses-g2\"><h3 class=\"category-heading\">\n<span class=\"category-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 32 32\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"16\" cy=\"8\" rx=\"10\" ry=\"4\"></ellipse><path d=\"M6 8v16c0 5 20 5 20 0V8M6 16c0 5 20 5 20 0\"></path></svg></span><span class=\"category-caption\"><span class=\"category-title\" data-i18n=\"sections.subjects.groups.g2.title\">Databases</span><span class=\"category-count\" data-i18n=\"controls.categoryCounts.g2\">1 subject</span></span><span class=\"category-indicator\" aria-hidden=\"true\"></span>\n</h3></summary>",
+            "scrollY": 1642
+          },
+          "label": {
+            "top": 18.265625,
+            "bottom": 40.765625,
+            "hitHeader": true
+          }
+        }
+      }
+    },
+    {
+      "test_id": "T-45",
+      "ac_id": "AC-19",
+      "title": "Guitar sizes/source selection and physical pixel sufficiency",
+      "result": "FAIL",
+      "actual": {
+        "message": "Existing 480px guitar must cover actual display/DPR without unnecessarily selecting 960px",
+        "details": [
+          {
+            "width": 375,
+            "dpr": 1,
+            "renderedWidth": 84,
+            "sizes": "(max-width: 767px) 100vw, 480px",
+            "source": "/assets/images/guitar-480.webp",
+            "fit": "fill",
+            "complete": true,
+            "expectedSlot": 84,
+            "bytes": 38540,
+            "physicalPixels": 480,
+            "pass": true
+          },
+          {
+            "width": 375,
+            "dpr": 2,
+            "renderedWidth": 84,
+            "sizes": "(max-width: 767px) 100vw, 480px",
+            "source": "/assets/images/guitar-960.webp",
+            "fit": "fill",
+            "complete": true,
+            "expectedSlot": 84,
+            "bytes": 108930,
+            "physicalPixels": 960,
+            "pass": false
+          },
+          {
+            "width": 768,
+            "dpr": 1,
+            "renderedWidth": 104,
+            "sizes": "(max-width: 767px) 100vw, 480px",
+            "source": "/assets/images/guitar-480.webp",
+            "fit": "fill",
+            "complete": true,
+            "expectedSlot": 104,
+            "bytes": 38540,
+            "physicalPixels": 480,
+            "pass": true
+          },
+          {
+            "width": 768,
+            "dpr": 2,
+            "renderedWidth": 104,
+            "sizes": "(max-width: 767px) 100vw, 480px",
+            "source": "/assets/images/guitar-960.webp",
+            "fit": "fill",
+            "complete": true,
+            "expectedSlot": 104,
+            "bytes": 108930,
+            "physicalPixels": 960,
+            "pass": false
+          },
+          {
+            "width": 1440,
+            "dpr": 1,
+            "renderedWidth": 116,
+            "sizes": "(max-width: 767px) 100vw, 480px",
+            "source": "/assets/images/guitar-480.webp",
+            "fit": "fill",
+            "complete": true,
+            "expectedSlot": 116,
+            "bytes": 38540,
+            "physicalPixels": 480,
+            "pass": true
+          },
+          {
+            "width": 1440,
+            "dpr": 2,
+            "renderedWidth": 116,
+            "sizes": "(max-width: 767px) 100vw, 480px",
+            "source": "/assets/images/guitar-960.webp",
+            "fit": "fill",
+            "complete": true,
+            "expectedSlot": 116,
+            "bytes": 108930,
+            "physicalPixels": 960,
+            "pass": false
+          }
+        ]
+      }
+    }
+  ],
+  "passed": 0,
+  "failed": 2
+}

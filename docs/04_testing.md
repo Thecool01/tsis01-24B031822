@@ -111,3 +111,39 @@ After separately authorized deployment, record real URL/date/timezone/candidate 
 Reusable scripts, exact request, environments, original failed attempts and results: `docs/evidence/t6/`. Exactly two new screenshots, desktop-final.png/full desktop and mobile-final.png/first viewport, inspected for readable copy/cards/photos. Old prompts/first output/all T1–T5 evidence, requirements, diagrams, Word reports and AI exchanges remain unchanged.
 
 Pending: public HTTPS/AC-18 and hosted repeats in Task #08; human KK/RU/EN review; external profile availability; broader Firefox automation/Safari/device/DPR/zoom/assistive technology coverage; broader security/remote recovery and teacher checkpoints. The separate historical headless native-smoothing limitation remains scoped to that environment. No website tests were rerun in Phase 2; no source-code correction, new screenshot or participant retest was performed.
+
+## Task #07 focused follow-up — 7 December 2026
+
+Reviewed baseline `2033909da76e27c00f2de7e02cbbf6ac7b22ba44`; subsequent student approval authorizes focused F-01/F-03 corrections and working records only. Official T7 review/decisions are in 05_ai_review.md. Requirements, earlier executions and all T1–T6 evidence are unchanged. The 45 T6 rows above retain their historical scope: the earlier T-16 checked forward traversal/outline geometry, not the stronger header-occlusion assertions introduced here.
+
+### Conflicting observations and before results
+
+The student reports no sticky-header overlap during their manual procedure. Browser/viewport/settings/recording were not supplied, so the agent does not claim student reproduction or independent verification of the correction. Before editing source, the agent reconfirmed the original Chrome158.0.8127.108/headless/375×900/DPR1/EN/reduced-motion conditions: Menu → Contact → Tab twice to LinkedIn → Shift+Tab seven times. Databases label y18.27–40.77 was covered by the header y8–78, and all three control hit tests failed. This is a reproducible scoped observation alongside the student's different observation, not a universal-browser claim. T-41 FAIL is preserved in evidence/t7/before.json.
+
+The same before run records T-45 FAIL for image-slot efficiency: guitar declared100vw/480px but rendered84/104/116px at375/768/1440. AtDPR2 it selected108930-byte960px instead of sufficient38540-byte480px. This was not a demonstrated performance-budget failure.
+
+### Corrections and retained intermediate failures
+
+Final CSS adds measured top scroll clearance and12px bottom clearance only to links/buttons/summaries inside main, preserving original section/main anchor margins and all navigation/localization/history logic. Guitar sizes now matches84/104/116px; no images or visible layout dimensions changed. All five CSS/JS query versions consistently advance to t7-20261207.
+
+Intermediate after-run-01.json is retained: T-41/T-45/T-46 passed, T-42 failed on a harness assumption and T-43 exposed a real regression in the first attempted root scroll-padding correction. The harness now distinguishes a higher-layer skip link from actual header occlusion by hit testing; the root inset was removed in favor of scoped content-control margins. The intermediate locale shift is not misrepresented as a baseline defect.
+
+### Final focused results
+
+| Test | Executed scope | Final result / evidence |
+| --- | --- | --- |
+| T-41 / AC-16 | Exact original closed-menu reverse-keyboard procedure | PASS; t7/after-run-02.json |
+| T-42 / AC-16 |18 width/locale/category-state cases;36 forward/reverse traversals;924 focused-control observations;viewport containment,header intersection,three hit tests,outline;menu open at375/768 | PASS; t7/after-run-02.json |
+| T-43 / AC-09 | Eight anchors at all three widths;locale section/focus and open-state restoration;menu Escape focus;Back/Forward fragments | PASS; t7/after-run-02.json |
+| T-45 / AC-19 | Actual84/104/116px guitar slots;DPR1/2 select existing480px;adequate physical pixel resolution | PASS; t7/after-run-01.json;final source reconfirmed by T-46 |
+| T-46 / AC-19 | Fresh empty-cache contexts at375/768/1440 × DPR1/2;initial and all-image decoded network budgets;guitar selection;overflow and normal errors | PASS; t7/after-run-03.json |
+| T-23 / AC-09 | Only affected existing native smooth/focus/locale/history case, adapted import queries | PASS with --enable-smooth-scrolling; t7/reused-t6/affected-results.json |
+| T-24 / extra | Only affected existing reduced-motion load/live change/navigation/transition/API fallback case | PASS; t7/reused-t6/affected-results.json |
+
+Chrome158.0.8127.108, Playwright1.62.1, Node24.22.3, existing Python3.12.16, Windows. Other T6 regression/content/security suites were not rerun. No screenshots were generated. Original F-01 reproduction uses in-memory routes matching the review; other new cases use a self-contained loopback no-store HTTP server. A separate loopback preview serves only the two selected T6 cases. See t7/VALIDATION.md for commands/exits and actual source/image hashes.
+
+Final initial loads vary8–10requests. After all images:10requests/219983decoded bytes atDPR1;10/390677 atDPR2, below unchanged10request/1048576byte budgets. The226-byte DPR1 increase over T6 is authored source text; the DPR2 guitar saves70390image bytes relative to its former960px selection. Existing480px guitar covers the maximum232px DPR2 requirement without asset regeneration or changed rendering dimensions. This establishes pixel sufficiency, not subjective student visual acceptance or hosted behavior.
+
+CSV now has58execution rows:49PASS and9retainedFAIL,45distinct test IDs with latest45PASS under their stated conditions. The13new execution rows include before failures, intermediate failures/passes and final affected-case reruns. All20AC remain referenced. No earlier PASS was overwritten or silently promoted to stronger coverage. F-02 is an acknowledged evidence limitation, not an executed website test; the unchanged empty Exchange#01 is excluded from the nine substantive records.
+
+AC-15 retains supplied T6 manual evidence; no new participant result or student retest of this fix is claimed. **AC-18/hosted HTTPS remains PENDING until Task #08**. The affected native interpolation check uses an explicit Chrome flag and does not resolve historical default-headless settings. Human linguistic review, broader devices/zoom/screen readers/engines, comprehensive security, external-profile availability and actual hosted resources/storage/performance remain unverified. Source syntax and final record/diff integrity are recorded in t7/integrity.json. No Word/AI-exchange update, commit/push/tag/deploy or Task #08 is authorized. Stop for student review.
