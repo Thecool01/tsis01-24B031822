@@ -1,4 +1,4 @@
-import { translations } from '../content/translations.js?v=t5-20261207';
+import { translations } from '../content/translations.js?v=t6-20261207';
 const locales = ['kk', 'ru', 'en'];
 function flatten(value, prefix = '', result = {}) {
   if (!value || typeof value !== 'object' || Array.isArray(value)) throw new Error('Invalid locale object');

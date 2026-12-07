@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-07",
+  "test_id": "T-08",
+  "ac_id": "AC-08",
+  "result": "FAIL",
+  "stage": "before correction",
+  "expected": "Privacy statement explicitly describes no collection, analytics/tracking or browser persistence.",
+  "actual": "All three existing statements describe selected public content and external profile policies, but omit the explicit data-handling statement.",
+  "observedCopy": {
+    "kk": "Бұл портфолиода өзім туралы жалпыға жариялауға арналған таңдаулы ақпаратпен ғана бөлісемін. Кәсіби байланыс үшін GitHub және LinkedIn сілтемелерін пайдаланыңыз. Бұл сыртқы платформалардың өз құпиялық ережелері бар.",
+    "ru": "В этом портфолио я делюсь только выбранной информацией о себе, предназначенной для открытой публикации. Для профессионального общения используйте ссылки на GitHub и LinkedIn. На этих внешних платформах действуют собственные правила конфиденциальности.",
+    "en": "In this portfolio, I share only selected information about myself intended for public viewing. For professional contact, use the GitHub and LinkedIn links. These external platforms apply their own privacy policies."
+  }
+}

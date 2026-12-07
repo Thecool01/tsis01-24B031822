@@ -37,11 +37,12 @@ export function initNavigation() {
       requestAnimationFrame(() => {
         const focus = target.querySelector('h1, h2') || target;
         focus.focus({ preventScroll: true });
-        target.scrollIntoView({ behavior: 'instant', block: 'start' });
+        target.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'start' });
       });
     });
   }
   function captureSection() {
+    scrollTo({ top: scrollY, left: scrollX, behavior: 'instant' });
     const line = header.getBoundingClientRect().bottom + 28;
     const visible = sections.filter(s => { const r = s.getBoundingClientRect(); return r.bottom > line && r.top < innerHeight; });
     const focused = document.activeElement.closest('main > section');

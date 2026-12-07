@@ -231,9 +231,9 @@ These are intentions, not current job titles, qualifications, employment or cert
 
 | Language | Copy |
 | --- | --- |
-| kk | Бұл портфолиода өзім туралы жалпыға жариялауға арналған таңдаулы ақпаратпен ғана бөлісемін. Кәсіби байланыс үшін GitHub және LinkedIn сілтемелерін пайдаланыңыз. Бұл сыртқы платформалардың өз құпиялық ережелері бар. |
-| ru | В этом портфолио я делюсь только выбранной информацией о себе, предназначенной для открытой публикации. Для профессионального общения используйте ссылки на GitHub и LinkedIn. На этих внешних платформах действуют собственные правила конфиденциальности. |
-| en | In this portfolio, I share only selected information about myself intended for public viewing. For professional contact, use the GitHub and LinkedIn links. These external platforms apply their own privacy policies. |
+| kk | Бұл портфолиода өзім туралы жалпыға жариялауға арналған таңдаулы ақпаратпен ғана бөлісемін. Кәсіби байланыс үшін GitHub және LinkedIn сілтемелерін пайдаланыңыз. Бұл сыртқы платформалардың өз құпиялық ережелері бар. Бұл сайтта дерек жинау нысандары, аналитика, бақылау, cookie файлдары немесе браузерде дерек сақтау қолданылмайды. |
+| ru | В этом портфолио я делюсь только выбранной информацией о себе, предназначенной для открытой публикации. Для профессионального общения используйте ссылки на GitHub и LinkedIn. На этих внешних платформах действуют собственные правила конфиденциальности. На этом сайте нет форм сбора данных, аналитики, отслеживания, файлов cookie или хранения данных в браузере. |
+| en | In this portfolio, I share only selected information about myself intended for public viewing. For professional contact, use the GitHub and LinkedIn links. These external platforms apply their own privacy policies. This site uses no collection forms, analytics, tracking, cookies or browser storage. |
 
 Working note, not public copy: no form, analytics, tracking, cookies or browser persistence is planned. These controls have not been implemented or tested. Before launch, review the deployed site's actual requests, storage, external resources and hosting behavior, then make the privacy statement accurate, including any relevant host behavior. Do not publish a verified-no-tracking or absolute security claim based only on this plan. Any expansion of data collection requires human scope approval and revised disclosures.
 
@@ -373,3 +373,14 @@ The student explicitly confirmed “I own them or have publication permission”
 | project-nfc.jpg | Private original; public copy omitted | Classroom certificate scene, identifiable others and document; no confirmed NFC demonstration depiction. |
 
 All derivatives are local, stripped of EXIF/XMP/IPTC metadata and served with localized alt/captions, explicit dimensions and responsive source candidates. Below-fold images use native lazy loading. See `docs/evidence/t5/` for actual validation, asset metadata and remaining limits. The five earlier risk categories remain applicable: oversharing is mitigated by face/document omission and metadata removal; copyright by student-confirmed permission with no invented license; false claims by exact supplied totals/NFC scope; bias by parallel factual wording and localized alternatives pending human review; account security by no credentials/collection, private originals kept ignored and only approved profile links. Actual responsive/keyboard checks also address accessibility. Human translation review, other-person consent, independent credential verification and deployed checks remain pending or outside scope.
+
+## Task #06 — synchronized public content (7 December 2026)
+
+The student provisionally accepts the Task #05 layout/content and now explicitly corrects birthplace to **Kaskelen, Kazakhstan**, where he still lives. Age 19 is as supplied, not automatically calculated; no birth date/year or precise address is inferred. All five requested artists are factual music preferences only; no artist assets or endorsement are used. The current runtime and English fallback use the following additional copy. Human linguistic review remains pending.
+
+| Key | kk | ru | en |
+| --- | --- | --- | --- |
+| sections.intro.profile | Мен 19 жастамын. Қазақстанның Қаскелең қаласында дүниеге келдім және әлі де осында тұрамын. | Мне 19 лет. Я родился в Каскелене, Казахстан, и до сих пор живу здесь. | I am 19, was born in Kaskelen, Kazakhstan, and still live there. |
+| sections.activities.music | Музыка — маңызды қызығушылығым; оқу не жұмыс кезінде жиі тыңдаймын. Рок пен хип-хопты, әсіресе ағылшын тіліндегі музыканы ұнатамын: Twenty One Pilots, Linkin Park, Kendrick Lamar, Jay-Z және Travis Scott. | Музыка — важное увлечение, часто сопровождающее мою учёбу или работу. Люблю рок и хип-хоп, особенно англоязычную музыку: Twenty One Pilots, Linkin Park, Kendrick Lamar, Jay-Z и Travis Scott. | Music is an important hobby and often accompanies my study or work. I enjoy rock and hip-hop, especially English-language music: Twenty One Pilots, Linkin Park, Kendrick Lamar, Jay-Z and Travis Scott. |
+
+Public classification: age as supplied, birth country/city, residence city and music preferences are student-authorized public facts. Exact birth date, home address, private contacts, credentials and omitted group photographs remain private/omitted. The existing medal totals, NFC scope, photo rights/crops and all twenty subject records remain unchanged. The privacy paragraph above is synchronized with the actual no-form/no-tracking/no-persistence implementation; hosted behavior still needs verification.

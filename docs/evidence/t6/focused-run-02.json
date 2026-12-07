@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-07T05:18:28.225Z",
+  "timezone": "Asia/Qyzylorda",
+  "browser": "158.0.8127.108",
+  "node": "v24.22.3",
+  "playwright": "1.62.1",
+  "results": [
+    {
+      "test_id": "T-21",
+      "ac_id": "",
+      "title": "Noticeable scroll reveal timing, movement and stagger",
+      "result": "PASS",
+      "actual": {
+        "recordedReveals": [
+          {
+            "className": "card hero",
+            "frames": [
+              {
+                "opacity": 0.65,
+                "transform": "translateY(28px)"
+              },
+              {
+                "opacity": 1,
+                "transform": "translateY(0)"
+              }
+            ],
+            "options": {
+              "duration": 760,
+              "delay": 0,
+              "easing": "cubic-bezier(.2,.7,.2,1)"
+            },
+            "time": 132.5
+          },
+          {
+            "className": "card education-card",
+            "frames": [
+              {
+                "opacity": 0.65,
+                "transform": "translateY(28px)"
+              },
+              {
+                "opacity": 1,
+                "transform": "translateY(0)"
+              }
+            ],
+            "options": {
+              "duration": 760,
+              "delay": 65,
+              "easing": "cubic-bezier(.2,.7,.2,1)"
+            },
+            "time": 133.09999999776483
+          },
+          {
+            "className": "card stats-card",
+            "frames": [
+              {
+                "opacity": 0.65,
+                "transform": "translateY(28px)"
+              },
+              {
+                "opacity": 1,
+                "transform": "translateY(0)"
+              }
+            ],
+            "options": {
+              "duration": 760,
+              "delay": 130,
+              "easing": "cubic-bezier(.2,.7,.2,1)"
+            },
+            "time": 133.19999999925494
+          },
+          {
+            "className": "card subject-group",
+            "frames": [
+              {
+                "opacity": 0.65,
+                "transform": "translateY(28px)"
+              },
+              {
+                "opacity": 1,
+                "transform": "translateY(0)"
+              }
+            ],
+            "options": {
+              "duration": 760,
+              "delay": 0,
+              "easing": "cubic-bezier(.2,.7,.2,1)"
+            },
+            "time": 706.3000000007451
+          },
+          {
+            "className": "card subject-group",
+            "frames": [
+              {
+                "opacity": 0.65,
+                "transform": "translateY(28px)"
+              },
+              {
+                "opacity": 1,
+                "transform": "translateY(0)"
+              }
+            ],
+            "options": {
+              "duration": 760,
+              "delay": 65,
+              "easing": "cubic-bezier(.2,.7,.2,1)"
+            },
+            "time": 706.3999999985099
+          },
+          {
+            "className": "card hobby-card",
+            "frames": [
+              {
+                "opacity": 0.65,
+                "transform": "translateY(28px)"
+              },
+              {
+                "opacity": 1,
+                "transform": "translateY(0)"
+              }
+            ],
+            "options": {
+              "duration": 760,
+              "delay": 130,
+              "easing": "cubic-bezier(.2,.7,.2,1)"
+            },
+            "time": 706.5
+          },
+          {
+            "className": "card activity-item",
+            "frames": [
+              {
+                "opacity": 0.65,
+                "transform": "translateY(28px)"
+              },
+              {
+                "opacity": 1,
+                "transform": "translateY(0)"
+              }
+            ],
+            "options": {
+              "duration": 760,
+              "delay": 195,
+              "easing": "cubic-bezier(.2,.7,.2,1)"
+            },
+            "time": 706.5999999977648
+          },
+          {
+            "className": "card activity-item",
+            "frames": [
+              {
+                "opacity": 0.65,
+                "transform": "translateY(28px)"
+              },
+              {
+                "opacity": 1,
+                "transform": "translateY(0)"
+              }
+            ],
+            "options": {
+              "duration": 760,
+              "delay": 195,
+              "easing": "cubic-bezier(.2,.7,.2,1)"
+            },
+            "time": 706.5999999977648
+          },
+          {
+            "className": "card medals-card",
+            "frames": [
+              {
+                "opacity": 0.65,
+                "transform": "translateY(28px)"
+              },
+              {
+                "opacity": 1,
+                "transform": "translateY(0)"
+              }
+            ],
+            "options": {
+              "duration": 760,
+              "delay": 195,
+              "easing": "cubic-bezier(.2,.7,.2,1)"
+            },
+            "time": 706.8000000007451
+          },
+          {
+            "className": "card featured-project",
+            "frames": [
+              {
+                "opacity": 0.65,
+                "transform": "translateY(28px)"
+              },
+              {
+                "opacity": 1,
+                "transform": "translateY(0)"
+              }
+            ],
+            "options": {
+              "duration": 760,
+              "delay": 195,
+              "easing": "cubic-bezier(.2,.7,.2,1)"
+            },
+            "time": 706.8999999985099
+          }
+        ],
+        "observed": {
+          "opacity": 0.854602,
+          "transform": "matrix(1, 0, 0, 1, 0, 11.6318)",
+          "active": true
+        },
+        "limitation": "Measurable stronger motion, not a substitute for student visual acceptance."
+      }
+    },
+    {
+      "test_id": "T-23",
+      "ac_id": "",
+      "title": "Smooth user navigation, focus, locale retention and history",
+      "result": "FAIL",
+      "actual": "AssertionError [ERR_ASSERTION]: {\"start\":11,\"during\":2406,\"end\":2406,\"reduced\":false}\n    at [PRIVACY REDACTION: repository root]\\docs\\evidence\\t6\\focused-check.cjs:39:486\n    at async check ([PRIVACY REDACTION: repository root]\\docs\\evidence\\t6\\focused-check.cjs:8:187)\n    at async [PRIVACY REDACTION: repository root]\\docs\\evidence\\t6\\focused-check.cjs:39:2"
+    }
+  ],
+  "passed": 1,
+  "failed": 1
+}

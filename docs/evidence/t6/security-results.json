@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-07",
+  "python": "3.12.16",
+  "git": "git version 2.54.0.windows.1",
+  "head": "090012aeeeb36bf86fc8833980fbb14ec61a3b6c",
+  "reachableCommitCount": 6,
+  "historicalTextBlobsScanned": 127,
+  "patternCategories": [
+    "private_key",
+    "github_token",
+    "aws_access_key",
+    "google_api_key",
+    "openai_like_key",
+    "credential_assignment",
+    "url_password",
+    "private_contact"
+  ],
+  "findings": [],
+  "prohibitedHistoricalPaths": [],
+  "privateOriginalsIgnored": true,
+  "publicImageMetadata": [
+    {
+      "path": "src/assets/images/graduation-480.webp",
+      "size": [
+        480,
+        766
+      ],
+      "metadataAbsent": [
+        "EXIF",
+        "XMP",
+        "IPTC"
+      ]
+    },
+    {
+      "path": "src/assets/images/graduation-960.webp",
+      "size": [
+        960,
+        1532
+      ],
+      "metadataAbsent": [
+        "EXIF",
+        "XMP",
+        "IPTC"
+      ]
+    },
+    {
+      "path": "src/assets/images/guitar-480.webp",
+      "size": [
+        480,
+        640
+      ],
+      "metadataAbsent": [
+        "EXIF",
+        "XMP",
+        "IPTC"
+      ]
+    },
+    {
+      "path": "src/assets/images/guitar-960.webp",
+      "size": [
+        960,
+        1280
+      ],
+      "metadataAbsent": [
+        "EXIF",
+        "XMP",
+        "IPTC"
+      ]
+    },
+    {
+      "path": "src/assets/images/medals-480.webp",
+      "size": [
+        480,
+        360
+      ],
+      "metadataAbsent": [
+        "EXIF",
+        "XMP",
+        "IPTC"
+      ]
+    },
+    {
+      "path": "src/assets/images/medals-960.webp",
+      "size": [
+        960,
+        720
+      ],
+      "metadataAbsent": [
+        "EXIF",
+        "XMP",
+        "IPTC"
+      ]
+    },
+    {
+      "path": "src/assets/images/portrait-480.webp",
+      "size": [
+        480,
+        640
+      ],
+      "metadataAbsent": [
+        "EXIF",
+        "XMP",
+        "IPTC"
+      ]
+    },
+    {
+      "path": "src/assets/images/portrait-960.webp",
+      "size": [
+        960,
+        1280
+      ],
+      "metadataAbsent": [
+        "EXIF",
+        "XMP",
+        "IPTC"
+      ]
+    }
+  ],
+  "gitConnectivityExit": 0,
+  "archiveCheckoutConversion": "core.autocrlf=true changes text archive bytes to CRLF; recovery verification uses a per-command core.autocrlf=false override for exact Git blob equality. No repository config changed.",
+  "headSourceFilesRecoveredAndCompared": 15,
+  "currentSourceFilesBackedUpAndCompared": 14,
+  "backupLocation": "[PRIVACY REDACTION: local temporary directory]/source-backup.zip",
+  "result": "PASS",
+  "limits": "Pattern-based credential/contact scan and prohibited path review, not proof of absence of every secret or private fact. All reachable local refs examined; remote-only/deleted unreachable history not examined. Source archive and backup roundtrip verified locally, not a remote disaster-recovery exercise.",
+  "authoredTextFilesScanned": 127
+}

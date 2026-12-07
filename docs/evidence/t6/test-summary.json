@@ -1,0 +1,16 @@
+{
+  "distinctTests": 30,
+  "latestPass": 30,
+  "latestFail": 0,
+  "executionRows": 35,
+  "retainedEarlierFailRows": 5,
+  "acceptanceCriteria": 20,
+  "locallyCovered": 18,
+  "pending": [
+    "AC-15 other uncoached human",
+    "AC-18 public HTTPS host"
+  ],
+  "nativeSmoothLimitation": "Default headless environment jumps; flag-enabled focused check passes.",
+  "requests": 10,
+  "decodedBytes": 219757
+}

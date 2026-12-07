@@ -1,0 +1,150 @@
+{
+  "result": "PASS",
+  "results": [
+    {
+      "width": 375,
+      "locale": "kk",
+      "noReplacementCharacters": true,
+      "expectedScriptPresent": true,
+      "platformFonts": [
+        {
+          "familyName": "Segoe UI",
+          "postScriptName": "SegoeUI",
+          "isCustomFont": false,
+          "glyphCount": 126
+        }
+      ],
+      "keyboardAnchorAndSkip": true,
+      "educationSectionPreserved": true
+    },
+    {
+      "width": 375,
+      "locale": "ru",
+      "noReplacementCharacters": true,
+      "expectedScriptPresent": true,
+      "platformFonts": [
+        {
+          "familyName": "Segoe UI",
+          "postScriptName": "SegoeUI",
+          "isCustomFont": false,
+          "glyphCount": 145
+        }
+      ],
+      "keyboardAnchorAndSkip": true,
+      "educationSectionPreserved": true
+    },
+    {
+      "width": 375,
+      "locale": "en",
+      "noReplacementCharacters": true,
+      "expectedScriptPresent": true,
+      "platformFonts": [
+        {
+          "familyName": "Segoe UI",
+          "postScriptName": "SegoeUI",
+          "isCustomFont": false,
+          "glyphCount": 110
+        }
+      ],
+      "keyboardAnchorAndSkip": true,
+      "educationSectionPreserved": true
+    },
+    {
+      "width": 768,
+      "locale": "kk",
+      "noReplacementCharacters": true,
+      "expectedScriptPresent": true,
+      "platformFonts": [
+        {
+          "familyName": "Segoe UI",
+          "postScriptName": "SegoeUI",
+          "isCustomFont": false,
+          "glyphCount": 127
+        }
+      ],
+      "keyboardAnchorAndSkip": true,
+      "educationSectionPreserved": true
+    },
+    {
+      "width": 768,
+      "locale": "ru",
+      "noReplacementCharacters": true,
+      "expectedScriptPresent": true,
+      "platformFonts": [
+        {
+          "familyName": "Segoe UI",
+          "postScriptName": "SegoeUI",
+          "isCustomFont": false,
+          "glyphCount": 148
+        }
+      ],
+      "keyboardAnchorAndSkip": true,
+      "educationSectionPreserved": true
+    },
+    {
+      "width": 768,
+      "locale": "en",
+      "noReplacementCharacters": true,
+      "expectedScriptPresent": true,
+      "platformFonts": [
+        {
+          "familyName": "Segoe UI",
+          "postScriptName": "SegoeUI",
+          "isCustomFont": false,
+          "glyphCount": 112
+        }
+      ],
+      "keyboardAnchorAndSkip": true,
+      "educationSectionPreserved": true
+    },
+    {
+      "width": 1440,
+      "locale": "kk",
+      "noReplacementCharacters": true,
+      "expectedScriptPresent": true,
+      "platformFonts": [
+        {
+          "familyName": "Segoe UI",
+          "postScriptName": "SegoeUI",
+          "isCustomFont": false,
+          "glyphCount": 127
+        }
+      ],
+      "keyboardAnchorAndSkip": true,
+      "educationSectionPreserved": true
+    },
+    {
+      "width": 1440,
+      "locale": "ru",
+      "noReplacementCharacters": true,
+      "expectedScriptPresent": true,
+      "platformFonts": [
+        {
+          "familyName": "Segoe UI",
+          "postScriptName": "SegoeUI",
+          "isCustomFont": false,
+          "glyphCount": 148
+        }
+      ],
+      "keyboardAnchorAndSkip": true,
+      "educationSectionPreserved": true
+    },
+    {
+      "width": 1440,
+      "locale": "en",
+      "noReplacementCharacters": true,
+      "expectedScriptPresent": true,
+      "platformFonts": [
+        {
+          "familyName": "Segoe UI",
+          "postScriptName": "SegoeUI",
+          "isCustomFont": false,
+          "glyphCount": 112
+        }
+      ],
+      "keyboardAnchorAndSkip": true,
+      "educationSectionPreserved": true
+    }
+  ],
+  "limits": "Browser glyph usage plus two genuine screenshots; no fluent-human linguistic approval."
+}

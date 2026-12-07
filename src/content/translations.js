@@ -58,7 +58,7 @@ export const translations = {
     "sections": {
       "intro": {
         "copy": "Мен Николай Ишутинмін. Қазақстан-Британ техникалық университетінде (KBTU) «Ақпараттық жүйелер» мамандығы бойынша 3-курста оқимын.",
-        "profile": "Мен 19 жастамын. Қазақстанда дүниеге келдім, Қаскелеңде тұрамын."
+        "profile": "Мен 19 жастамын. Қазақстанның Қаскелең қаласында дүниеге келдім және әлі де осында тұрамын."
       },
       "education": {
         "current": "Қазақстан-Британ техникалық университеті (KBTU), «Ақпараттық жүйелер» мамандығы, 3-курс.",
@@ -211,7 +211,7 @@ export const translations = {
           "bronze": "Қола",
           "medalsNote": "Жүзу мен муай-тайдан барлығы 22 медаль, оның ішінде муай-тайдан екі атаулы алтын медаль бар. Екі спорт түрі бойынша медальдардың нақты бөлінісі белгісіз."
         },
-        "music": "Музыка — маңызды әуестігім: оқу немесе жұмыс кезінде жиі музыка тыңдаймын. Рок пен хип-хопты, әсіресе ағылшын тіліндегі музыканы, соның ішінде Twenty One Pilots пен Linkin Park әндерін ұнатамын."
+        "music": "Музыка — маңызды қызығушылығым; оқу не жұмыс кезінде жиі тыңдаймын. Рок пен хип-хопты, әсіресе ағылшын тіліндегі музыканы ұнатамын: Twenty One Pilots, Linkin Park, Kendrick Lamar, Jay-Z және Travis Scott."
       },
       "projects": {
         "title": "NFC тегтері және оларды күнделікті өмірде қолдану",
@@ -252,7 +252,7 @@ export const translations = {
         "linkedin": "LinkedIn профилім"
       },
       "privacy": {
-        "copy": "Бұл портфолиода өзім туралы жалпыға жариялауға арналған таңдаулы ақпаратпен ғана бөлісемін. Кәсіби байланыс үшін GitHub және LinkedIn сілтемелерін пайдаланыңыз. Бұл сыртқы платформалардың өз құпиялық ережелері бар."
+        "copy": "Бұл портфолиода өзім туралы жалпыға жариялауға арналған таңдаулы ақпаратпен ғана бөлісемін. Кәсіби байланыс үшін GitHub және LinkedIn сілтемелерін пайдаланыңыз. Бұл сыртқы платформалардың өз құпиялық ережелері бар. Бұл сайтта дерек жинау нысандары, аналитика, бақылау, cookie файлдары немесе браузерде дерек сақтау қолданылмайды."
       }
     },
     "media": {
@@ -324,7 +324,7 @@ export const translations = {
     "sections": {
       "intro": {
         "copy": "Меня зовут Ишутин Николай. Я студент третьего курса специальности «Информационные системы» Казахстанско-Британского технического университета (KBTU).",
-        "profile": "Мне 19 лет. Я родился в Казахстане и живу в Каскелене."
+        "profile": "Мне 19 лет. Я родился в Каскелене, Казахстан, и до сих пор живу здесь."
       },
       "education": {
         "current": "Казахстанско-Британский технический университет (KBTU), специальность «Информационные системы», третий курс.",
@@ -477,7 +477,7 @@ export const translations = {
           "bronze": "Бронза",
           "medalsNote": "22 медали по плаванию и муай-тай, включая две именные золотые медали по муай-тай. Распределение медалей между двумя видами спорта не установлено."
         },
-        "music": "Музыка — важное увлечение: я часто слушаю её во время учёбы или работы. Предпочитаю рок и хип-хоп, особенно англоязычную музыку, в том числе Twenty One Pilots и Linkin Park."
+        "music": "Музыка — важное увлечение, часто сопровождающее мою учёбу или работу. Люблю рок и хип-хоп, особенно англоязычную музыку: Twenty One Pilots, Linkin Park, Kendrick Lamar, Jay-Z и Travis Scott."
       },
       "projects": {
         "title": "NFC-метки и их повседневное применение",
@@ -518,7 +518,7 @@ export const translations = {
         "linkedin": "Мой профиль LinkedIn"
       },
       "privacy": {
-        "copy": "В этом портфолио я делюсь только выбранной информацией о себе, предназначенной для открытой публикации. Для профессионального общения используйте ссылки на GitHub и LinkedIn. На этих внешних платформах действуют собственные правила конфиденциальности."
+        "copy": "В этом портфолио я делюсь только выбранной информацией о себе, предназначенной для открытой публикации. Для профессионального общения используйте ссылки на GitHub и LinkedIn. На этих внешних платформах действуют собственные правила конфиденциальности. На этом сайте нет форм сбора данных, аналитики, отслеживания, файлов cookie или хранения данных в браузере."
       }
     },
     "media": {
@@ -590,7 +590,7 @@ export const translations = {
     "sections": {
       "intro": {
         "copy": "I am Nikolay Ishutin, a third-year Information Systems student at Kazakhstan-British Technical University (KBTU).",
-        "profile": "I am 19, was born in Kazakhstan and live in Kaskelen."
+        "profile": "I am 19, was born in Kaskelen, Kazakhstan, and still live there."
       },
       "education": {
         "current": "Kazakhstan-British Technical University (KBTU), Information Systems, third year.",
@@ -743,7 +743,7 @@ export const translations = {
           "bronze": "Bronze",
           "medalsNote": "22 medals across swimming and Muay Thai, including two personalized Muay Thai gold medals. The distribution between the two sports is not recorded."
         },
-        "music": "Music is an important part of my day, often accompanying study or work. I enjoy rock and hip-hop, especially English-language music, including Twenty One Pilots and Linkin Park."
+        "music": "Music is an important hobby and often accompanies my study or work. I enjoy rock and hip-hop, especially English-language music: Twenty One Pilots, Linkin Park, Kendrick Lamar, Jay-Z and Travis Scott."
       },
       "projects": {
         "title": "NFC Tags and Their Everyday Applications",
@@ -784,7 +784,7 @@ export const translations = {
         "linkedin": "My LinkedIn profile"
       },
       "privacy": {
-        "copy": "In this portfolio, I share only selected information about myself intended for public viewing. For professional contact, use the GitHub and LinkedIn links. These external platforms apply their own privacy policies."
+        "copy": "In this portfolio, I share only selected information about myself intended for public viewing. For professional contact, use the GitHub and LinkedIn links. These external platforms apply their own privacy policies. This site uses no collection forms, analytics, tracking, cookies or browser storage."
       }
     },
     "media": {

@@ -1,0 +1,80 @@
+{
+  "result": "PASS",
+  "csvHeaderExact": true,
+  "distinctExecutedCases": 30,
+  "latestPass": 30,
+  "latestFail": 0,
+  "executionRows": 35,
+  "retainedEarlierFailRows": 5,
+  "all20ACReferenced": true,
+  "criterionAcceptancePending": [
+    "AC-15",
+    "AC-18"
+  ],
+  "allEvidenceReferencesExist": true,
+  "jsonFilesParsed": 17,
+  "screenshotIntegrity": [
+    {
+      "file": "desktop-final.png",
+      "dimensions": [
+        1440,
+        3617
+      ]
+    },
+    {
+      "file": "mobile-final.png",
+      "dimensions": [
+        375,
+        900
+      ]
+    }
+  ],
+  "gitDiffCheckExit": 0,
+  "modifiedTrackedFiles": [
+    "AGENTS.md",
+    "README.md",
+    "docs/02_content_privacy.md",
+    "docs/03_design.md",
+    "docs/04_testing.md",
+    "docs/tests.csv",
+    "src/assets/localization.js",
+    "src/assets/main.js",
+    "src/assets/navigation.js",
+    "src/assets/styles.css",
+    "src/content/translations.js",
+    "src/index.html"
+  ],
+  "newFiles": [
+    "docs/evidence/t6/VALIDATION.md",
+    "docs/evidence/t6/browser-regression.cjs",
+    "docs/evidence/t6/characters-keyboard-results.json",
+    "docs/evidence/t6/chrome/browser-results.json",
+    "docs/evidence/t6/commands.json",
+    "docs/evidence/t6/desktop-final.png",
+    "docs/evidence/t6/edge/browser-results.json",
+    "docs/evidence/t6/environment.json",
+    "docs/evidence/t6/focused-check.cjs",
+    "docs/evidence/t6/focused-final.json",
+    "docs/evidence/t6/focused-results.json",
+    "docs/evidence/t6/focused-run-01.json",
+    "docs/evidence/t6/focused-run-02.json",
+    "docs/evidence/t6/focused-run-03.json",
+    "docs/evidence/t6/glyph-check.cjs",
+    "docs/evidence/t6/mobile-final.png",
+    "docs/evidence/t6/privacy-before.json",
+    "docs/evidence/t6/record-validation.json",
+    "docs/evidence/t6/recovery-initial.json",
+    "docs/evidence/t6/request.md",
+    "docs/evidence/t6/security-check.py",
+    "docs/evidence/t6/security-results.json",
+    "docs/evidence/t6/smooth-diagnostic-enabled.json",
+    "docs/evidence/t6/smooth-diagnostic.json",
+    "docs/evidence/t6/source-check.py",
+    "docs/evidence/t6/test-summary.json"
+  ],
+  "scopeAllowed": true,
+  "indexUnchanged": true,
+  "headUnchanged": true,
+  "protectedTrackedFilesUnchanged": true,
+  "limitations": "No manual participant or hosted execution; default-native smooth environment limitation and wider accessibility/security/translation/device review retained. Metadata labels clarified without rerunning unchanged website suites."
+}

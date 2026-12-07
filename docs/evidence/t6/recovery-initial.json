@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-07",
+  "exitCode": 1,
+  "classification": "Harness expectation corrected; not source corruption",
+  "actual": "Git archive honors core.autocrlf=true; six text members differed only by CRLF conversion. All six matched after CRLF normalization.",
+  "correction": "Use git -c core.autocrlf=false archive to compare raw repository blobs exactly; repository config unchanged."
+}

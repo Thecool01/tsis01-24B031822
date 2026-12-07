@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-07",
+  "timezone": "Asia/Qyzylorda",
+  "runtimeRoot": "[PRIVACY REDACTION: local user directory]/.cache/codex-runtimes/codex-primary-runtime/dependencies",
+  "commands": [
+    {
+      "command": "python -m http.server 8066 --bind 127.0.0.1 --directory src",
+      "result": "Loopback preview started; long-running server, no completed exit code."
+    },
+    {
+      "command": "python -X utf8 docs/evidence/t6/source-check.py",
+      "exitCode": 0,
+      "actual": "Six authored UTF-8 files/105247bytes; exact locale/inventory/default-English parity, markers,20subjects/10skills/10foundations, image metadata, contrast and original first-output manifest checks passed."
+    },
+    {
+      "command": "node --check <each of four runtime JS files>",
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "command": "node docs/evidence/t6/browser-regression.cjs",
+      "environment": {
+        "PREVIEW_URL": "http://127.0.0.1:8066/",
+        "BROWSER_EXECUTABLE": "Google Chrome",
+        "T6_OUTPUT_DIR": "docs/evidence/t6/chrome"
+      },
+      "exitCode": 0
+    },
+    {
+      "command": "node docs/evidence/t6/browser-regression.cjs",
+      "environment": {
+        "PREVIEW_URL": "http://127.0.0.1:8066/",
+        "BROWSER_EXECUTABLE": "Microsoft Edge",
+        "T6_OUTPUT_DIR": "docs/evidence/t6/edge"
+      },
+      "exitCode": 0
+    },
+    {
+      "command": "node docs/evidence/t6/focused-check.cjs",
+      "exitCode": 1,
+      "evidence": "focused-run-01.json",
+      "actual": "15 PASS; T-21 delay-sampling failure and T-23 default-native-scroll environment failure."
+    },
+    {
+      "command": "node docs/evidence/t6/focused-check.cjs",
+      "environment": {
+        "T6_ONLY_IDS": "T-21,T-23",
+        "T6_RESULTS_FILE": "focused-run-02.json"
+      },
+      "exitCode": 1,
+      "actual": "T-21 PASS; T-23 default native interpolation still immediate."
+    },
+    {
+      "command": "node docs/evidence/t6/focused-check.cjs",
+      "environment": {
+        "T6_ONLY_IDS": "T-23",
+        "T6_ENABLE_SMOOTH": "1",
+        "T6_RESULTS_FILE": "focused-run-03.json"
+      },
+      "exitCode": 0,
+      "actual": "Native smoothing explicitly enabled for this isolated check; interpolation/focus/locale retention/history passed."
+    },
+    {
+      "command": "python -X utf8 docs/evidence/t6/security-check.py",
+      "initialExitCode": 1,
+      "evidence": "recovery-initial.json",
+      "actual": "Initial archive expected LF but Git autocrlf exported CRLF; harness corrected without changing Git config."
+    },
+    {
+      "command": "node docs/evidence/t6/glyph-check.cjs",
+      "exitCode": 0,
+      "actual": "Nine script/platform-font/keyboard cases PASS; no screenshots."
+    },
+    {
+      "command": "python -X utf8 docs/evidence/t6/security-check.py",
+      "exitCode": 0,
+      "actual": "Final tracked+new authored files/reachable-history scan, metadata/private paths and recovery PASS; exact final counts in security-results.json."
+    },
+    {
+      "command": "node --check <browser-regression.cjs, focused-check.cjs, glyph-check.cjs>",
+      "exitCodes": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "command": "compile Python source-check.py/security-check.py without writing bytecode",
+      "exitCode": 0
+    },
+    {
+      "command": "git diff --check",
+      "exitCode": 0
+    },
+    {
+      "command": "validate saved CSV/JSON/evidence/scope without rerunning website suites",
+      "exitCode": 0
+    }
+  ],
+  "note": "Observed command/exit record, not a reconstructed exact terminal transcript. The first Chrome approval attempt timed out before execution; retry ran and passed."
+}

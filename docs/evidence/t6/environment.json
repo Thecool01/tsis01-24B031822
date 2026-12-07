@@ -1,0 +1,31 @@
+{
+  "recordedAt": "2026-12-07T10:32:32.229279+05:00",
+  "timezone": "Asia/Qyzylorda",
+  "os": "Windows-10-10.0.19045-SP0",
+  "architecture": "AMD64",
+  "python": "3.12.16",
+  "node": "v24.22.3",
+  "playwright": "1.62.1",
+  "browsers": {
+    "Chrome": "158.0.8127.108",
+    "Edge": "158.0.4370.61"
+  },
+  "mode": "headless",
+  "viewports": [
+    [
+      375,
+      900
+    ],
+    [
+      768,
+      1000
+    ],
+    [
+      1440,
+      1000
+    ]
+  ],
+  "devicePixelRatio": 1,
+  "preview": "http://127.0.0.1:8066/",
+  "nativeSmoothFlag": "Only isolated focused run03/diagnostic enables --enable-smooth-scrolling; matrices use default native settings."
+}

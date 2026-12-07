@@ -259,10 +259,10 @@ figure { min-width: 0; }
 .medal-stats dt { color: var(--muted); font-size: var(--type-support); line-height: 1.4; overflow-wrap: break-word; }
 .medal-stats dd { margin: 0; color: var(--accent); font-size: 2rem; line-height: 1.1; font-variant-numeric: tabular-nums; }
 .medal-stats div:first-child dd { color: var(--text); }
-.card { transition: box-shadow .2s ease; }
+.card { transition: transform .22s ease, box-shadow .22s ease; }
 .category-indicator::after { transition: transform .2s ease; }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
- .card:not(.subject-group):hover { box-shadow: 0 8px 26px #00000030, 0 0 0 1px #c084fc60; }
+ .card:not(.subject-group):hover { transform: translateY(-3px); box-shadow: 0 12px 30px #00000038, 0 0 0 1px #c084fc80, 0 0 20px #8b5cf61c; }
  .photo img { transition: filter .2s ease; }
  .photo:hover img { filter: brightness(1.04); }
 }
